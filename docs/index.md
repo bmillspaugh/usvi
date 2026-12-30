@@ -2,7 +2,7 @@
 
 **December 31, 2026 – January 10, 2027 · 10 charter nights (+ Wed Dec 30 early boarding) · Five adults · Two independently qualified skippers**
 
-**The charterer confirms Waypoints approved Salacia for St. Croix, Vieques and Culebra.** Keep the trip-specific approval aboard privately because [standard terms](https://waypoints.com/terms/) exclude St. Croix. Obtain the current off-limits list and written approval for the relief skipper. Cruising starts one hour after sunrise and ends one hour before sunset under those terms. Check the local [daily times](https://bmillspaugh.github.io/usvi/#daily-sunrise-sunset-and-lunar-timing) before moving. Morning checkout approval alone does not change cruising hours.
+**The charterer confirms Waypoints approved Salacia for St. Croix, Vieques and Culebra.** Keep the trip-specific approval aboard privately because [standard terms](https://waypoints.com/terms/) exclude St. Croix. Waypoints approved both skippers and Sat Jan 9 away from base, per crew. Keep the approvals and current off-limits list aboard. Cruising starts one hour after sunrise and ends one hour before sunset under those terms. Check the local [daily times](https://bmillspaugh.github.io/usvi/#daily-sunrise-sunset-and-lunar-timing) before moving. Morning checkout approval alone does not change cruising hours.
 
 **Weather fallback for Fri Jan 1–3** — Stay in approved St. John or St. Thomas waters and use local sailing days. Reassess a direct St. Thomas departure to the Spanish Virgin Islands with Waypoints. Recalculate all later legs and provisions before committing. The dotted loop shows the planned island order. [Read the review](cruising-guide.md).
 
@@ -45,7 +45,7 @@ See also: [Confirmations and phone directory](confirmations.md) · [Boat](boat.m
 | Sat Jan 2 | Gallows Bay ([St. Croix](islands/st-croix.md)) → Buck Island ([St. Croix](islands/st-croix.md)) → Gallows Bay ([St. Croix](islands/st-croix.md)) | 9:00 AM (>7:50 AM) | 11–14 | 2h40–4h00 | 11:40 AM–1:00 PM (<4:55 PM) |
 | Sun Jan 3 | Gallows Bay ([St. Croix](islands/st-croix.md)) → Esperanza ([Vieques](islands/vieques.md)) | <span class="time-risk">8:00 AM (>7:51 AM)</span> | 49–54 | <span class="time-risk">8h40–11h20</span> | <span class="time-risk">4:40 PM–7:20 PM (<4:58 PM)</span> |
 | Mon Jan 4 | Esperanza · local return ([Vieques](islands/vieques.md)) | 9:00 AM (>7:55 AM) | 4–8 | 1h30–3h10 | 10:30 AM–12:10 PM (<4:59 PM) |
-| Tue Jan 5 | Esperanza ([Vieques](islands/vieques.md)) → Dewey, Ensenada Honda ([Culebra](islands/culebra.md)) | 9:00 AM (>7:55 AM) | 24–26 | 4h30–5h45 | 1:30 PM–2:45 PM (<4:59 PM) |
+| Tue Jan 5 | Esperanza ([Vieques](islands/vieques.md)) → Dewey, Ensenada Honda ([Culebra](islands/culebra.md)) | 9:00 AM (>7:55 AM) | 24–26 | 4h30–5h45 | 1:30 PM–2:45 PM (<4:58 PM) |
 | Wed Jan 6 | Dewey ([Culebra](islands/culebra.md)) → northern Dakity ([Culebra](islands/culebra.md)) | 10:00 AM (>7:55 AM) | 2–4 | 1h00–1h50 | 11:00 AM–11:50 AM (<4:59 PM) |
 | Thu Jan 7 | Northern Dakity ([Culebra](islands/culebra.md)) → Francis ([St. John](islands/st-john.md)) | 8:00 AM (>7:55 AM) | 33–36 | 6h30–9h30 | 2:30 PM–5:30 PM (<4:57 PM) |
 | Fri Jan 8 | Francis ([St. John](islands/st-john.md)) → Leinster ([St. John](islands/st-john.md)) → Francis ([St. John](islands/st-john.md)) | 9:00 AM (>7:53 AM) | 4–7 | 1h30–2h50 | 10:30 AM–11:50 AM (<4:58 PM) |
@@ -133,7 +133,7 @@ Snorkel and sail the north coast as conditions allow. Use this as a recovery day
 
 ### Sat Jan 9 · [St. John](islands/st-john.md) to [St. Thomas](islands/st-thomas.md)
 
-Sail to Christmas Cove or the Water Island area only if time and authorization allow. Sun Jan 10 morning return approved. Aim for a nearby overnight only if Waypoints permits, holding/mooring is suitable and forecast supports a reliable morning return; return to base Saturday if uncertain. **Weather:** see [forecast snapshot](#weather-and-astronomy).
+Sail to Christmas Cove or the Water Island area only if time and authorization allow. Sun Jan 10 morning return approved. Aim for a nearby overnight only if holding/mooring is suitable and forecast supports a reliable morning return; return to base Saturday if uncertain. **Weather:** see [forecast snapshot](#weather-and-astronomy).
 
 ### Sun Jan 10 · [St. Thomas](islands/st-thomas.md) charter return
 

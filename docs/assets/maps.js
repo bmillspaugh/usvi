@@ -138,8 +138,8 @@ async function renderMaps() {
       const overview = island==="overview";
       const items = points.features.filter(f=> overview || f.properties.island===island);
       const map = L.map(node, {scrollWheelZoom:false, tap:false});
-      const street=L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png", {
-        attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · <a href="https://carto.com/attributions">© CARTO</a>', subdomains:'abcd', maxZoom:19
+      const street=L.tileLayer("https://services.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", {
+        attribution:'Esri, HERE, Garmin, USGS, OpenStreetMap contributors and GIS User Community', maxZoom:19
       });
       const satellite=L.tileLayer("https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", {
         attribution:'<a href="https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9">Esri World Imagery</a> · Esri, Vantor, Earthstar Geographics and GIS User Community', maxZoom:19

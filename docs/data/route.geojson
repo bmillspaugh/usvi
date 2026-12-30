@@ -214,7 +214,7 @@
         "routing": "none",
         "status": "Schematic only. Never follow these lines.",
         "gate": 55,
-        "cutoff": 1019,
+        "cutoff": 1018,
         "label": "Tue Jan 5"
       },
       "geometry": {

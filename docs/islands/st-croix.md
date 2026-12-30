@@ -6,7 +6,7 @@
 
 Select street, satellite, NOAA chart imagery or coarse GEBCO depths using the layer selector. Turn place categories on/off; marker numbers match the list below. Depth layer is illustrative regional relief, not soundings or clearance data.
 
-**The charterer confirms Waypoints approved Salacia for St. Croix, Vieques and Culebra.** Keep the trip-specific approval aboard privately because [standard terms](https://waypoints.com/terms/) exclude St. Croix. Obtain the current off-limits list and written approval for the relief skipper. Cruising starts one hour after sunrise and ends one hour before sunset under those terms. Check the local [daily times](https://bmillspaugh.github.io/usvi/#daily-sunrise-sunset-and-lunar-timing) before moving. Morning checkout approval alone does not change cruising hours.
+**The charterer confirms Waypoints approved Salacia for St. Croix, Vieques and Culebra.** Keep the trip-specific approval aboard privately because [standard terms](https://waypoints.com/terms/) exclude St. Croix. Waypoints approved both skippers and Sat Jan 9 away from base, per crew. Keep the approvals and current off-limits list aboard. Cruising starts one hour after sunrise and ends one hour before sunset under those terms. Check the local [daily times](https://bmillspaugh.github.io/usvi/#daily-sunrise-sunset-and-lunar-timing) before moving. Morning checkout approval alone does not change cruising hours.
 
 ## Numbered places on map
 
@@ -22,7 +22,7 @@ Primary overnight region; charted reef approach mandatory.
 
 **Type:** mooring · **Verification:** Pending vessel-specific and current-source checks
 
-[Current operator website](https://stcroixmarine.com/slips-moorings/) advertises nine moorings near Protestant Cay/docks at **$30/day**, with operator mooring map and reservation request. Call **+1 340-773-0289**, VHF 16/06. Diesel and gasoline dock Mon–Sat 08:00–16:00; water charged by gallon at slips; confirm short-term dinghy access, yacht rating and New Year's Day holiday hours. Book Fri Jan 1–3; reserve by phone and use the assigned ball, not the map marker. Current listing verified online Dec 29; not a confirmed reservation.
+[Current operator website](https://stcroixmarine.com/slips-moorings/) advertises nine moorings near Protestant Cay/docks at **$30/day**, with operator mooring map and reservation request. Call **+1 340-773-0289**, VHF 16/06. Diesel and gasoline dock Mon–Sat 08:00–16:00; water charged by gallon at slips; confirm short-term dinghy access, yacht rating and New Year's Day holiday hours. Request Fri Jan 1 and Sat Jan 2 now. The marina confirms online requests by phone. reserve by phone and use the assigned ball, not the map marker. Current listing verified online Dec 29; not a confirmed reservation.
 
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 17.747° N, 64.699° W — approximate place only, **not for navigation**.
 

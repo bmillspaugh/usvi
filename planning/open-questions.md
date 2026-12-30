@@ -23,8 +23,8 @@ Retain Jan 9 positioning. No early departures approved. Resolve Jan 3 arrival ma
 
 ## Confirm before departure
 
-1. Exact Jan 10 dock/checkout time, Saturday night away from base permission, fueling and checkout instructions.
-2. Island approvals confirmed by charterer. Check remaining waivers, reporting, no-night-sailing policy and insurance limits. Independent skipper qualification confirmed by crew, charter acceptance separate.
+1. Exact Jan 10 dock/checkout time,  fueling and checkout instructions.
+2. Island approvals confirmed by charterer. Check remaining waivers, reporting, no-night-sailing policy and insurance limits. Both skippers and Sat Jan 9 overnight away from base approved per crew.
 3. Reserve St. Croix Marine Center mooring; verify holiday hours, vessel rating, fuel/water/dinghy access.
 4. Confirm lawful sand anchoring and a daylight approach to Esperanza. Do not rely on rental balls. Confirm Culebra and north Dakity overnight eligibility.
 5. Verify actual draft, LOA, tank capacities, fuel burn, watermaker output, safety inventory.
@@ -53,4 +53,4 @@ Use current main as authoritative. Record decisions and sources. Public reposito
 - Confirm current status/operating hours of historical stores, taxis, tour and restaurants; confirm legal dinghy landing. Guide original checked in full; see [crew guide notes](../docs/cruising-guide.md).
 
 
-**The charterer confirms Waypoints approved Salacia for St. Croix, Vieques and Culebra.** Keep the trip-specific approval aboard privately because [standard terms](https://waypoints.com/terms/) exclude St. Croix. Obtain the current off-limits list and written approval for the relief skipper. Cruising starts one hour after sunrise and ends one hour before sunset under those terms. Check the local [daily times](https://bmillspaugh.github.io/usvi/#daily-sunrise-sunset-and-lunar-timing) before moving. Morning checkout approval alone does not change cruising hours.
+**The charterer confirms Waypoints approved Salacia for St. Croix, Vieques and Culebra.** Keep the trip-specific approval aboard privately because [standard terms](https://waypoints.com/terms/) exclude St. Croix. Waypoints approved both skippers and Sat Jan 9 away from base, per crew. Keep the approvals and current off-limits list aboard. Cruising starts one hour after sunrise and ends one hour before sunset under those terms. Check the local [daily times](https://bmillspaugh.github.io/usvi/#daily-sunrise-sunset-and-lunar-timing) before moving. Morning checkout approval alone does not change cruising hours.

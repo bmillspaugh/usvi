@@ -18,7 +18,7 @@ Primary charter base; early boarding Wed Dec 30 arranged. [Waypoints USVI base](
 
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.337° N, 64.940° W — approximate place only, **not for navigation**.
 
-**Marina Wi-Fi** · Waypoints Dock. Check the private handout for the password. No onboard Starlink password supplied.
+**Marina Wi-Fi** · Waypoints Dock. Guest password from the handout — `Sailing!` (case sensitive, including the exclamation mark). No onboard Starlink password supplied.
 
 **Arrival handout** · Gates locked 17:00–08:00. Save instructions privately before arrival. Use shore restrooms and showers beside the office (women right, men left facing it). Ice is on the right. Four bags included, then $4 each per handout. Confirm onsite. [Shopping list](../meals.md) · [Boat inventory and contacts](../boat.md)
 
@@ -26,7 +26,7 @@ Primary charter base; early boarding Wed Dec 30 arranged. [Waypoints USVI base](
 
 **Type:** anchorage · **Verification:** Pending vessel-specific and current-source checks
 
-Potential final-night alternative; Sun Jan 10 morning return approved, but overnight away from base requires separate confirmation. Check shelter, legal holding and dinghy access. Return to dock Sat Jan 9 if uncertain.
+Potential final-night alternative; Sun Jan 10 morning return approved, and Sat Jan 9 overnight away from base also approved. Check shelter, legal holding and dinghy access. Return to dock Sat Jan 9 if uncertain.
 
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.318° N, 64.957° W — approximate place only, **not for navigation**.
 

@@ -64,7 +64,7 @@ GitHub Pages source set to GitHub Actions and first deployment succeeded (run 52
 - Keep historical contact leads separate from current third-party directory listings and direct operator confirmations. The rental contact is in guide p.37; confirm with Waypoints instead of treating dated personal phone as a current business number. No private records in repo.
 
 
-**The charterer confirms Waypoints approved Salacia for St. Croix, Vieques and Culebra.** Keep the trip-specific approval aboard privately because [standard terms](https://waypoints.com/terms/) exclude St. Croix. Obtain the current off-limits list and written approval for the relief skipper. Cruising starts one hour after sunrise and ends one hour before sunset under those terms. Check the local [daily times](https://bmillspaugh.github.io/usvi/#daily-sunrise-sunset-and-lunar-timing) before moving. Morning checkout approval alone does not change cruising hours.
+**The charterer confirms Waypoints approved Salacia for St. Croix, Vieques and Culebra.** Keep the trip-specific approval aboard privately because [standard terms](https://waypoints.com/terms/) exclude St. Croix. Waypoints approved both skippers and Sat Jan 9 away from base, per crew. Keep the approvals and current off-limits list aboard. Cruising starts one hour after sunrise and ends one hour before sunset under those terms. Check the local [daily times](https://bmillspaugh.github.io/usvi/#daily-sunrise-sunset-and-lunar-timing) before moving. Morning checkout approval alone does not change cruising hours.
 
 ## December 29, 2026 review of Culebra
 
@@ -93,4 +93,4 @@ Departure gates calculated from local PyEphem sunrise rounded up in the Pages bu
 
 ## Map and timing review · Dec 29
 
-Street imagery uses CARTO Positron with OpenStreetMap attribution. Administrative and protected-area outlines on the prior Street tiles were not route lines. Check official boundaries separately. The Pages build calculates sunrise at departure and sunset at the last place ID for each trip day. Sunset minus one hour is rounded down. See the St. Croix page for conflicting NPS anchoring language and the 42 ft lagoon maximum.
+Street imagery uses Esri World Street Map. Administrative and protected-area outlines on the prior Street tiles were not route lines. Check official boundaries separately. The Pages build calculates sunrise at departure and sunset at the last place ID for each trip day. Sunset minus one hour is rounded down. See the St. Croix page for conflicting NPS anchoring language and the 42 ft lagoon maximum.
