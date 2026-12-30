@@ -6,13 +6,15 @@
 
 Select street, satellite, NOAA chart imagery or coarse GEBCO depths using the layer selector. Turn place categories on/off; marker numbers match the list below. Depth layer is illustrative regional relief, not soundings or clearance data.
 
+[Original Waypoints guide — Vieques section](../waypoints-svi-cruising-guide-2022.pdf#page=39) · [Guide notes and distances](../cruising-guide.md). **Eastern restricted waters and UXO: no entry to entire Ensenada Honda, Bahía Salina del Sur, Bahía Icacos or Bahía Salinas.** Confirm current Navy/FWS boundaries before any passage; hazard markers are not boundaries.
+
 ## Numbered places on map
 
 ### 1. Esperanza / Puerto Real
 
-**Type:** anchorage · **Verification:** Pending vessel-specific and current-source checks
+**Type:** mooring / lawful sand anchoring candidate · **Verification:** historical private rentals only; pending current and vessel-specific checks
 
-Target region; reliable overnight rental mooring NOT confirmed. [Noonsite cruising report dated 2020](https://www.noonsite.com/place/puerto-rico/spanish-virgin-islands/vieques/view/docking/) reports anchoring rather than public moorings in Puerto Real; depths may be less than charted. Moorings preferred, lawful suitable anchoring accepted by crew. Verify present regulations, current charts, conditions and charter permission.
+Preferred overnight region, protected except southerly swell. **Historically private rental moorings are reported by Waypoints, unlike public moorings.** [Waypoints guide, p. 37–39](../waypoints-svi-cruising-guide-2022.pdf#page=41): about six private rental balls at about $25 in 2022; guide lists a local rental contact on p. 37. Ask base for current manager and phone, capacity/rating, booking, fee and availability (none confirmed). West of the field guide reported anchoring in about 20 ft. Use verified legal sand only, with actual depth, holding and swing room; no coral/seagrass. Do not take the yacht through the shallow passage between Cayo Real and Punta de Tierra or inside north of Cayo Real toward town dock; dinghy only if lawful and safe. Use the smaller dinghy landing, not commercial dock, lock dinghy, outboard and fuel. Guide mentions music on Malecón weekends. [Noonsite cruising report dated 2020](https://www.noonsite.com/place/puerto-rico/spanish-virgin-islands/vieques/view/docking/) reports anchoring rather than public moorings in Puerto Real; depths may be less than charted. Moorings preferred, lawful suitable anchoring accepted by crew. Verify present regulations, current charts, conditions and charter permission.
 
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.095° N, 65.471° W — approximate place only, **not for navigation**.
 
@@ -20,7 +22,7 @@ Target region; reliable overnight rental mooring NOT confirmed. [Noonsite cruisi
 
 **Type:** snorkel · **Verification:** Pending vessel-specific and current-source checks
 
-Possible south-coast sailing/snorkeling stop subject to sea state.
+[Waypoints guide, p. 41](../waypoints-svi-cruising-guide-2022.pdf#page=45): fair-weather south-coast stop, sheltered when winds north of SE; south swell can make it rolly/unsafe. The guide's bar and east-side rocks are shallow hazards (historic 6-ft spot, not a current sounding). Stay outside swim zone; old free buoys were already gone, no assumed overnight. Sandy patches only if legal and depth/swing verified; avoid beach in surf, holiday crowds likely.
 
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.099° N, 65.460° W — approximate place only, **not for navigation**.
 
@@ -28,15 +30,13 @@ Possible south-coast sailing/snorkeling stop subject to sea state.
 
 **Type:** activity · **Verification:** Pending vessel-specific and current-source checks
 
-Optional authorized shore-based evening tour; moon conditions and tour availability to verify.
+Optional licensed shore-based evening kayak tour only; yacht must not enter the bay. [Waypoints guide, p. 40](../waypoints-svi-cruising-guide-2022.pdf#page=44): Melaya’s Tours, historical 787-222-7055, [historical website](https://www.melayastours.net/vieques), old price $60/person, pickup near Green Store and clear-bottom kayaks. Verify licensing, tour availability, rates and moon/weather. Best darkness near new moon; guide suggests from 3 days after full through 3 days after new; Jan 3–4 worth checking moonrise/setting and tour times, no guaranteed bioluminescence.
 
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.096° N, 65.449° W — approximate place only, **not for navigation**.
 
-### 4. Ensenada Honda (Vieques)
+### 4. Ensenada Honda (Vieques) — OFF LIMITS
 
-**Type:** anchorage · **Verification:** Pending vessel-specific and current-source checks
-
-Reference only, NOT a bad-weather fallback. Military legacy restricted waters and unexploded ordnance require current official notices, legal access verification and charter permission; do not explore unfamiliar restricted waters.
+**Type:** hazard — **ENTIRE ENSENADA HONDA OFF LIMITS**, including east of Cayo Jalova. [Waypoints guide, p. 35–36](../waypoints-svi-cruising-guide-2022.pdf#page=39) explicitly excludes the whole bay; never use as an anchorage or a bad-weather fallback. Military UXO hazards and restrictions apply to a wider area. Consult [Navy current safety map (Aug 2025)](https://www.navfac.navy.mil/Portals/68/Documents/Business-Lines/Environmental/Environmental-Restoration/NAVFAC-Atlantic/Vieques/RAB/2025/Vieques_RAB_Poster_Handouts_2025Aug.pdf#page=5), official notices and Waypoints; avoid restricted waters and do not touch suspected ordnance.
 
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.119° N, 65.358° W — approximate place only, **not for navigation**.
 
@@ -45,11 +45,66 @@ Reference only, NOT a bad-weather fallback. Military legacy restricted waters an
 
 **Type:** restaurant · [Website](https://www.bananasvqs.com/) · +1 787-705-2506 · 142 Calle Flamboyan. Operator advertises lunch/dinner Sun–Fri from 11:00 (closed Sat); Jan 3 or 4 candidate if landing safely. Call first for closing time/holiday hours. Waterfront marker is approximate, not exact business position.
 
-Duffy's and El Quenepo are alternatives only if opening days match; do not count on them on Sun/Mon. No shore dinner required if the group prefers to remain aboard.
+Other guide leads ([Waypoints guide, p. 37–39](../waypoints-svi-cruising-guide-2022.pdf#page=41)): Duffy's 787-741-7600 (historical); El Quenepo 787-741-1215 (then Tue–Sat 17:30–21:30); El Blok 787-741-6020 (then Wed–Sun 18:00–22:00); Bananas' guide phone 787-718-6349 superseded by current operator number above. Verify current days/hours and reservations, don't count on El Quenepo on Sun/Mon. No shore dinner required if the group prefers to remain aboard.
+
+
+### 6. Bahía de la Chiva
+
+**Type:** snorkel · [Waypoints guide, p. 42–43](../waypoints-svi-cruising-guide-2022.pdf#page=46) · The guide described two historic 12–15 ft areas, northwest of Isla Chiva and east near Punta Conejo; east often calmer. These are not confirmed safe or lawful anchorages. Verify current Navy/FWS restrictions, official chart, sand and actual depths. **No passage between Isla Chiva and Vieques, no landing on Isla Chiva (UXO).** No buoy availability confirmed. Plan only if safe in good light.
+
+**Map reference:** 18.1111° N, 65.3863° W — [geographic source](https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1612876); approximate place only, not a navigational fix or exclusion boundary.
+
+### 7. Bahía Salina del Sur — OFF LIMITS
+
+**Type:** hazard · [Waypoints guide, p. 35](../waypoints-svi-cruising-guide-2022.pdf#page=39) · Guide identifies the southeast bay as off-limits because of military hazards. Keep clear; consult official current Navy boundaries. No anchoring or entry.
+
+**Map reference:** 18.1314° N, 65.3038° W — [geographic source](https://mapcarta.com/21481756); approximate place only, not a navigational fix or exclusion boundary.
+
+### 8. Bahía Icacos — OFF LIMITS
+
+**Type:** hazard · [Waypoints guide, p. 35](../waypoints-svi-cruising-guide-2022.pdf#page=39) · Guide identifies northeastern bay as off-limits. No entry, anchoring or exploration.
+
+**Map reference:** 18.1433° N, 65.3049° W — [geographic source](https://mapcarta.com/21476588); approximate place only, not a navigational fix or exclusion boundary.
+
+### 9. Bahía Salinas — OFF LIMITS
+
+**Type:** hazard · [Waypoints guide, p. 35](../waypoints-svi-cruising-guide-2022.pdf#page=39) · Northeastern bay, off-limits per guide. No entry, anchoring or exploration.
+
+**Map reference:** 18.1441° N, 65.2971° W — [geographic source](https://mapcarta.com/21481774); approximate place only, not a navigational fix or exclusion boundary.
+
+### 10. Punta Arenas / western shoals
+
+**Type:** hazard · [Waypoints guide, p. 35](../waypoints-svi-cruising-guide-2022.pdf#page=39) · Guide notes a possible settled-condition day stop south of Punta Arenas but shoals extend more than three nautical miles NW. No assumed north-coast overnight; current charts, weather and legal access must be checked. Marker references NOAA station locality, not safe water.
+
+**Map reference:** 18.1124° N, 65.5759° W — [geographic source](https://www.tidesandcurrents.noaa.gov/tide_predictions.html?gid=1750); approximate place only, not a navigational fix or exclusion boundary.
+
+### 11. Mosquito Pier / north-coast hazards
+
+**Type:** hazard · [Waypoints guide, p. 35](../waypoints-svi-cruising-guide-2022.pdf#page=39) · Old Navy pier extends over a nautical mile offshore with unmarked reefs to east. No viable north-coast overnight per guide. Do not use as fallback, verify hazards on official chart.
+
+**Map reference:** 18.1489° N, 65.5149° W — [geographic source](https://www.tidesandcurrents.noaa.gov/tide_predictions.html?gid=1750); approximate place only, not a navigational fix or exclusion boundary.
+
+### 12. Cayo Real / shallow passage — OFF LIMITS
+
+**Type:** hazard · [Waypoints guide, p. 37](../waypoints-svi-cruising-guide-2022.pdf#page=41) · Do not take Salacia through shallow passage or north side toward town dock. This is an island marker, not exclusion boundaries; see guide chart and current official chart.
+
+**Map reference:** 18.0886° N, 65.4727° W — [geographic source](https://mapcarta.com/es/21472390); approximate place only, not a navigational fix or exclusion boundary.
+
+### 13. Green Store / Esperanza provisioning and shore access
+
+**Type:** provisioning · [Waypoints guide, p. 37–39](../waypoints-svi-cruising-guide-2022.pdf#page=41) · Green Store, about a third-mile walk toward Route 997, historical basic groceries and ice. [Directory listing](https://www.todosbiz.com/en-PR/the-green-store-787-741-8211) 787-741-8211, daily 09:00–21:00 (confirm holidays). Visitor reference: Vieques Conservation & Historical Trust next to Duffy's, [VCHT](https://www.vcht.org/). Small dinghy dock only if safe and authorized; no verified yacht diesel/water dock. **Map reference:** 18.0982° N, 65.4715° W, [Green Store building locality](https://mapcarta.com/W528116392); not a yacht approach or other facility position.
+
+### 14. Isla Chiva — NO LANDING (UXO)
+
+**Type:** hazard · [Guide p. 42](../waypoints-svi-cruising-guide-2022.pdf#page=46). No landing on Isla Chiva, no yacht passage through the shallow water between island and Vieques. Check current official closures and charts. **Map reference:** 18.1072° N, 65.384° W ([geographic source](https://www.geonames.org/4565586)); not a restriction boundary or navigation fix.
 
 ## Overnight, fuel and water
 
-**Major open issue:** no suitable, bookable overnight rental mooring has been verified. Do not promise or assume one. Waypoints must approve the lawful alternate anchoring/berthing arrangement; do not proceed if no safe confirmed overnight site.
+**Major open issue:** the six historical private rental moorings in Esperanza are promising, but no suitable, bookable overnight rental mooring has been verified for 2026–27. Confirm manager via Waypoints; see printed page 37 for the original contact. No north-shore overnight option supported by the guide. Do not promise or assume one. Waypoints must approve the lawful alternate anchoring/berthing arrangement; do not proceed if no safe confirmed overnight site.
+
+## Passage to Vieques
+
+[Waypoints guide, p. 35–36](../waypoints-svi-cruising-guide-2022.pdf#page=39): historical routes from Culebra/Culebrita to Punta Este 11–13 NM (9.4 NM exposed), then Chiva 7.4, Sun Bay 12, Esperanza 13 NM. Our route from St. Croix is **not** in guide. Punta Este shoals, unmarked reefs on south coast around Cayo Conejo, Ensenada Honda and Punta Conejo and fishing traps are hazards. Its historical offshore clearances (0.5–1 NM near Punta Este, ~0.75 NM south coast) are NOT safe-route specifications; chart current restricted-water boundaries and reefs independently. Aim for high-sun reef approach 10–14 AST; if ETA cannot meet safe light or restrictions, stay where safely secured and revise route. No entry into restricted waters.
 
 ## Weather and safe sailing
 

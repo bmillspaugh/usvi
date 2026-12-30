@@ -284,13 +284,14 @@
         "id": "esperanza",
         "island": "vieques",
         "name": "Esperanza / Puerto Real",
-        "category": "anchorage",
-        "description": "Anchorage candidate; public moorings not reported by Noonsite (2020); current permission and safety unverified",
+        "category": "mooring",
+        "description": "2022 guide reported six private rental moorings; current availability, rating and fee unverified; legal sand fallback only if authorized.",
         "url": "https://www.noonsite.com/place/puerto-rico/spanish-virgin-islands/vieques/view/docking/",
         "verification": "approximate geographic location; not a navigation waypoint",
         "coordinate_accuracy": "approximate-place",
         "number": 1,
-        "coordinate_source": "Existing approximate editorial marker; not chart validated"
+        "coordinate_source": "Existing approximate editorial marker; not chart validated",
+        "guide_source": "Waypoints SVI guide (Feb 2022)"
       }
     },
     {
@@ -307,12 +308,13 @@
         "island": "vieques",
         "name": "Sun Bay",
         "category": "snorkel",
-        "description": "South-coast candidate",
+        "description": "Calm south-coast day stop; shallow bar/rocks, south swell; historical moorings gone.",
         "url": null,
         "verification": "approximate geographic location; not a navigation waypoint",
         "coordinate_accuracy": "approximate-place",
         "number": 2,
-        "coordinate_source": "Existing approximate editorial marker; not chart validated"
+        "coordinate_source": "Existing approximate editorial marker; not chart validated",
+        "guide_source": "Waypoints SVI guide (Feb 2022)"
       }
     },
     {
@@ -329,12 +331,13 @@
         "island": "vieques",
         "name": "Mosquito Bay",
         "category": "activity",
-        "description": "Optional authorized bioluminescence tour",
+        "description": "Licensed shore kayak tour only; no yacht entry.",
         "url": null,
         "verification": "approximate geographic location; not a navigation waypoint",
         "coordinate_accuracy": "approximate-place",
         "number": 3,
-        "coordinate_source": "Existing approximate editorial marker; not chart validated"
+        "coordinate_source": "Existing approximate editorial marker; not chart validated",
+        "guide_source": "Waypoints SVI guide (Feb 2022)"
       }
     },
     {
@@ -349,14 +352,15 @@
       "properties": {
         "id": "ensenada-honda-v",
         "island": "vieques",
-        "name": "Ensenada Honda (Vieques)",
-        "category": "anchorage",
-        "description": "Reference only, not an approved fallback: restricted waters and unexploded ordnance hazards require current official checks.",
+        "name": "Ensenada Honda (Vieques) — OFF LIMITS",
+        "category": "hazard",
+        "description": "ENTIRE ENSENADA HONDA OFF LIMITS per guide; UXO hazard. Never use as a fallback.",
         "url": null,
         "verification": "approximate geographic location; not a navigation waypoint",
         "coordinate_accuracy": "approximate-place",
         "number": 4,
-        "coordinate_source": "Existing approximate editorial marker; not chart validated"
+        "coordinate_source": "Existing approximate editorial marker; not chart validated",
+        "guide_source": "Waypoints SVI guide (Feb 2022)"
       }
     },
     {
@@ -373,12 +377,13 @@
         "island": "culebra",
         "name": "Ensenada Honda (Culebra)",
         "category": "anchorage",
-        "description": "Harbor reference; charted approaches required",
+        "description": "Town harbor; all town balls reported private in 2022; confirm legal sand anchorage and charted approach.",
         "url": null,
         "verification": "approximate geographic location; not a navigation waypoint",
         "coordinate_accuracy": "approximate-place",
         "number": 1,
-        "coordinate_source": "Existing approximate editorial marker; not chart validated"
+        "coordinate_source": "Existing approximate editorial marker; not chart validated",
+        "guide_source": "Waypoints SVI guide (Feb 2022)"
       }
     },
     {
@@ -393,14 +398,15 @@
       "properties": {
         "id": "dakity",
         "island": "culebra",
-        "name": "Dakity",
+        "name": "Dakity — north field candidate only",
         "category": "mooring",
-        "description": "Overnight public mooring restrictions unverified",
+        "description": "Northern field candidate only; SOUTHERN field OFF LIMITS; overnight public mooring eligibility unverified.",
         "url": null,
         "verification": "approximate geographic location; not a navigation waypoint",
         "coordinate_accuracy": "approximate-place",
         "number": 2,
-        "coordinate_source": "Existing approximate editorial marker; not chart validated"
+        "coordinate_source": "Existing approximate editorial marker; not chart validated",
+        "guide_source": "Waypoints SVI guide (Feb 2022)"
       }
     },
     {
@@ -417,12 +423,13 @@
         "island": "culebra",
         "name": "Culebrita",
         "category": "snorkel",
-        "description": "Fair-weather day-sail candidate",
+        "description": "Calm-weather Tortuga / daytime snorkeling; avoid north/east swell, Cayo Botella UXO no landing; no assumed overnight.",
         "url": null,
         "verification": "approximate geographic location; not a navigation waypoint",
         "coordinate_accuracy": "approximate-place",
         "number": 3,
-        "coordinate_source": "Existing approximate editorial marker; not chart validated"
+        "coordinate_source": "Existing approximate editorial marker; not chart validated",
+        "guide_source": "Waypoints SVI guide (Feb 2022)"
       }
     },
     {
@@ -439,12 +446,13 @@
         "island": "culebra",
         "name": "Cayo Luis Peña",
         "category": "snorkel",
-        "description": "Protected reef area; verify restrictions",
+        "description": "Southwest fair-weather snorkel; strong currents and unreliable historical balls.",
         "url": null,
         "verification": "approximate geographic location; not a navigation waypoint",
         "coordinate_accuracy": "approximate-place",
         "number": 4,
-        "coordinate_source": "Existing approximate editorial marker; not chart validated"
+        "coordinate_source": "Existing approximate editorial marker; not chart validated",
+        "guide_source": "Waypoints SVI guide (Feb 2022)"
       }
     },
     {
@@ -516,6 +524,414 @@
         "coordinate_source": "Approximate Esperanza waterfront locality, not independently geocoded",
         "coordinate_accuracy": "approximate-place",
         "verification": "Place reference only; not navigational position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.2552,
+          18.298
+        ]
+      },
+      "properties": {
+        "id": "almodovar",
+        "island": "culebra",
+        "name": "Bahía de Almodóvar",
+        "category": "mooring",
+        "number": 6,
+        "description": "Sheltered reef basin; historical public balls, narrow approach. Current access, overnight eligibility and condition unverified.",
+        "url": "https://geo.mytopo.com/feature/puerto-rico/culebra/bay/1609559/bahia-de-almodovar/",
+        "coordinate_source": "https://geo.mytopo.com/feature/puerto-rico/culebra/bay/1609559/bahia-de-almodovar/",
+        "coordinate_accuracy": "approximate-place",
+        "verification": "Geographic place only; no verified berth, approach or exclusion boundary",
+        "guide_source": "Waypoints SVI guide (Feb 2022), printed p. 23–24",
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.3181,
+          18.3317
+        ]
+      },
+      "properties": {
+        "id": "flamenco",
+        "island": "culebra",
+        "name": "Bahía Flamenco / beach",
+        "category": "snorkel",
+        "number": 7,
+        "description": "North-facing beach; calm-weather day visit only; avoid north swell and surf.",
+        "url": "https://en.wikipedia.org/wiki/Flamenco_Beach",
+        "coordinate_source": "https://en.wikipedia.org/wiki/Flamenco_Beach",
+        "coordinate_accuracy": "approximate-place",
+        "verification": "Geographic place only; no verified berth, approach or exclusion boundary",
+        "guide_source": "Waypoints SVI guide (Feb 2022), printed p. 25–26",
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.3204,
+          18.3175
+        ]
+      },
+      "properties": {
+        "id": "tamarindo",
+        "island": "culebra",
+        "name": "Bahía Tamarindo",
+        "category": "snorkel",
+        "number": 8,
+        "description": "Snorkel in calm water; shallow inner buoys unsuitable for monohull; exposed SE.",
+        "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1609584",
+        "coordinate_source": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1609584",
+        "coordinate_accuracy": "approximate-place",
+        "verification": "Geographic place only; no verified berth, approach or exclusion boundary",
+        "guide_source": "Waypoints SVI guide (Feb 2022), printed p. 27–28",
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.3298,
+          18.326
+        ]
+      },
+      "properties": {
+        "id": "carlos-rosario",
+        "island": "culebra",
+        "name": "Playa Carlos Rosario",
+        "category": "snorkel",
+        "number": 9,
+        "description": "Reef snorkeling; north swell exposure; historical day buoys only.",
+        "url": "https://mapcarta.com/W426918363",
+        "coordinate_source": "https://mapcarta.com/W426918363",
+        "coordinate_accuracy": "approximate-place",
+        "verification": "Geographic place only; no verified berth, approach or exclusion boundary",
+        "guide_source": "Waypoints SVI guide (Feb 2022), printed p. 27–28",
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.2843,
+          18.2827
+        ]
+      },
+      "properties": {
+        "id": "malena",
+        "island": "culebra",
+        "name": "Ensenada Malena — OFF LIMITS",
+        "category": "hazard",
+        "number": 10,
+        "description": "OFF LIMITS per Waypoints guide; not a harbor alternative.",
+        "url": "https://mapcarta.com/21474218",
+        "coordinate_source": "https://mapcarta.com/21474218",
+        "coordinate_accuracy": "approximate-place",
+        "verification": "Geographic place only; no verified berth, approach or exclusion boundary",
+        "guide_source": "Waypoints SVI guide (Feb 2022), printed p. 22",
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.30002,
+          18.30164
+        ]
+      },
+      "properties": {
+        "id": "dewey-provisions",
+        "island": "culebra",
+        "name": "Colmado Milka / Dewey provisioning",
+        "category": "provisioning",
+        "number": 11,
+        "description": "Milka shop geographic reference; other grocers and dinghy gasoline nearby; no yacht fuel dock.",
+        "url": "https://www.mercadoguayabas.org/market/colmado-milka",
+        "coordinate_accuracy": "approximate-shop",
+        "coordinate_source": "Waze published Plus Code 8M2X+MX5 (77CP prefix), decoded cell center; https://www.waze.com/live-map/directions/pr/culebra/culebra/colmado-y-carniceria-milka?to=place.ChIJzWiaI4_oBIwR9DZyKSlLNWo",
+        "verification": "Individual positions and services pending",
+        "guide_source": "Waypoints SVI guide (Feb 2022), pp. 5, 16",
+        "contact": "787-742-2253; listed Mon–Sat 07:00–18:00, Sun 07:00–13:00; confirm holiday hours"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.3863,
+          18.1111
+        ]
+      },
+      "properties": {
+        "id": "chiva",
+        "island": "vieques",
+        "name": "Bahía de la Chiva",
+        "category": "snorkel",
+        "number": 6,
+        "description": "Conditional south-coast visit; UXO restrictions and legal access must be confirmed; no Isla Chiva landing.",
+        "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1612876",
+        "coordinate_source": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1612876",
+        "coordinate_accuracy": "approximate-place",
+        "verification": "Geographic place only; no verified berth, approach or exclusion boundary",
+        "guide_source": "Waypoints SVI guide (Feb 2022), printed p. 42–43",
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.3038,
+          18.1314
+        ]
+      },
+      "properties": {
+        "id": "salina-sur",
+        "island": "vieques",
+        "name": "Bahía Salina del Sur — OFF LIMITS",
+        "category": "hazard",
+        "number": 7,
+        "description": "UXO area; off limits, not an overnight, transit or snorkel option.",
+        "url": "https://mapcarta.com/21481756",
+        "coordinate_source": "https://mapcarta.com/21481756",
+        "coordinate_accuracy": "approximate-place",
+        "verification": "Geographic place only; no verified berth, approach or exclusion boundary",
+        "guide_source": "Waypoints SVI guide (Feb 2022), printed p. 35",
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.3049,
+          18.1433
+        ]
+      },
+      "properties": {
+        "id": "icacos",
+        "island": "vieques",
+        "name": "Bahía Icacos — OFF LIMITS",
+        "category": "hazard",
+        "number": 8,
+        "description": "UXO area; keep clear.",
+        "url": "https://mapcarta.com/21476588",
+        "coordinate_source": "https://mapcarta.com/21476588",
+        "coordinate_accuracy": "approximate-place",
+        "verification": "Geographic place only; no verified berth, approach or exclusion boundary",
+        "guide_source": "Waypoints SVI guide (Feb 2022), printed p. 35",
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.2971,
+          18.1441
+        ]
+      },
+      "properties": {
+        "id": "salinas",
+        "island": "vieques",
+        "name": "Bahía Salinas — OFF LIMITS",
+        "category": "hazard",
+        "number": 9,
+        "description": "UXO area; keep clear.",
+        "url": "https://mapcarta.com/21481774",
+        "coordinate_source": "https://mapcarta.com/21481774",
+        "coordinate_accuracy": "approximate-place",
+        "verification": "Geographic place only; no verified berth, approach or exclusion boundary",
+        "guide_source": "Waypoints SVI guide (Feb 2022), printed p. 35",
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.5759,
+          18.1124
+        ]
+      },
+      "properties": {
+        "id": "punta-arenas",
+        "island": "vieques",
+        "name": "Punta Arenas / western shoals",
+        "category": "hazard",
+        "number": 10,
+        "description": "Shoals extend far offshore; only consider lawful settled day stop south of point, not overnight.",
+        "url": "https://www.tidesandcurrents.noaa.gov/tide_predictions.html?gid=1750",
+        "coordinate_source": "https://www.tidesandcurrents.noaa.gov/tide_predictions.html?gid=1750",
+        "coordinate_accuracy": "approximate-place",
+        "verification": "Geographic place only; no verified berth, approach or exclusion boundary",
+        "guide_source": "Waypoints SVI guide (Feb 2022), printed p. 35",
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.5149,
+          18.1489
+        ]
+      },
+      "properties": {
+        "id": "mosquito-pier",
+        "island": "vieques",
+        "name": "Mosquito Pier / north-coast hazards",
+        "category": "hazard",
+        "number": 11,
+        "description": "Pier extends over a mile; unmarked reefs east; no overnight plan.",
+        "url": "https://www.tidesandcurrents.noaa.gov/tide_predictions.html?gid=1750",
+        "coordinate_source": "https://www.tidesandcurrents.noaa.gov/tide_predictions.html?gid=1750",
+        "coordinate_accuracy": "approximate-place",
+        "verification": "Geographic place only; no verified berth, approach or exclusion boundary",
+        "guide_source": "Waypoints SVI guide (Feb 2022), printed p. 35",
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.4727,
+          18.0886
+        ]
+      },
+      "properties": {
+        "id": "cayo-real",
+        "island": "vieques",
+        "name": "Cayo Real / shallow passage — OFF LIMITS",
+        "category": "hazard",
+        "number": 12,
+        "description": "No yacht passage between Cayo Real and Punta de Tierra or north toward town dock.",
+        "url": "https://mapcarta.com/es/21472390",
+        "coordinate_source": "https://mapcarta.com/es/21472390",
+        "coordinate_accuracy": "approximate-place",
+        "verification": "Geographic place only; no verified berth, approach or exclusion boundary",
+        "guide_source": "Waypoints SVI guide (Feb 2022), printed p. 37",
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.47149,
+          18.09821
+        ]
+      },
+      "properties": {
+        "id": "esperanza-provisions",
+        "island": "vieques",
+        "name": "Green Store / Esperanza provisioning",
+        "category": "provisioning",
+        "number": 13,
+        "description": "Green Store shop reference; historical basic provisions and ice. Other shore services nearby.",
+        "url": "https://mapcarta.com/W528116392",
+        "coordinate_accuracy": "approximate-shop",
+        "coordinate_source": "OpenStreetMap building via Mapcarta https://mapcarta.com/W528116392",
+        "verification": "Individual positions and services pending",
+        "guide_source": "Waypoints SVI guide (Feb 2022), pp. 37–39",
+        "contact": "787-741-8211; directory lists 09:00–21:00 daily; confirm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.9801,
+          18.3433
+        ]
+      },
+      "properties": {
+        "id": "brewers-bay",
+        "island": "st-thomas",
+        "name": "Brewers Bay",
+        "category": "anchorage",
+        "number": 5,
+        "description": "Shorter eastbound return candidate if authorized and suitable, not confirmed overnight.",
+        "url": "https://mapcarta.com/21936370",
+        "coordinate_source": "https://mapcarta.com/21936370",
+        "coordinate_accuracy": "approximate-place",
+        "verification": "Geographic place only; no verified berth, approach or exclusion boundary",
+        "guide_source": "Waypoints SVI guide (Feb 2022), printed p. 7–12",
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.2408,
+          18.325
+        ]
+      },
+      "properties": {
+        "id": "cayo-botella",
+        "island": "culebra",
+        "name": "Cayo Botella — NO LANDING (UXO)",
+        "category": "hazard",
+        "number": 12,
+        "description": "No landing due to historical unexploded ordnance; keep clear of the reefs between Botella and Culebrita. Verify current refuge/UXO closures.",
+        "url": "https://mapcarta.com/es/21472324",
+        "coordinate_source": "https://mapcarta.com/es/21472324",
+        "coordinate_accuracy": "approximate-island",
+        "verification": "Geographic place only, not exclusion boundary",
+        "guide_source": "Waypoints SVI guide (Feb 2022), p. 31",
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.384,
+          18.1072
+        ]
+      },
+      "properties": {
+        "id": "isla-chiva",
+        "island": "vieques",
+        "name": "Isla Chiva — NO LANDING (UXO)",
+        "category": "hazard",
+        "number": 14,
+        "description": "No landing on Isla Chiva, no yacht passage through the shallow water between island and Vieques. Check current official closures and charts.",
+        "url": "https://www.geonames.org/4565586",
+        "coordinate_source": "https://www.geonames.org/4565586",
+        "coordinate_accuracy": "approximate-island",
+        "verification": "Geographic place only, not exclusion boundary",
+        "guide_source": "Waypoints SVI guide (Feb 2022), p. 42",
+        "checked": "2026-12-29"
       }
     }
   ]

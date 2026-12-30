@@ -22,7 +22,7 @@ Arrange groceries **on Dec 30 or before the Dec 31 departure** (holiday hours, d
 
 ## Replenishment
 
-St. Croix is the preferred mid-trip restock if shops are open. Do not depend on Vieques or Culebra for major groceries. Mooring-to-shore access and store hours are unconfirmed.
+St. Croix is the preferred mid-trip restock if shops are open. Do not depend on Vieques or Culebra for major groceries. Mooring-to-shore access and store hours are unconfirmed. The [Waypoints guide (pp. 5, 16, 37)](waypoints-svi-cruising-guide-2022.pdf#page=9) names Colmado Milka, Costa del Sol and Mayra's on Culebra; Green Store for groceries/ice in Esperanza. See [Culebra](islands/culebra.md) and [Vieques](islands/vieques.md) for contact leads and complete guide dining suggestions. Treat these as minor restocks only; no verified yacht diesel or dock water. Dakiti Gas Station historically supplies dinghy gasoline only. Confirm Jan 6 holiday hours.
 
 For each finalized meal add ingredients, quantities, cooking method, estimated prep time and assigned cook.
 

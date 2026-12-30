@@ -49,6 +49,10 @@ Optional shore dining and supplies; shore access from current mooring must be pl
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.331° N, 64.793° W — approximate place only, **not for navigation**.
 
 
+## Guide connection
+
+The [Waypoints Spanish Virgin Islands guide](../waypoints-svi-cruising-guide-2022.pdf#page=11) gives historical distances to Francis Bay from Dewey (34 NM) and Culebrita (30 NM), and Esperanza to Salt Pond (47 NM). It does not establish St. John mooring availability. For the return, apply the [guide's planning weather and reef-entry guidance](../cruising-guide.md); shortened authorized St. Thomas landfall may be safer than pushing on to St. John.
+
 ## Overnight, fuel and water
 
 [NPS quick mooring information](https://www.nps.gov/viis/planyourvisit/quick-mooring-information.htm) describes white/blue-striped balls for vessels up to 60 ft LOA, [overnight payment of $26](https://www.nps.gov/viis/planyourvisit/fees.htm), and no more than seven consecutive nights in one bay. Orange/blue balls are diving/snorkeling use. Confirm current fees, availability, actual LOA, closures and specific use before picking up any ball. Checked Dec 29. North-facing bays may be unsuitable during long-period northeast swell.

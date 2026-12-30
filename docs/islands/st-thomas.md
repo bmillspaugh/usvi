@@ -6,6 +6,8 @@
 
 Select street, satellite, NOAA chart imagery or coarse GEBCO depths using the layer selector. Turn place categories on/off; marker numbers match the list below. Depth layer is illustrative regional relief, not soundings or clearance data.
 
+[Waypoints guide western St. Thomas route](../waypoints-svi-cruising-guide-2022.pdf#page=14) · [Guide mileage and safety notes](../cruising-guide.md).
+
 ## Numbered places on map
 
 ### 1. Frenchtown Marina
@@ -36,6 +38,17 @@ Optional lunch and snorkeling stop in settled conditions. Use authorized mooring
 ### 4. Crown Bay Marina — fuel and water
 
 **Type:** fuel/marina · **Verification:** operator publishes fuel dock, daily 08:00–17:00, +1 340-774-2255, VHF 16/11; confirm holidays, diesel, water and final-return arrangement before relying on it. [Marina website](https://crownbay.com/). [Waterway Guide](https://www.waterwayguide.com/marina/crown-bay-marina-vi) reports dockside water, pumpout and diesel/gas; confirm directly. Operator homepage reference 18°20.001′ N, 64°57.108′ W; general marina location only, **not an approach or fuel-dock waypoint**.
+
+
+### 5. Brewers Bay
+
+**Type:** anchorage · [Waypoints guide, p. 7–12](../waypoints-svi-cruising-guide-2022.pdf#page=11) · Guide gives Dewey 20 NM / Culebrita 15 NM to Brewers Bay. Could shorten eastbound return if weather permits, but no confirmed rental mooring or anchoring suitability. Confirm approval, holding, shelter, airport/other restrictions and clearance; base remains preferred.
+
+**Map reference:** 18.3433° N, 64.9801° W — [geographic source](https://mapcarta.com/21936370); approximate place only, not a navigational fix or exclusion boundary.
+
+## Western St. Thomas passage cautions
+
+[Waypoints guide, p. 9–10](../waypoints-svi-cruising-guide-2022.pdf#page=13): guide describes West Gregerie Channel, Haulover Cut (submerged concrete on both sides), Sandy Point shoals, Greens and Red Point rocks, Flat Cays reef and Sail Rock. Do not navigate by its historical buoy numbers, printed courses or approximate clearance; use current charts, local notices and charter-approved channel. Return from Culebra only if forecast and actual progress support a safe arrival; Brewers Bay, base, Christmas Cove, Francis Bay are distinct options, not interchangeable in swell. See [guide sailing distances](../cruising-guide.md#historical-mileage-reference).
 
 ## Overnight, fuel and water
 

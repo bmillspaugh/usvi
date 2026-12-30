@@ -9,10 +9,12 @@
 1. [St. Thomas](islands/st-thomas.md) — Frenchtown departure, provisioning, final fueling and return.
 2. [St. John](islands/st-john.md) — National Park overnight moorings, swimming and snorkeling.
 3. [St. Croix](islands/st-croix.md) — Christiansted, fuel and paid moorings.
-4. [Vieques](islands/vieques.md) — Esperanza; overnight mooring **not confirmed**.
+4. [Vieques](islands/vieques.md) — Esperanza; 2022 guide reports ~6 private rental balls; current eligibility/availability **not confirmed**.
 5. [Culebra](islands/culebra.md) — Ensenada Honda/Dakity; overnight mooring status and vessel eligibility **not confirmed**.
 
 [Suggest a trip update](https://github.com/bmillspaugh/usvi/issues/new?title=Trip%20update%3A%20) — owner approval required.
+
+**Cruising guide:** [Open the original Waypoints PDF (February 2022)](waypoints-svi-cruising-guide-2022.pdf) · [Guide notes, restrictions, distances and references](cruising-guide.md).
 
 See also: [Boat](boat.md) · [Meals](meals.md) · [Packing](packing.md) · [Flights](flights.md).
 
@@ -25,7 +27,7 @@ See also: [Boat](boat.md) · [Meals](meals.md) · [Packing](packing.md) · [Flig
 | Thu 12/31 | Frenchtown → St. John (Maho/Francis) | 10–15 | 10:00 after briefing | New Year's Eve aboard; short first day. |
 | Fri 1/1 | St. John → Christiansted, St. Croix | 40–50 | 07:00 | Weather-gated exposed passage; verify marina holiday operations. |
 | Sat 1/2 | St. Croix local sailing, Buck Island if permitted | 5–15 (local) | 09:00 | Snorkeling permits and designated-mooring rules to verify; weather buffer. |
-| Sun 1/3 | St. Croix → Vieques (Esperanza region) | 45–60 | 07:00 | **Conditional on approved overnight berth/mooring and safe daylight arrival.** |
+| Sun 1/3 | St. Croix → Vieques (Esperanza region) | 45–60 | 07:00 | **Conditional on verified overnight site, charter permission and safe high-light approach; direct leg not covered by guide.** |
 | Mon 1/4 | Vieques local sailing | 5–15 (local) | 09:00 | Bioluminescent bay optional; weather buffer. |
 | Tue 1/5 | Vieques → Culebra | 20–30 | 08:00 | Select authorized overnight location with confirmed limits. |
 | Wed 1/6 | Culebra local sailing | 5–15 (local) | 09:00 | Culebrita only in suitable conditions; weather buffer. |
@@ -34,9 +36,13 @@ See also: [Boat](boat.md) · [Meals](meals.md) · [Packing](packing.md) · [Flig
 | Sat 1/9 | St. John → St. Thomas | 10–20 | 09:00 | Fuel before closing; nearby overnight only with permission and safe conditions. |
 | Sun 1/10 | Final checkout at Frenchtown | 0–4 | 07:30 if nearby | Approved morning return; target base 08:30, exact deadline to verify. |
 
-**Timing:** all times AST. Planning speed 5–6 kn on uncomplicated legs, lower against wind/swell; add reef-entry and mooring search allowances. Target arrival windows: Dec 31 13:00–15:00; Jan 1 15:00–16:30; Jan 3 15:00–16:30 (only with demonstrated progress); Jan 5 12:00–15:00; Jan 7 14:00–16:00; Jan 9 12:00–14:00. Long legs may not fit daylight at slower average speed: delay/reroute rather than press on. Aim secured by 16:30 or earlier per charter. 
+**Timing:** all times AST. Planning speed 5–6 kn on uncomplicated legs, lower against wind/swell; add reef-entry and mooring search allowances. Target arrival windows: Dec 31 13:00–15:00; Jan 1 15:00–16:30; Jan 3 **aim 10:00–14:00 for unfamiliar reef entry** (45–60 NM makes this unlikely at 5–6 kn; revise with Waypoints rather than force the leg); Jan 5 12:00–14:00 for reef arrival; Jan 7 daylight, high sun if reef entry required; Jan 9 12:00–14:00. Long legs may not fit daylight at slower average speed: delay/reroute rather than press on. Aim secured by 16:30 or earlier per charter. 
 
 Distances are **coarse estimates**, not plotted navigation-leg distances. Exact departure/arrival times and safe passages require a verified charted route, boat performance and up-to-date marine forecast. **Plan to be secured before Waypoints' applicable cutoff; do not assume night sailing is permitted.**
+
+## Waypoints guide: trip-wide safety changes
+
+[Original guide](waypoints-svi-cruising-guide-2022.pdf) (February 2022), pp. 4–6, 13, 22, 35–36: high-sun reef entry recommended **10:00–14:00 AST**. For the eastbound return, the guide suggests seas below 5 ft and wind below 15 kn for comfort; use as conservative planning gates, with actual conditions, captain/charter/company limits and safety taking precedence. If either not met, hold/revise early with Waypoints. The guide's routes start in St. Thomas, not St. Croix. Do not use the older guide waypoints as navigation instructions. **Southern Dakity, Ensenada Malena, entire Ensenada Honda on Vieques, Salina del Sur, Icacos and Salinas are off-limits; never use as fallback.** No yacht passage through shallow Cayo Real/Punta de Tierra or Isla Chiva/Vieques gaps; no landing on Cayo Botella or Isla Chiva. Check current Navy/DRNA/FWS restrictions, reef visibility and reporting requirements. See [guide notes](cruising-guide.md) and the island maps' red hazard symbols; points are not exclusion boundaries.
 
 ## Fuel, water and contingency plan
 
@@ -47,7 +53,7 @@ Start with full tanks; check measured burn after first motor-sail and reserve en
 | Dec 31 | Swell affects St. John: shorter sheltered sail or remain at charter base. |
 | Jan 1 | Offshore crossing or berth not confirmed: remain in suitable St. John/St. Thomas harbor; reconsider St. Croix. |
 | Jan 2 | Buck Island access/permit/swell unsafe: stay Christiansted, replenish and prepare; approved transient slip if mooring unavailable. |
-| Jan 3 | No lawful suitable Vieques overnight, or ETA too late: remain Christiansted; reassess entire island loop with Waypoints. |
+| Jan 3 | No lawful suitable Vieques overnight, or safe high-light ETA cannot be achieved: remain Christiansted; reassess entire island loop with Waypoints. |
 | Jan 4 | Use reserve day and remain in confirmed sheltered overnight location; skip bio-bay. |
 | Jan 5 | Unsafe Culebra passage/arrival: stay in confirmed Vieques harbor if safe, or reassess route with base. |
 | Jan 6 | Skip outer reef/Culebrita; remain sheltered and prepare early return. |
@@ -72,23 +78,23 @@ Optional Buck Island day sail only after checking NPS access, permit and authori
 
 ### Sun Jan 3 · St. Croix to Vieques
 
-The long offshore leg requires a suitable wind/swell forecast, daylight arrival and **verified legal overnight arrangement in Vieques (moorings preferred; anchoring acceptable if authorized and suitable)**. If no authorized overnight option is confirmed, do not rely on an assumed Esperanza rental ball: revise itinerary. **Weather:** see [forecast snapshot](#weather-and-astronomy).
+The long offshore leg requires a suitable wind/swell forecast, daylight arrival and **verified legal overnight arrangement in Vieques (moorings preferred; anchoring acceptable if authorized and suitable)**. The 2022 guide describes roughly six private rental moorings, but neither present availability nor Salacia rating is established. At 45–60 NM the proposed 07:00 start cannot reliably meet high-sun entry at 5–6 kn. Confirm independent charted route, legal safe-light arrival and Waypoints permission; if unavailable, stay Christiansted or revise the loop (e.g. skip St. Croix or Vieques with owner/base approval). No guide route from St. Croix. **Weather:** see [forecast snapshot](#weather-and-astronomy).
 
 ### Mon Jan 4 · Vieques sailing day
 
-Explore the south coast by sail when conditions permit; optional shore meal or permitted bio-bay tour. Keep this day available as a passage-delay buffer. **Weather:** see [forecast snapshot](#weather-and-astronomy).
+Explore legal sections of Sun Bay or Chiva only in settled conditions and after official UXO/access verification; keep out of off-limits bays. Optional shore meal or permitted bio-bay tour. Keep this day available as a passage-delay buffer. **Weather:** see [forecast snapshot](#weather-and-astronomy).
 
 ### Tue Jan 5 · Vieques to Culebra
 
-Sail to Culebra by a charted, daylight route. Verify public mooring permit/eligibility, overnight restrictions and conditions before selecting Ensenada Honda or Dakity. **Weather:** see [forecast snapshot](#weather-and-astronomy).
+Sail to Culebra by a charted, daylight route. Verify public mooring permit/eligibility, overnight restrictions and conditions before selecting Ensenada Honda or **northern Dakity only**. **Weather:** see [forecast snapshot](#weather-and-astronomy).
 
 ### Wed Jan 6 · Culebra sailing and snorkeling
 
-Culebrita, Cayo Luis Peña and sheltered Culebra waters are options, dependent on marine conditions and protected-area regulations. Overnight in a confirmed authorized location. **Weather:** see [forecast snapshot](#weather-and-astronomy).
+Culebrita, Cayo Luis Peña, Tamarindo, Carlos Rosario or Almodóvar are conditional options, dependent on marine conditions and protected-area regulations. Overnight in a confirmed authorized location. **Weather:** see [forecast snapshot](#weather-and-astronomy).
 
 ### Thu Jan 7 · Culebra to St. John
 
-**Eastbound against trades:** build a conservative underway-time allowance; do not assume 6–7 kn average. Return to a suitable NPS mooring if weather permits; otherwise implement early contingency decisions with Waypoints. **Weather:** see [forecast snapshot](#weather-and-astronomy).
+**Eastbound against trades:** guide recommends seas below 5 ft and winds below 15 kn for comfortable return; use conservative decision gates with current conditions. Brewers Bay or Frenchtown is shorter than Francis Bay, if safe and approved. Build a conservative underway-time allowance; do not assume 6–7 kn average. Return to a suitable NPS mooring if weather permits; otherwise implement early contingency decisions with Waypoints. **Weather:** see [forecast snapshot](#weather-and-astronomy).
 
 ### Fri Jan 8 · St. John
 
@@ -136,8 +142,8 @@ Astronomy table is generated during site build from the itinerary date/location 
 
 - **Charter permission:** St. Croix, Vieques and Culebra, qualifications, required waivers, navigation limits, no-night-sailing, pickup/return windows.
 - **Overnight:** written or authoritative confirmation of vessel-length/draft eligibility, overnight legality, fee, capacity, first-come versus reservation status and dinghy access.
-- **Navigation:** modern charted passage tracks, shallow reefs/channel entries, depths, tides, wind and current. Website markers **are not waypoints**.
-- **Safety:** use live marine warnings and observed conditions, vessel/crew capability and sensible reserve fuel; avoid fixed universal wind/wave thresholds.
+- **Navigation:** high-sun reef arrivals, current exclusion boundaries, modern charted passage tracks, shallow reefs/channel entries, depths, tides, wind and current. Website markers **are not waypoints**.
+- **Safety:** use live marine warnings and observed conditions, vessel/crew capability and sensible reserve fuel; use the guide's conservative eastbound reference, not universal safety thresholds.
 - **Contingencies:** shorten local days first. A late eastbound return or missed St. Croix/Vieques weather gate may require dropping an island to make the charter return safely.
 
 [Open confirmations and decisions](https://github.com/bmillspaugh/usvi/blob/main/planning/open-questions.md).

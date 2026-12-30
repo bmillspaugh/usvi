@@ -3,7 +3,7 @@
   "use strict";
   const pageRoot = new URL(".", new URL(document.currentScript.src, location.href));
   const root = new URL("../", pageRoot);
-  const dataUrl = (path) => { const url=new URL(path,root); url.searchParams.set("v","2026-12-29-r2"); return url.href; };
+  const dataUrl = (path) => { const url=new URL(path,root); url.searchParams.set("v","2026-12-29-r3"); return url.href; };
   const islandPages = {
     "st-thomas": "islands/st-thomas/",
     "st-john": "islands/st-john/",
@@ -13,7 +13,7 @@
   };
   const categoryColor = {
     mooring:"#147d71", marina:"#0d5598", anchorage:"#8b5cba",
-    snorkel:"#bd6e18", restaurant:"#9b3754", activity:"#607488"
+    snorkel:"#bd6e18", restaurant:"#9b3754", activity:"#607488", hazard:"#b91c1c", provisioning:"#346d32"
   };
   async function renderMaps() {
     if (!window.L) return;
@@ -60,7 +60,7 @@
         layer.on("load",()=>{if(map.hasLayer(layer))setNote("Planning map only · approximate locations · not for navigation. Dotted line is schematic.");});
       }
       street.addTo(map);
-      const labels={marina:"Marinas / fuel & water",mooring:"Mooring candidates",anchorage:"Anchorage candidates",snorkel:"Snorkeling",restaurant:"Dining",activity:"Activities",fuel:"Fuel",water:"Water"};
+      const labels={marina:"Marinas / fuel & water",mooring:"Mooring candidates",anchorage:"Anchorage candidates",snorkel:"Snorkeling",restaurant:"Dining",activity:"Activities",fuel:"Fuel",water:"Water",hazard:"Hazards / OFF LIMITS",provisioning:"Provisioning / shore services"};
       for(const [key,group] of Object.entries(groups))services[labels[key]||key]=group;
       if(overview){services["Schematic route"]=routeLayer;routeLayer.addTo(map);}
       L.control.layers({"Street":street,"Satellite":satellite,"Nautical chart (NOAA)":chart,"Depths (GEBCO)":bathy},services,{collapsed:true}).addTo(map);

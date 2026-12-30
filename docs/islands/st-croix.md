@@ -41,6 +41,10 @@ Optional day sail; [NPS rules](https://www.nps.gov/buis/learn/management/lawsand
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 17.746° N, 64.704° W — approximate place only, **not for navigation**.
 
 
+## Guide connection
+
+The [Waypoints Spanish Virgin Islands guide](../waypoints-svi-cruising-guide-2022.pdf) does **not** describe St. Croix or the passage from Christiansted to Esperanza. Use independent current charted routing, offshore marine forecast and charter approval. The guide recommends high sun (10:00–14:00) for unfamiliar reef entries; do not leave Christiansted if safe-light entry and lawful overnight Vieques site cannot be confirmed. See [guide summary](../cruising-guide.md).
+
 ## Overnight, fuel and water
 
 St. Croix Marine Center is the preferred candidate for paid moorings and fuel. Reserve and confirm yacht eligibility, holiday staffing, water and pumpout. Saturday Jan 2 before 16:00 is the preferred refueling opportunity if operating normally. [Green Cay Marina](https://tamarindreefstx.com/marina) is a backup for transient slip, gas/diesel and freshwater; call +1 340-718-1453, check current charted entrance and availability. No exact harbor approach is implied.
