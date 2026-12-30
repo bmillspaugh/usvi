@@ -1,0 +1,425 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.94,
+          18.337
+        ]
+      },
+      "properties": {
+        "id": "frenchtown",
+        "island": "st-thomas",
+        "name": "Frenchtown Marina",
+        "category": "marina",
+        "description": "Charter base; docking, fuel and water operations to confirm",
+        "url": null,
+        "verification": "approximate geographic location; not a navigation waypoint",
+        "coordinate_accuracy": "approximate-place"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.957,
+          18.318
+        ]
+      },
+      "properties": {
+        "id": "water-island",
+        "island": "st-thomas",
+        "name": "Water Island / Honeymoon Beach",
+        "category": "anchorage",
+        "description": "Final-night option only if approved",
+        "url": null,
+        "verification": "approximate geographic location; not a navigation waypoint",
+        "coordinate_accuracy": "approximate-place"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.832,
+          18.312
+        ]
+      },
+      "properties": {
+        "id": "christmas-cove",
+        "island": "st-thomas",
+        "name": "Christmas Cove",
+        "category": "snorkel",
+        "description": "Daytime snorkel candidate; reef protection rules apply",
+        "url": null,
+        "verification": "approximate geographic location; not a navigation waypoint",
+        "coordinate_accuracy": "approximate-place"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.745,
+          18.358
+        ]
+      },
+      "properties": {
+        "id": "maho",
+        "island": "st-john",
+        "name": "Maho Bay",
+        "category": "mooring",
+        "description": "NPS paid first-come overnight moorings",
+        "url": "https://www.nps.gov/viis/planyourvisit/quick-mooring-information.htm",
+        "verification": "approximate geographic location; not a navigation waypoint",
+        "coordinate_accuracy": "approximate-place"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.747,
+          18.366
+        ]
+      },
+      "properties": {
+        "id": "francis",
+        "island": "st-john",
+        "name": "Francis Bay",
+        "category": "mooring",
+        "description": "NPS paid first-come overnight moorings",
+        "url": "https://www.nps.gov/viis/planyourvisit/quick-mooring-information.htm",
+        "verification": "approximate geographic location; not a navigation waypoint",
+        "coordinate_accuracy": "approximate-place"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.724,
+          18.365
+        ]
+      },
+      "properties": {
+        "id": "leinster",
+        "island": "st-john",
+        "name": "Leinster Bay / Waterlemon Cay",
+        "category": "snorkel",
+        "description": "Snorkeling; inspect mooring designation",
+        "url": null,
+        "verification": "approximate geographic location; not a navigation waypoint",
+        "coordinate_accuracy": "approximate-place"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.707,
+          18.308
+        ]
+      },
+      "properties": {
+        "id": "salt-pond",
+        "island": "st-john",
+        "name": "Salt Pond Bay",
+        "category": "mooring",
+        "description": "NPS mooring alternative",
+        "url": "https://www.nps.gov/viis/planyourvisit/quick-mooring-information.htm",
+        "verification": "approximate geographic location; not a navigation waypoint",
+        "coordinate_accuracy": "approximate-place"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.793,
+          18.331
+        ]
+      },
+      "properties": {
+        "id": "cruz-bay",
+        "island": "st-john",
+        "name": "Cruz Bay",
+        "category": "restaurant",
+        "description": "Shore dining and services",
+        "url": null,
+        "verification": "approximate geographic location; not a navigation waypoint",
+        "coordinate_accuracy": "approximate-place"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.7,
+          17.746
+        ]
+      },
+      "properties": {
+        "id": "christiansted",
+        "island": "st-croix",
+        "name": "Christiansted / Gallows Bay",
+        "category": "marina",
+        "description": "Harbor reference, not channel entrance fix",
+        "url": null,
+        "verification": "approximate geographic location; not a navigation waypoint",
+        "coordinate_accuracy": "approximate-place"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.699,
+          17.747
+        ]
+      },
+      "properties": {
+        "id": "st-croix-marine",
+        "island": "st-croix",
+        "name": "St. Croix Marine Center",
+        "category": "mooring",
+        "description": "Commercial mooring and fuel candidate",
+        "url": "https://stcroixmarinecenter.com/marina/",
+        "verification": "approximate geographic location; not a navigation waypoint",
+        "coordinate_accuracy": "approximate-place"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.625,
+          17.788
+        ]
+      },
+      "properties": {
+        "id": "buck-island",
+        "island": "st-croix",
+        "name": "Buck Island Reef",
+        "category": "snorkel",
+        "description": "NPS regulated; access/permit requirements",
+        "url": "https://www.nps.gov/buis/index.htm",
+        "verification": "approximate geographic location; not a navigation waypoint",
+        "coordinate_accuracy": "approximate-place"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.704,
+          17.746
+        ]
+      },
+      "properties": {
+        "id": "christiansted-town",
+        "island": "st-croix",
+        "name": "Christiansted Waterfront",
+        "category": "restaurant",
+        "description": "Optional shore dinner",
+        "url": null,
+        "verification": "approximate geographic location; not a navigation waypoint",
+        "coordinate_accuracy": "approximate-place"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.471,
+          18.095
+        ]
+      },
+      "properties": {
+        "id": "esperanza",
+        "island": "vieques",
+        "name": "Esperanza / Puerto Real",
+        "category": "anchorage",
+        "description": "Overnight mooring unverified",
+        "url": null,
+        "verification": "approximate geographic location; not a navigation waypoint",
+        "coordinate_accuracy": "approximate-place"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.46,
+          18.099
+        ]
+      },
+      "properties": {
+        "id": "sun-bay",
+        "island": "vieques",
+        "name": "Sun Bay",
+        "category": "snorkel",
+        "description": "South-coast candidate",
+        "url": null,
+        "verification": "approximate geographic location; not a navigation waypoint",
+        "coordinate_accuracy": "approximate-place"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.449,
+          18.096
+        ]
+      },
+      "properties": {
+        "id": "bio-bay",
+        "island": "vieques",
+        "name": "Mosquito Bay",
+        "category": "activity",
+        "description": "Optional authorized bioluminescence tour",
+        "url": null,
+        "verification": "approximate geographic location; not a navigation waypoint",
+        "coordinate_accuracy": "approximate-place"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.358,
+          18.119
+        ]
+      },
+      "properties": {
+        "id": "ensenada-honda-v",
+        "island": "vieques",
+        "name": "Ensenada Honda (Vieques)",
+        "category": "anchorage",
+        "description": "Alternate region; no confirmed mooring",
+        "url": null,
+        "verification": "approximate geographic location; not a navigation waypoint",
+        "coordinate_accuracy": "approximate-place"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.283,
+          18.302
+        ]
+      },
+      "properties": {
+        "id": "ensenada-honda-c",
+        "island": "culebra",
+        "name": "Ensenada Honda (Culebra)",
+        "category": "anchorage",
+        "description": "Harbor reference; charted approaches required",
+        "url": null,
+        "verification": "approximate geographic location; not a navigation waypoint",
+        "coordinate_accuracy": "approximate-place"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.282,
+          18.287
+        ]
+      },
+      "properties": {
+        "id": "dakity",
+        "island": "culebra",
+        "name": "Dakity",
+        "category": "mooring",
+        "description": "Overnight public mooring restrictions unverified",
+        "url": null,
+        "verification": "approximate geographic location; not a navigation waypoint",
+        "coordinate_accuracy": "approximate-place"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.233,
+          18.315
+        ]
+      },
+      "properties": {
+        "id": "culebrita",
+        "island": "culebra",
+        "name": "Culebrita",
+        "category": "snorkel",
+        "description": "Fair-weather day-sail candidate",
+        "url": null,
+        "verification": "approximate geographic location; not a navigation waypoint",
+        "coordinate_accuracy": "approximate-place"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.334,
+          18.306
+        ]
+      },
+      "properties": {
+        "id": "cayo-luis-pena",
+        "island": "culebra",
+        "name": "Cayo Luis Peña",
+        "category": "snorkel",
+        "description": "Protected reef area; verify restrictions",
+        "url": null,
+        "verification": "approximate geographic location; not a navigation waypoint",
+        "coordinate_accuracy": "approximate-place"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.299,
+          18.304
+        ]
+      },
+      "properties": {
+        "id": "dewey",
+        "island": "culebra",
+        "name": "Dewey",
+        "category": "restaurant",
+        "description": "Optional shore dinner/provisions",
+        "url": null,
+        "verification": "approximate geographic location; not a navigation waypoint",
+        "coordinate_accuracy": "approximate-place"
+      }
+    }
+  ]
+}
