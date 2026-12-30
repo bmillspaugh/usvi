@@ -4,3 +4,5 @@
 .map-note{font-size:0.75rem;padding:0.4rem 0.65rem;background:#fff;color:#333;box-shadow:0 1px 6px #888;max-width:270px}
 .map-pin{background:#0c6076;border:2px solid white;border-radius:50%;box-shadow:0 1px 4px #333;color:white;font:bold 12px sans-serif;text-align:center;line-height:24px;width:24px;height:24px;}
 @media(max-width:600px){.trip-map{height:375px;}}
+
+.leaflet-control-layers{font-size:0.78rem;max-width:220px}.leaflet-control-layers label{margin:0.35em 0}.leaflet-container .leaflet-control-attribution{font-size:10px;max-width:85%;white-space:normal}.map-note{max-width:230px;border-radius:5px}.leaflet-popup-content{max-width:220px}.leaflet-popup-content p{margin:0.5rem 0}

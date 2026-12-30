@@ -1,37 +1,39 @@
 # Decisions and open confirmations
 
+Updated December 29, 2026. Crew-confirmed decisions are distinct from operator/berth confirmation.
+
 ## Confirmed from crew
 
-- Dec 31, 2026 → Jan 10, 2027; Frenchtown, St. Thomas return.
-- Waypoints Yacht Charters; Salacia, 2023 Dufour 470 four-cabin monohull with watermaker.
-- Four adults; two experienced sailors.
-- Prioritize sailing and snorkeling; a few shore meals.
+- Dec 31, 2026–Jan 10, 2027, Frenchtown, St. Thomas. Early boarding/night aboard on Dec 30 arranged.
+- Salacia, 2023 Dufour 470 four-cabin monohull, watermaker aboard, Waypoints Yacht Charters.
+- Five adults; two independently qualified skippers.
+- Moorings preferred; lawful, suitable anchoring acceptable if rental mooring unavailable.
+- Sailing/snorkeling first; 2–3 dinners ashore.
+- Jan 10 morning return expressly approved. Earlier return is a weather contingency.
 - Desired overnights: St. John, St. Croix, Vieques, Culebra.
-- GitHub public repo is the single source of truth; nontechnical guests need a shareable website.
+- Public GitHub repo is the source of truth; free GitHub Pages; selectable street, satellite, nautical charts and depths.
+- Crew can propose updates, subject to owner approval before merging.
+- Five arriving STT Dec 30 around similar times, shared taxi, early boarding confirmed. See travel page.
 
-## Critical — answer or verify before treating itinerary as final
+## Confirm before departure
 
-1. Exact charter boarding/checkout and base-return requirements; may Saturday Jan 9 night be away from Frenchtown?
-2. Written approval for St. Croix, Vieques and Culebra and requirements for second qualified skipper/waivers.
-3. Is a **confirmed overnight paid mooring required at every stop**, or are authorized free moorings / anchoring acceptable as fallback, especially Vieques?
-4. Mooring status, safe load/length rating, holiday availability, and permits for Christiansted, Esperanza, Culebra and St. John.
-5. Confirm Salacia's **actual keel draft, LOA, engine range, dinghy and watermaker output** against charter inventory.
-6. Verify charted passage distances and reef approaches from current official ENCs; replace schematic map routes only after authorized chart review.
-7. Confirm customs / PR & USVI arrival procedures with Waypoints / relevant authorities.
+1. Exact Jan 10 dock/checkout time, Saturday night away from base permission, fueling and checkout instructions.
+2. Charter cruising permission for St. Croix, Vieques and Culebra; waivers, reporting, no-night-sailing policy and insurance limits. Independent skipper qualification confirmed by crew, charter acceptance separate.
+3. Reserve St. Croix Marine Center mooring; verify holiday hours, vessel rating, fuel/water/dinghy access.
+4. Esperanza overnight rental mooring unverified; anchoring fallback only after Waypoints approval, legality, current charts and conditions checks. Culebra overnight mooring also unverified; no overnight use of day-use buoys.
+5. Verify actual draft, LOA, tank capacities, fuel burn, watermaker output, safety inventory.
+6. Plot and review all passages on current official charts; website schematic route and approximate places are not navigation fixes.
+7. Confirm USVI/Puerto Rico reporting requirements with Waypoints and relevant authorities.
+8. Verify NPS overnight availability and Buck Island permit; confirm operating hours and reservations for meals.
+9. Confirm flight times, baggage rendezvous, base access and shared taxi.
 
-## Crew planning
+## Crew preferences still open
 
-8. Arrival/departure flight timing and pre-charter lodging logistics (share only non-sensitive summaries).
-9. Dietary restrictions, alcohol/food preference, willingness to cook underway and grocery delivery preference.
-10. Crew interest in Bio Bay, Buck Island, Culebrita; budget for paid moorings/experiences.
-11. Desired public site name/domain; whether map needs downloadable offline PDF/GPX reference exports (explicitly labeled not for navigation).
-12. Map-layer preferences (satellite, depth soundings/bathymetry, contours, weather overlays), and willingness to use third-party tile services with usage/licensing limits.
-13. Who may edit the public repo; who needs read-only access.
+- Dietary restrictions, beverages, provisioning/delivery, dinner budget.
+- Remaining flight numbers/times (keep booking references and personal details private).
+- Interest in optional bio-bay tour, Buck Island, Culebrita.
+- Offline official navigation charts and backup communications.
 
 ## Working principles
 
-- No invented waypoint precision or hourly forecast.
-- All public claims identify verified vs provisional status and source/last-checked dates.
-- Check `main` before changes; use GitHub as authoritative source of decisions.
-- Keep editorial metadata in public repo; never imply a folder is private.
-- Publish Markdown/GeoJSON as a static site with interactive maps via GitHub Pages once enabled.
+Use current main as authoritative. Record decisions and sources. Public repository is not private. No invented GPS fixes, mooring-ball positions, or forecasts. Owner approval for crew proposals.

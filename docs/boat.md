@@ -1,6 +1,6 @@
 # Salacia and charter
 
-**2023 Dufour 470, four-cabin monohull** · Waypoints Yacht Charters · Four adults, including two experienced sailors · Watermaker reported aboard.
+**2023 Dufour 470, four-cabin monohull** · Waypoints Yacht Charters · Five adults, including two independently qualified skippers · Watermaker reported aboard.
 
 ## Vessel details to confirm against charter inventory
 
@@ -22,7 +22,7 @@ Do not treat unverified listing specifications as measurements of this particula
 
 ## Mandatory charter confirmations
 
-Document skipper approvals (including any required second skipper), permitted Puerto Rico/St. Croix cruising grounds, any special waivers, no-night-sailing and daylight arrival requirements, mandatory check-in time, permitted overnight moorings, fuel/pumpout policies, dinghy/outboard and reefing systems. Confirm whether the Jan 10 morning handover allows a Jan 9 night **away from the base**. 
+Both skippers are independently qualified (crew confirmed); document Waypoints' acceptance, permitted Puerto Rico/St. Croix cruising grounds, any special waivers, no-night-sailing and daylight arrival requirements, mandatory check-in time, permitted overnight moorings, fuel/pumpout policies, dinghy/outboard and reefing systems. Jan 10 morning return approved. Confirm exact deadline and whether Jan 9 night away from base is permitted. Dec 30 early boarding arranged. 
 
 ## Operating checklist
 

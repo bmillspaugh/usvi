@@ -1,10 +1,10 @@
 # Meals and provisioning
 
-Crew: four adults; sailing-first itinerary; most meals aboard; optional 2–3 shore meals; watermaker on board.
+Crew: five adults; sailing-first itinerary; most meals aboard; 2–3 dinners ashore; watermaker on board.
 
 ## Initial provisioning at St. Thomas
 
-Arrange groceries **before the Dec 31 departure** (holiday hours, delivery and cold-chain must be verified). Prioritize 10-day menu plus emergency dry food. Reserve refrigerator/freezer capacity for perishables. Confirm galley equipment and whether a grill is fitted.
+Arrange groceries **on Dec 30 or before the Dec 31 departure** (holiday hours, delivery and cold-chain must be verified). Prioritize 10-day menu plus emergency dry food. Reserve refrigerator/freezer capacity for perishables. Confirm galley equipment and whether a grill is fitted.
 
 ## Flexible menu
 
@@ -23,3 +23,17 @@ Arrange groceries **before the Dec 31 departure** (holiday hours, delivery and c
 St. Croix is the preferred mid-trip restock if shops are open. Do not depend on Vieques or Culebra for major groceries. Mooring-to-shore access and store hours are unconfirmed.
 
 For each finalized meal add ingredients, quantities, cooking method, estimated prep time and assigned cook.
+
+## Working provisioning quantities
+
+Five adults, 11 nights including early boarding: plan 11 breakfasts, about 50 lunch portions, 8–9 cooked dinners aboard including Dec 30, plus emergency meals.
+
+- Breakfast: 30 eggs, bread and tortillas, 1 kg oatmeal, 10 yogurt portions, 20–25 fruit portions, coffee/tea.
+- Lunch: 30 wraps, 2 loaves bread, 10 cans tuna/beans, about 2 kg deli/cheese, vegetables, crackers.
+- Dinner: protein and legumes for 40–45 servings, 2 kg pasta, 2 kg rice, 6–8 canned tomatoes, 8 cans beans, vegetables, oil and spices. Use perishables first; keep at least three meals shelf-stable.
+- Snacks: nuts, fruit, granola bars, crackers, enough for offshore passages.
+- Drinking water: independent reserve of approximately 30–40 L potable water for two days of drinking for five, plus additional water for heat/cooking. Replenish based on actual consumption, tank capacity and watermaker output; never rely on watermaker alone.
+- Aim for shore dinners Christiansted Jan 1/2, Esperanza Jan 3/4, Dewey Jan 5/6; choose two with a third optional, conditional on weather and access.
+- Prepare easy passage meals ahead of Jan 1, 3, 5, 7. Avoid hot galley work underway in rough seas.
+
+Starting quantities, not orders; verify dietary needs, beverages and refrigerator capacity.

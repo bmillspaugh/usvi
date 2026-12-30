@@ -1,15 +1,26 @@
 # Flights and ground logistics
 
-**No private travel/booking details should be published in this repository.**
+**Five travelers · Wednesday Dec 30 arrival · early boarding aboard Salacia arranged · Sunday Jan 10 morning return approved.**
 
-Trip aboard: Dec 31, 2026 to Jan 10, 2027. Arrival/departure flights, preferred airport, arrival hotel, ground transportation and crew rendezvous **not yet supplied**.
+| Traveler origin | Outbound Dec 30 | Return Jan 10 |
+|---|---|---|
+| New York JFK (1) | Delta DL1930 JFK → STT | Delta DL1950 STT → JFK |
+| Providence (1) | Arriving STT around similar time | Confirm privately |
+| Michigan (2) | Arriving STT around similar time | Confirm privately |
+| California (1) | Arriving STT around similar time | Confirm privately |
 
-## Logistics checklist
-- [ ] Arrival day/time and airport, sufficient buffer for holiday disruptions
-- [ ] Dec 30 hotel if arriving before charter
-- [ ] Taxi or transfer to Frenchtown
-- [ ] Grocery delivery or shopping window prior to Dec 31 boarding
-- [ ] Airport transfer after Jan 10 handover
-- [ ] Travel insurance and charter documentation
+Flight identifiers supplied by crew; exact schedules and gates must be checked in airline apps. St. Thomas and Puerto Rico are AST (UTC−4), one hour ahead of Eastern Standard Time.
 
-Published pages may show shared approximate arrival/departure times once agreed, but not full confirmation codes or identifying documents.
+## Dec 30
+- Meet in STT baggage claim/ground transportation after all five arrive; coordinate privately if a flight is delayed.
+- Shared taxi to Waypoints at Frenchtown Marina. Request capacity for five people and sailing luggage.
+- Early boarding and sleep aboard Salacia arranged; confirm base contact and after-hours access.
+- Confirm groceries pickup/delivery and cold storage; stow supplies and fill drinking-water reserves.
+
+## Jan 10
+- Planning target base arrival 08:30 AST if compatible with Waypoints' exact deadline. If weather/timing is uncertain, return Jan 9.
+- Inspection, refueling and checkout; remove all gear.
+- Arrange airport transportation, allowing airline-recommended check-in time, USVI departure inspection and contingency time.
+- DL1950 home; other travelers coordinate departures individually.
+
+Public website: never post booking references, names associated with travel details, passports, home addresses, personal contacts or confidential charter paperwork.

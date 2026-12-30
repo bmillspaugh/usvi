@@ -4,6 +4,8 @@
 
 <div class="trip-map" data-map="st-john"></div>
 
+Select street, satellite, NOAA chart imagery or coarse GEBCO depths using the layer selector. Turn place categories on/off; marker numbers match the list below. Depth layer is illustrative regional relief, not soundings or clearance data.
+
 ## Numbered places on map
 
 ### 1. Maho Bay
@@ -12,7 +14,7 @@
 
 First-night candidate, turtle snorkeling. NPS first-come overnight mooring, subject to limits and conditions.
 
-**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Coordinates:** approximate geographic markers only, not mooring-ball positions.
+**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.358° N, 64.745° W — approximate place only, **not for navigation**.
 
 ### 2. Francis Bay
 
@@ -20,7 +22,7 @@ First-night candidate, turtle snorkeling. NPS first-come overnight mooring, subj
 
 Preferred return overnight; NPS moorings subject to availability.
 
-**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Coordinates:** approximate geographic markers only, not mooring-ball positions.
+**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.366° N, 64.747° W — approximate place only, **not for navigation**.
 
 ### 3. Leinster / Waterlemon Cay
 
@@ -28,7 +30,7 @@ Preferred return overnight; NPS moorings subject to availability.
 
 Snorkeling stop; check day-use versus overnight mooring designation.
 
-**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Coordinates:** approximate geographic markers only, not mooring-ball positions.
+**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.365° N, 64.724° W — approximate place only, **not for navigation**.
 
 ### 4. Salt Pond Bay
 
@@ -36,7 +38,7 @@ Snorkeling stop; check day-use versus overnight mooring designation.
 
 Alternative to north-shore bays where conditions and permits favor it.
 
-**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Coordinates:** approximate geographic markers only, not mooring-ball positions.
+**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.308° N, 64.707° W — approximate place only, **not for navigation**.
 
 ### 5. Cruz Bay
 
@@ -44,12 +46,12 @@ Alternative to north-shore bays where conditions and permits favor it.
 
 Optional shore dining and supplies; shore access from current mooring must be planned.
 
-**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Coordinates:** approximate geographic markers only, not mooring-ball positions.
+**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.331° N, 64.793° W — approximate place only, **not for navigation**.
 
 
 ## Overnight, fuel and water
 
-NPS overnight moorings are first-come, subject to payment/length and local rules; verify each bay's mooring designation.
+[NPS quick mooring information](https://www.nps.gov/viis/planyourvisit/quick-mooring-information.htm) describes white/blue-striped balls for vessels up to 60 ft LOA, overnight payment, and no more than seven consecutive nights in one bay. Orange/blue balls are diving/snorkeling use. Confirm current fees, availability, actual LOA, closures and specific use before picking up any ball. Checked Dec 29. North-facing bays may be unsuitable during long-period northeast swell.
 
 ## Weather and safe sailing
 

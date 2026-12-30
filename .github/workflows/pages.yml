@@ -19,7 +19,9 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install MkDocs
-        run: pip install 'mkdocs>=1.6,<2' 'mkdocs-material>=9.6,<10'
+        run: pip install 'mkdocs>=1.6,<2' 'mkdocs-material>=9.6,<10' 'ephem>=4.1,<5'
+      - name: Generate astronomy table
+        run: python scripts/build_astronomy.py
       - name: Build website
         run: mkdocs build --strict
       - uses: actions/configure-pages@v5

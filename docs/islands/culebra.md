@@ -4,6 +4,8 @@
 
 <div class="trip-map" data-map="culebra"></div>
 
+Select street, satellite, NOAA chart imagery or coarse GEBCO depths using the layer selector. Turn place categories on/off; marker numbers match the list below. Depth layer is illustrative regional relief, not soundings or clearance data.
+
 ## Numbered places on map
 
 ### 1. Ensenada Honda (Culebra)
@@ -12,7 +14,7 @@
 
 Protected harbor region. Charted entry and legally authorized overnight site required.
 
-**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Coordinates:** approximate geographic markers only, not mooring-ball positions.
+**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.302° N, 65.283° W — approximate place only, **not for navigation**.
 
 ### 2. Dakity
 
@@ -20,7 +22,7 @@ Protected harbor region. Charted entry and legally authorized overnight site req
 
 Protected mooring/anchorage area, but public overnight restrictions and vessel limits NOT confirmed.
 
-**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Coordinates:** approximate geographic markers only, not mooring-ball positions.
+**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.287° N, 65.282° W — approximate place only, **not for navigation**.
 
 ### 3. Culebrita
 
@@ -28,7 +30,7 @@ Protected mooring/anchorage area, but public overnight restrictions and vessel l
 
 Weather-sensitive day-sail/snorkel stop, not an assumed overnight.
 
-**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Coordinates:** approximate geographic markers only, not mooring-ball positions.
+**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.315° N, 65.233° W — approximate place only, **not for navigation**.
 
 ### 4. Cayo Luis Peña
 
@@ -36,7 +38,7 @@ Weather-sensitive day-sail/snorkel stop, not an assumed overnight.
 
 Optional snorkeling; verify protected-water access and mooring rules.
 
-**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Coordinates:** approximate geographic markers only, not mooring-ball positions.
+**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.306° N, 65.334° W — approximate place only, **not for navigation**.
 
 ### 5. Dewey
 
@@ -44,12 +46,12 @@ Optional snorkeling; verify protected-water access and mooring rules.
 
 Optional dinghy-accessible dinner, shopping and shoreside services; check hours.
 
-**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Coordinates:** approximate geographic markers only, not mooring-ball positions.
+**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.304° N, 65.299° W — approximate place only, **not for navigation**.
 
 
 ## Overnight, fuel and water
 
-Confirm official public mooring overnight policy, pickup permits and Salacia's vessel eligibility. Public moorings are not equivalent to prebooked rentals.
+Confirm official public mooring overnight policy, pickup permits and Salacia's vessel eligibility. Public moorings are not equivalent to prebooked rentals. Do not assume reef reserve day-use buoys allow overnight use; check current DRNA rules for the specific mooring. If unavailable, use only approved sand anchoring in a legal area with suitable depth, swing room and holding.
 
 ## Weather and safe sailing
 

@@ -1,6 +1,6 @@
 # Salacia — USVI & Spanish Virgin Islands Sailing Trip
 
-**December 31, 2026 – January 10, 2027** · 2023 Dufour 470 · Waypoints Yacht Charters · 4 crew
+**December 31, 2026 – January 10, 2027** · 2023 Dufour 470 · Waypoints Yacht Charters · 5 crew
 
 This public repository is the **single source of truth** for the trip plan. The planned route is **Frenchtown, St. Thomas → St. John → St. Croix → Vieques → Culebra → St. John → St. Thomas**. Passage timing, safe overnight arrangements, charter approvals and weather gates remain subject to verification.
 
@@ -21,6 +21,7 @@ The intended shareable website is **https://bmillspaugh.github.io/usvi/** once G
 - [Packing](docs/packing.md)
 - [Travel & flights](docs/flights.md)
 - [Sources, mapping, licensing & verification](planning/sources.md)
+- [Proposing updates](CONTRIBUTING.md)
 - [Questions and outstanding confirmations](planning/open-questions.md)
 
 ## Navigation and safety

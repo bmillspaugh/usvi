@@ -18,7 +18,9 @@
         "description": "Charter base; docking, fuel and water operations to confirm",
         "url": null,
         "verification": "approximate geographic location; not a navigation waypoint",
-        "coordinate_accuracy": "approximate-place"
+        "coordinate_accuracy": "approximate-place",
+        "number": 1,
+        "coordinate_source": "Existing approximate editorial marker; not chart validated"
       }
     },
     {
@@ -38,7 +40,9 @@
         "description": "Final-night option only if approved",
         "url": null,
         "verification": "approximate geographic location; not a navigation waypoint",
-        "coordinate_accuracy": "approximate-place"
+        "coordinate_accuracy": "approximate-place",
+        "number": 2,
+        "coordinate_source": "Existing approximate editorial marker; not chart validated"
       }
     },
     {
@@ -58,7 +62,9 @@
         "description": "Daytime snorkel candidate; reef protection rules apply",
         "url": null,
         "verification": "approximate geographic location; not a navigation waypoint",
-        "coordinate_accuracy": "approximate-place"
+        "coordinate_accuracy": "approximate-place",
+        "number": 3,
+        "coordinate_source": "Existing approximate editorial marker; not chart validated"
       }
     },
     {
@@ -78,7 +84,9 @@
         "description": "NPS paid first-come overnight moorings",
         "url": "https://www.nps.gov/viis/planyourvisit/quick-mooring-information.htm",
         "verification": "approximate geographic location; not a navigation waypoint",
-        "coordinate_accuracy": "approximate-place"
+        "coordinate_accuracy": "approximate-place",
+        "number": 1,
+        "coordinate_source": "Existing approximate editorial marker; not chart validated"
       }
     },
     {
@@ -98,7 +106,9 @@
         "description": "NPS paid first-come overnight moorings",
         "url": "https://www.nps.gov/viis/planyourvisit/quick-mooring-information.htm",
         "verification": "approximate geographic location; not a navigation waypoint",
-        "coordinate_accuracy": "approximate-place"
+        "coordinate_accuracy": "approximate-place",
+        "number": 2,
+        "coordinate_source": "Existing approximate editorial marker; not chart validated"
       }
     },
     {
@@ -118,7 +128,9 @@
         "description": "Snorkeling; inspect mooring designation",
         "url": null,
         "verification": "approximate geographic location; not a navigation waypoint",
-        "coordinate_accuracy": "approximate-place"
+        "coordinate_accuracy": "approximate-place",
+        "number": 3,
+        "coordinate_source": "Existing approximate editorial marker; not chart validated"
       }
     },
     {
@@ -138,7 +150,9 @@
         "description": "NPS mooring alternative",
         "url": "https://www.nps.gov/viis/planyourvisit/quick-mooring-information.htm",
         "verification": "approximate geographic location; not a navigation waypoint",
-        "coordinate_accuracy": "approximate-place"
+        "coordinate_accuracy": "approximate-place",
+        "number": 4,
+        "coordinate_source": "Existing approximate editorial marker; not chart validated"
       }
     },
     {
@@ -158,7 +172,9 @@
         "description": "Shore dining and services",
         "url": null,
         "verification": "approximate geographic location; not a navigation waypoint",
-        "coordinate_accuracy": "approximate-place"
+        "coordinate_accuracy": "approximate-place",
+        "number": 5,
+        "coordinate_source": "Existing approximate editorial marker; not chart validated"
       }
     },
     {
@@ -178,7 +194,9 @@
         "description": "Harbor reference, not channel entrance fix",
         "url": null,
         "verification": "approximate geographic location; not a navigation waypoint",
-        "coordinate_accuracy": "approximate-place"
+        "coordinate_accuracy": "approximate-place",
+        "number": 1,
+        "coordinate_source": "Existing approximate editorial marker; not chart validated"
       }
     },
     {
@@ -195,10 +213,14 @@
         "island": "st-croix",
         "name": "St. Croix Marine Center",
         "category": "mooring",
-        "description": "Commercial mooring and fuel candidate",
-        "url": "https://stcroixmarinecenter.com/marina/",
+        "description": "Operator advertises $30/day short-term moorings and transient dockage/water; confirm Salacia and holiday availability",
+        "url": "https://stcroixmarinecenter.com/moorings/",
         "verification": "approximate geographic location; not a navigation waypoint",
-        "coordinate_accuracy": "approximate-place"
+        "coordinate_accuracy": "approximate-place",
+        "number": 2,
+        "coordinate_source": "Existing approximate editorial marker; not chart validated",
+        "contact": "+1 340 773 0289; VHF 16",
+        "checked": "2026-12-29"
       }
     },
     {
@@ -218,7 +240,9 @@
         "description": "NPS regulated; access/permit requirements",
         "url": "https://www.nps.gov/buis/index.htm",
         "verification": "approximate geographic location; not a navigation waypoint",
-        "coordinate_accuracy": "approximate-place"
+        "coordinate_accuracy": "approximate-place",
+        "number": 3,
+        "coordinate_source": "Existing approximate editorial marker; not chart validated"
       }
     },
     {
@@ -238,7 +262,9 @@
         "description": "Optional shore dinner",
         "url": null,
         "verification": "approximate geographic location; not a navigation waypoint",
-        "coordinate_accuracy": "approximate-place"
+        "coordinate_accuracy": "approximate-place",
+        "number": 4,
+        "coordinate_source": "Existing approximate editorial marker; not chart validated"
       }
     },
     {
@@ -255,10 +281,12 @@
         "island": "vieques",
         "name": "Esperanza / Puerto Real",
         "category": "anchorage",
-        "description": "Overnight mooring unverified",
-        "url": null,
+        "description": "Anchorage candidate; public moorings not reported by Noonsite (2020); current permission and safety unverified",
+        "url": "https://www.noonsite.com/place/puerto-rico/spanish-virgin-islands/vieques/view/docking/",
         "verification": "approximate geographic location; not a navigation waypoint",
-        "coordinate_accuracy": "approximate-place"
+        "coordinate_accuracy": "approximate-place",
+        "number": 1,
+        "coordinate_source": "Existing approximate editorial marker; not chart validated"
       }
     },
     {
@@ -278,7 +306,9 @@
         "description": "South-coast candidate",
         "url": null,
         "verification": "approximate geographic location; not a navigation waypoint",
-        "coordinate_accuracy": "approximate-place"
+        "coordinate_accuracy": "approximate-place",
+        "number": 2,
+        "coordinate_source": "Existing approximate editorial marker; not chart validated"
       }
     },
     {
@@ -298,7 +328,9 @@
         "description": "Optional authorized bioluminescence tour",
         "url": null,
         "verification": "approximate geographic location; not a navigation waypoint",
-        "coordinate_accuracy": "approximate-place"
+        "coordinate_accuracy": "approximate-place",
+        "number": 3,
+        "coordinate_source": "Existing approximate editorial marker; not chart validated"
       }
     },
     {
@@ -315,10 +347,12 @@
         "island": "vieques",
         "name": "Ensenada Honda (Vieques)",
         "category": "anchorage",
-        "description": "Alternate region; no confirmed mooring",
+        "description": "Reference only, not an approved fallback: restricted waters and unexploded ordnance hazards require current official checks.",
         "url": null,
         "verification": "approximate geographic location; not a navigation waypoint",
-        "coordinate_accuracy": "approximate-place"
+        "coordinate_accuracy": "approximate-place",
+        "number": 4,
+        "coordinate_source": "Existing approximate editorial marker; not chart validated"
       }
     },
     {
@@ -338,7 +372,9 @@
         "description": "Harbor reference; charted approaches required",
         "url": null,
         "verification": "approximate geographic location; not a navigation waypoint",
-        "coordinate_accuracy": "approximate-place"
+        "coordinate_accuracy": "approximate-place",
+        "number": 1,
+        "coordinate_source": "Existing approximate editorial marker; not chart validated"
       }
     },
     {
@@ -358,7 +394,9 @@
         "description": "Overnight public mooring restrictions unverified",
         "url": null,
         "verification": "approximate geographic location; not a navigation waypoint",
-        "coordinate_accuracy": "approximate-place"
+        "coordinate_accuracy": "approximate-place",
+        "number": 2,
+        "coordinate_source": "Existing approximate editorial marker; not chart validated"
       }
     },
     {
@@ -378,7 +416,9 @@
         "description": "Fair-weather day-sail candidate",
         "url": null,
         "verification": "approximate geographic location; not a navigation waypoint",
-        "coordinate_accuracy": "approximate-place"
+        "coordinate_accuracy": "approximate-place",
+        "number": 3,
+        "coordinate_source": "Existing approximate editorial marker; not chart validated"
       }
     },
     {
@@ -398,7 +438,9 @@
         "description": "Protected reef area; verify restrictions",
         "url": null,
         "verification": "approximate geographic location; not a navigation waypoint",
-        "coordinate_accuracy": "approximate-place"
+        "coordinate_accuracy": "approximate-place",
+        "number": 4,
+        "coordinate_source": "Existing approximate editorial marker; not chart validated"
       }
     },
     {
@@ -418,7 +460,9 @@
         "description": "Optional shore dinner/provisions",
         "url": null,
         "verification": "approximate geographic location; not a navigation waypoint",
-        "coordinate_accuracy": "approximate-place"
+        "coordinate_accuracy": "approximate-place",
+        "number": 5,
+        "coordinate_source": "Existing approximate editorial marker; not chart validated"
       }
     }
   ]

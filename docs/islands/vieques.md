@@ -4,15 +4,17 @@
 
 <div class="trip-map" data-map="vieques"></div>
 
+Select street, satellite, NOAA chart imagery or coarse GEBCO depths using the layer selector. Turn place categories on/off; marker numbers match the list below. Depth layer is illustrative regional relief, not soundings or clearance data.
+
 ## Numbered places on map
 
 ### 1. Esperanza / Puerto Real
 
 **Type:** anchorage · **Verification:** Pending vessel-specific and current-source checks
 
-Target region; reliable rental overnight mooring NOT confirmed. Do not rely on this location without written approval.
+Target region; reliable overnight rental mooring NOT confirmed. [Noonsite cruising report dated 2020](https://www.noonsite.com/place/puerto-rico/spanish-virgin-islands/vieques/view/docking/) reports anchoring rather than public moorings in Puerto Real; depths may be less than charted. Moorings preferred, lawful suitable anchoring accepted by crew. Verify present regulations, current charts, conditions and charter permission.
 
-**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Coordinates:** approximate geographic markers only, not mooring-ball positions.
+**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.095° N, 65.471° W — approximate place only, **not for navigation**.
 
 ### 2. Sun Bay
 
@@ -20,7 +22,7 @@ Target region; reliable rental overnight mooring NOT confirmed. Do not rely on t
 
 Possible south-coast sailing/snorkeling stop subject to sea state.
 
-**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Coordinates:** approximate geographic markers only, not mooring-ball positions.
+**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.099° N, 65.460° W — approximate place only, **not for navigation**.
 
 ### 3. Mosquito Bay / Bio Bay
 
@@ -28,20 +30,20 @@ Possible south-coast sailing/snorkeling stop subject to sea state.
 
 Optional authorized shore-based evening tour; moon conditions and tour availability to verify.
 
-**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Coordinates:** approximate geographic markers only, not mooring-ball positions.
+**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.096° N, 65.449° W — approximate place only, **not for navigation**.
 
 ### 4. Ensenada Honda (Vieques)
 
 **Type:** anchorage · **Verification:** Pending vessel-specific and current-source checks
 
-Potential alternate harbor; charter authorization and overnight availability need verification.
+Reference only, NOT a bad-weather fallback. Military legacy restricted waters and unexploded ordnance require current official notices, legal access verification and charter permission; do not explore unfamiliar restricted waters.
 
-**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Coordinates:** approximate geographic markers only, not mooring-ball positions.
+**Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.119° N, 65.358° W — approximate place only, **not for navigation**.
 
 
 ## Overnight, fuel and water
 
-**Major open issue:** no suitable, bookable overnight rental mooring has been verified. Do not promise or assume one. Waypoints must approve any alternate anchoring/berthing arrangement.
+**Major open issue:** no suitable, bookable overnight rental mooring has been verified. Do not promise or assume one. Waypoints must approve the lawful alternate anchoring/berthing arrangement; do not proceed if no safe confirmed overnight site.
 
 ## Weather and safe sailing
 

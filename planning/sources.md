@@ -16,14 +16,16 @@
 | Layer or dataset | Candidate reference | Notes |
 |---|---|---|
 | Basemap | https://www.openstreetmap.org/ | OSM attribution required; use responsibly licensed tile service, not bulk scraping public OSM tile endpoints. |
-| Marine ENCs / depths | https://nauticalcharts.noaa.gov/ | NOAA coverage and availability vary; chart and depth layers must be verified and kept distinct from official onboard navigation. |
+| NOAA nautical chart display | [NOAA chart services](https://nauticalcharts.noaa.gov/data/gis-data-and-services.html) | NOAAChartDisplay WMS, layers 0–12, EPSG:3857. Chart imagery only; not an official onboard chart substitute. Tile availability to test after deployment. |
+| Depth relief | [GEBCO WMS](https://www.gebco.net/data-products/gebco-web-services) | gebco_latest_2 on wms.gebco.net/mapserv; coarse regional relief, not navigational soundings or clearance data. |
+| Astronomical calculations | [PyEphem](https://rhodesmill.org/pyephem/) and [USNO independent check](https://aa.usno.navy.mil/data/RS_OneDay) | Build-time computed sun/moon times at approximate reference points in AST; not tide predictions. |
 | Water levels and tides | https://tidesandcurrents.noaa.gov/ | Verify appropriate station and tidal datum. |
 | Marine weather | https://www.weather.gov/marine/ | Forecast issue time and geographic area must be recorded. |
 | Marine weather overlays | https://nowcoast.noaa.gov/ | Verify service terms and available overlays. |
 | St. John moorings | https://www.nps.gov/viis/planyourvisit/quick-mooring-information.htm | Confirm limits, overnight fees, and closures. |
 | St. Croix marina | https://stcroixmarinecenter.com/marina/ | Confirm paid mooring availability and vessel compatibility. |
 | Charter operator | https://waypoints.com/destinations/us-virgin-islands/usvi-faq/ | Confirm vessel-specific written approval. |
-| Satellite / aerial imagery | Provider TBD | Display only through properly licensed services. |
+| Satellite / aerial imagery | [Esri World Imagery](https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer) | Interactive service with attribution, no download or bulk caching; service/terms and actual display still to verify. |
 | Buildings / contours | OSM, approved GIS provider TBD | Track version, attribution, provenance and licensing. |
 
 ## Weather lifecycle
@@ -33,3 +35,13 @@ Before operational forecast range: show **forecast pending**; separately calcula
 ## Documentation status
 
 Starting points only. Cross-check all inherited itinerary claims and coordinates; many were approximate or conflicting. Each island page starts with a verification register and clearly marks unconfirmed lodging. GPS charted routes and formal passage waypoints have not been validated.
+
+## Verification entries · 2026-12-29
+
+- [NWS San Juan coastal waters forecast](https://forecast.weather.gov/product.php?issuedby=SJU&product=CWF&site=SJU), issuance 16:03 AST Dec 29, valid through Jan 3; snapshot in overview, later dates pending.
+- [St. Croix Marine Center short-term mooring rate](https://stcroixmarinecenter.com/moorings/), [dockage](https://stcroixmarinecenter.com/dockage/), [contact](https://stcroixmarinecenter.com/contact/): advertised rate, water hookup and phone/VHF verified online; availability and diesel unconfirmed.
+- [NPS St John](https://www.nps.gov/viis/planyourvisit/quick-mooring-information.htm), [Buck Island policies](https://www.nps.gov/buis/learn/management/lawsandpolicies.htm): verify current closures and permissions.
+- [Noonsite Vieques docking](https://www.noonsite.com/place/puerto-rico/spanish-virgin-islands/vieques/view/docking/) (report dated 2020): historical report of no public moorings; not proof of present conditions.
+- [Esri attribution](https://support.esri.com/en-us/knowledge-base/what-is-the-correct-way-to-cite-an-arcgis-online-basemap-000012040), [OSM tile usage](https://operations.osmfoundation.org/policies/tiles/). External services are subject to terms and availability; layer errors displayed. Do not cache/download without permission.
+
+All chart coordinates inherited from the initial schematic plan remain approximate geographic references, not surveyed or safe waypoints. Add future building, contour and high-resolution depth datasets as independently sourced layers with license, datum, resolution, and current-service verification.
