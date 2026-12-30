@@ -6,3 +6,17 @@
 @media(max-width:600px){.trip-map{height:375px;}}
 
 .leaflet-control-layers{font-size:0.78rem;max-width:220px}.leaflet-control-layers label{margin:0.35em 0}.leaflet-container .leaflet-control-attribution{font-size:10px;max-width:85%;white-space:normal}.map-note{max-width:230px;border-radius:5px}.leaflet-popup-content{max-width:220px}.leaflet-popup-content p{margin:0.5rem 0}
+
+.wx{position:relative;background:white;margin-bottom:1rem;color:#12374a}
+.wxbar,.wxopts{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:5px 0;font-size:14px}
+.wx button,.wx select,.wxopts label{border:1px solid #adc6d2;border-radius:6px;background:#f3f8fa;color:#12374a;padding:6px 9px;cursor:pointer;font:inherit}
+.wx button[aria-pressed=true]{background:#075c69;color:white}
+.wx [hidden]{display:none!important}
+.wx .trip-map{margin:0}
+.wx small,.wxinfo{display:block;padding:5px;font-size:13px;line-height:1.55}
+.wxinfo{background:#eef6f8;border-left:3px solid #087686}
+.wxfull{position:fixed;inset:0;z-index:9999;overflow:auto;padding:12px}
+.wxfull .trip-map{height:65dvh}
+.wxpin{background:#073951;color:white;font:600 12px/1.35 sans-serif;padding:5px;border-radius:6px;box-shadow:0 1px 5px #0004;text-align:center}
+.wxwarn{background:#993d12}
+.wx .leaflet-control-layers-list{max-height:280px;overflow:auto}

@@ -12,3 +12,5 @@ This repository is the single source of truth for the Salacia sailing trip. Befo
 ## Daily weather refresh
 
 Keep docs/index.md and docs/data/marine.json synchronized. Use verified NWS San Juan daytime bulletins. issued is ISO AST with -04:00. Replace days by valid YYYY-MM-DD dates for the current bulletin only. Keys 716, 726, 733, 723 represent AMZ zones. Values use wind from in kt including gusts|seas ft (occasional)|wave direction height ft/period s|weather and advisory notes. Leave unavailable fields empty. Keep night periods and timestamped current predictions with named stations, set and drift in docs/marine.md. Never advance issuance on failed retrieval. Preserve the tide widget. Record search coverage and source gaps without private group details.
+
+The overview and island maps read days and nights from marine.json using identical formats. Replace both together from each new bulletin. Remove expired entries. Include advisory text in the fourth field. Optional currents[date][days or nights][island slug or overview] is a plain text report including station, valid AST, source, direction toward and speed. Never carry old currents forward.

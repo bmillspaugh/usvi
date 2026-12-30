@@ -1,5 +1,21 @@
 # Salacia and charter
 
+**2023 Dufour 470 · 4 cabins · 2 heads · 8 berths**
+
+<a href="https://ws.nausys.com/CBMS-external/rest/yacht/44274865/pictures/main.jpg?v=7f2b326f705e656add38aa31333a8f6b"><img src="https://ws.nausys.com/CBMS-external/rest/yacht/44274865/pictures/main.jpg?v=7f2b326f705e656add38aa31333a8f6b" alt="Salacia — Waypoints charter listing" style="width:100%;display:block"></a>
+
+## Cabin layout
+
+<a href="https://ws.nausys.com/CBMS-external/rest/yacht/44274865/pictures/layout.png"><img src="https://ws.nausys.com/CBMS-external/rest/yacht/44274865/pictures/layout.png" alt="Salacia four-cabin deck plan from Waypoints" style="width:100%;display:block"></a>
+
+## Photo gallery
+
+Select any photo or the plan to enlarge it. Images come directly from [Waypoints’ Salacia listing](https://waypoints.com/yachts/salacia-dufour-470-4-cab/) and require internet access. Confirm equipment aboard at handover.
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:10px"><a href="https://ws.nausys.com/CBMS-external/rest/yacht/44274865/pictures/n.jpg"><img src="https://ws.nausys.com/CBMS-external/rest/yacht/44274865/pictures/n.jpg" alt="Salacia listing photo 2" style="width:100%;display:block"></a><a href="https://ws.nausys.com/CBMS-external/rest/yacht/44274865/pictures/n1.jpg"><img src="https://ws.nausys.com/CBMS-external/rest/yacht/44274865/pictures/n1.jpg" alt="Salacia listing photo 3" style="width:100%;display:block"></a><a href="https://ws.nausys.com/CBMS-external/rest/yacht/44274865/pictures/p.jpg"><img src="https://ws.nausys.com/CBMS-external/rest/yacht/44274865/pictures/p.jpg" alt="Salacia listing photo 4" style="width:100%;display:block"></a><a href="https://ws.nausys.com/CBMS-external/rest/yacht/44274865/pictures/p1.jpg"><img src="https://ws.nausys.com/CBMS-external/rest/yacht/44274865/pictures/p1.jpg" alt="Salacia listing photo 5" style="width:100%;display:block"></a><a href="https://ws.nausys.com/CBMS-external/rest/yacht/44274865/pictures/p2.jpg"><img src="https://ws.nausys.com/CBMS-external/rest/yacht/44274865/pictures/p2.jpg" alt="Salacia listing photo 6" style="width:100%;display:block"></a><a href="https://ws.nausys.com/CBMS-external/rest/yacht/44274865/pictures/p3.jpg"><img src="https://ws.nausys.com/CBMS-external/rest/yacht/44274865/pictures/p3.jpg" alt="Salacia listing photo 7" style="width:100%;display:block"></a><a href="https://ws.nausys.com/CBMS-external/rest/yacht/44274865/pictures/p4.jpg"><img src="https://ws.nausys.com/CBMS-external/rest/yacht/44274865/pictures/p4.jpg" alt="Salacia listing photo 8" style="width:100%;display:block"></a><a href="https://ws.nausys.com/CBMS-external/rest/yacht/44274865/pictures/r.jpg"><img src="https://ws.nausys.com/CBMS-external/rest/yacht/44274865/pictures/r.jpg" alt="Salacia listing photo 9" style="width:100%;display:block"></a></div>
+
+## Charter details
+
 **The charterer confirms Waypoints approved Salacia for St. Croix, Vieques and Culebra.** Keep the trip-specific approval aboard privately because [standard terms](https://waypoints.com/terms/) exclude St. Croix. Obtain the current off-limits list and written approval for the relief skipper. Cruising starts one hour after sunrise and ends one hour before sunset under those terms. Check the local [daily times](https://bmillspaugh.github.io/usvi/#daily-sunrise-sunset-and-lunar-timing) before moving. Morning checkout approval alone does not change cruising hours.
 
 **2023 Dufour 470, four-cabin monohull** · Waypoints Yacht Charters · Five adults, including two independently qualified skippers · Watermaker reported aboard.

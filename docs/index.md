@@ -10,6 +10,8 @@
 
 [Open daily wind, waves and tides](marine.md)
 
+Use **Weather** to show or hide the forecast. Choose Day or Night in Atlantic time. Island maps show nearby zone summaries below the map. Zooming in does not resolve local reef or harbor conditions.
+
 ## Explore the islands
 
 1. [St. Thomas](islands/st-thomas.md) — Frenchtown departure, provisioning, final fueling and return.
