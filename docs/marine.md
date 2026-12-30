@@ -15,3 +15,7 @@ NOAA station predictions in AST, feet above mean lower low water. Use only at th
 Check [NOAA current predictions](https://tidesandcurrents.noaa.gov/noaacurrents/Stations?g=698) for station coverage, [CariCOOS](https://www.caricoos.org/) for regional observations and [NDBC](https://www.ndbc.noaa.gov/) for buoy times and wave periods. Tide height alone cannot establish current direction or speed. No verified passage-specific set or drift is available in this snapshot.
 
 [Trip overview and daily briefing](index.md#weather-and-astronomy)
+
+## Swell and local wind waves
+
+Long-period northern swell can arrive even in calm weather, steepen over reefs and break at entrances and dinghy landings. Check exposure before choosing Maho or Francis. Short, steep wind waves can reduce speed toward St. John even if a lee anchorage feels calm. Check both components, period, direction and the return route. A smooth offshore ride does not establish safe entry.

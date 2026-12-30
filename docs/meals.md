@@ -1,43 +1,52 @@
 # Meals and provisioning
 
-**The charterer confirms Waypoints approved Salacia for St. Croix, Vieques and Culebra.** Keep the trip-specific approval aboard privately because [standard terms](https://waypoints.com/terms/) exclude St. Croix. Obtain the current off-limits list and written approval for the relief skipper. Cruising starts one hour after sunrise and ends one hour before sunset under those terms. Check the local [daily times](https://bmillspaugh.github.io/usvi/#daily-sunrise-sunset-and-lunar-timing) before moving. Morning checkout approval alone does not change cruising hours.
+Five adults · [Organizer’s Word plan](crew-plan.docx) · **Bulk Cost-U-Less order placed.** Confirm collection or delivery, check substitutions and chill perishables immediately. Cover Dec 30 separately. Seven dinners aboard and three ashore cover Dec 31–Jan 9. Carry three extra shelf-stable meals in case landings fall through.
 
-Crew: five adults; sailing-first itinerary; most meals aboard; 2–3 dinners ashore; watermaker on board.
+## Dinners ashore
 
-## Initial provisioning at St. Thomas
+The organizer picked Shupe’s and Duffy’s. Dewey is a proposed third stop, with Jan 5 preferable if already near town. Call for five before leaving the boat, particularly on New Year’s Day and Three Kings Day (Jan 6). Times are local. USD per person before drinks, tax and tip. Budgets are estimates. Menus and regular hours checked Dec 29, holiday openings and reservations unconfirmed.
 
-Arrange groceries **on Dec 30 or before the Dec 31 departure** (holiday hours, delivery and cold-chain must be verified). Prioritize 10-day menu plus emergency dry food. Reserve refrigerator/freezer capacity for perishables. Confirm galley equipment and whether a grill is fitted.
+| Night | Restaurant and menu | Kitchen or service hours | Food and cost | Call |
+|---|---|---|---|---|
+| Jan 1 · [Christiansted](islands/st-croix.md) | [Shupe’s](https://www.shupesontheboardwalk.com/location.html) · [Menu](https://www.shupesontheboardwalk.com/menus.html) | Fri 11:00–22:00 | Burgers and fries, budget $15–25 | 340-773-3400 |
+| Jan 1 or 2 | [The Mill](https://www.visitusvi.com/listing/st-croix/127/the-mill-boardwalk-bar-brick-oven-pizza/) | Fri unlisted, Sat 11:00–22:00 | Pizza, wings and salads, budget $15–30. Ask for current menu | 340-643-6455 |
+| Jan 4 · [Esperanza](islands/vieques.md) | [Duffy’s](https://www.duffysesperanza.com/) · [Menu](https://www.duffysesperanza.com/food) | Kitchen 10:00–22:00, confirm Monday | Seafood and burgers, budget $15–35 | 787-435-6585 |
+| Jan 4 | [Bananas](https://www.bananasvqs.com/) · [Menu](https://www.bananasvqs.com/menu) | Mon from 11:00, call for close | Fish and seafood marked GF $23–25 | 787-705-2506 |
+| Jan 5 or 6 · [Dewey](islands/culebra.md) | [Mamacita’s](https://www.eatatmamacitas.com/) · [Menu](https://www.eatatmamacitas.com/menu) | Daily 13:00–21:00 | Pork, mixed seafood or salmon $23–30 | 787-742-0090 |
+| Jan 5 or 6 | [Dinghy Dock](https://www.discoverpuertorico.com/profile/dinghy-dock/2458) · [Menu](https://mesa.pr/dinghy-dock/en/menu) | Wed dinner listed 18:00–21:00, confirm Tuesday | Chickpea patties to seafood $20–34 | 787-742-0233 |
 
-## Flexible menu
+Check permission to land and a safe, authorized return before dinner. Eat aboard if the dinghy trip from Dakity would be exposed or after permitted hours. [Zaco’s](https://www.zacostacos.com/) advertises Wednesday closure.
 
-| Meal | Options |
+## Galley plan
+
+**Confirm gluten-free needs privately before shopping.** Until clarified, set aside sealed GF bread, pasta, wraps, chips and certified GF oats. Check sauces, stocks, sausage, seasonings, drinks and shared fryers. Prepare GF portions first with clean tools, pans, separate pasta water, spread jars and a clean grill barrier. Avoid shared toasters. A menu label alone does not establish safe preparation.
+
+| Dinner | Sides |
 |---|---|
-| Breakfast | Eggs and toast, oatmeal, yogurt and fruit, coffee |
-| Passage lunch | Wraps, sandwiches, cold salads, fruit and easy-to-eat snacks |
-| Dinner aboard | Steak or fish, tacos, chicken/rice, pasta, fajitas, vegetables |
-| Shore dinner candidates | Christiansted, Esperanza, Culebra/Dewey, Cruz Bay — hours and accessibility pending |
-| Hydration | Drinking water plus backup bottles; electrolyte mixes; reserve watermaker plan |
+| Dec 31 steak | Potatoes, broccoli or green beans, salad |
+| Grilled chicken thighs | Sweet potatoes and grilled vegetables |
+| Chicken nachos | Cheese, beans, salsa, jalapeños and sour cream |
+| Pork tenderloin | Potatoes and miso butter broccoli |
+| GF shrimp Alfredo | Broccoli and lettuce with garlic dressing |
+| Fish and rice | Grilled vegetables and honey bourbon carrots |
+| Smoked sausage | Potatoes or sauerkraut and zucchini or summer squash |
 
-**Food safety:** manage seafood/meat temperatures and carry shelf-stable alternatives for passage delays. Beverage quantities and dietary needs are outstanding questions.
+Only Dec 31 is fixed. Confirm grill, refrigeration and freezer capacity. Use or freeze fresh seafood first. Pack lunches the night before Jan 1, 3, 5 and 7.
 
-[Waypoints base information](https://waypoints.com/destinations/us-virgin-islands/usvi-base-information/) and [Crown Bay marina crew guide](https://crownbay.com/wp-content/uploads/2026/10/Captain-and-Crew-Resource-List-Updated.pdf) list local shops, Pueblo (340-774-2400) and Gourmet Gallery (340-514-2662); confirm availability and holiday hours. Coordinate delivery or taxi shopping on Dec 30.
+- Breakfasts include oatmeal and fruit, omelets or eggs with sausage and toast, yogurt with granola, cottage cheese and fruit, and ham and egg wraps.
+- Lunches and snacks include tuna sandwiches, PB&J, leftovers, salsa and corn chips, fruit and cheese, nuts, potato chips and optional pretzels.
+- Drinks include water, tonic, rum, ginger beer, champagne and Red Stripe or Carib. Keep gluten-containing beers separate. Ask about coffee, cream, sugar, personal snacks, drink preferences and meal shifts.
 
-## Replenishment
+## Dec 30 shopping checklist
 
-Provision in St. Thomas for the full loop. Christiansted dinner and restock are optional. Do not depend on Vieques or Culebra for major groceries. Mooring-to-shore access and store hours are unconfirmed. The [Waypoints guide (pp. 5, 16, 37)](waypoints-svi-cruising-guide-2022.pdf#page=9) names Colmado Milka, Costa del Sol and Mayra's on Culebra; Green Store for groceries/ice in Esperanza. See [Culebra](islands/culebra.md) and [Vieques](islands/vieques.md) for contact leads and complete guide dining suggestions. Treat these as minor restocks only; no verified yacht diesel or dock water. Dakiti Gas Station historically supplies dinghy gasoline only. Confirm Jan 6 holiday hours.
+Check against actual delivery before buying. The organizer identified these gaps.
 
-For each finalized meal add ingredients, quantities, cooking method, estimated prep time and assigned cook.
+- [ ] Swiss cheese, half-and-half or heavy cream, GF bread
+- [ ] Mustard, mayonnaise, olives, jalapeños, black beans, olive oil
+- [ ] Oatmeal, brown sugar, rice, Ritz or Town House crackers and separate GF alternatives
+- [ ] Tonic and champagne
+- [ ] Check onboard stock of salt, pepper, oil, foil, storage and trash bags, paper towels, toilet paper, dish soap and coffee filters
 
-## Working provisioning quantities
+Ask the base about Moe’s in town, Pueblo near Crown Bay or Havensight and Fruit Bowl for specialty foods. The handout’s walking times and 48-hour delivery offer are unverified. Plan local pickup.
 
-Five adults, 11 nights including early boarding: plan 11 breakfasts, about 50 lunch portions, 8–9 cooked dinners aboard including Dec 30, plus emergency meals.
-
-- Breakfast: 30 eggs, bread and tortillas, 1 kg oatmeal, 10 yogurt portions, 20–25 fruit portions, coffee/tea.
-- Lunch: 30 wraps, 2 loaves bread, 10 cans tuna/beans, about 2 kg deli/cheese, vegetables, crackers.
-- Dinner: protein and legumes for 40–45 servings, 2 kg pasta, 2 kg rice, 6–8 canned tomatoes, 8 cans beans, vegetables, oil and spices. Use perishables first; keep at least three meals shelf-stable.
-- Snacks: nuts, fruit, granola bars, crackers, enough for offshore passages.
-- Drinking water: independent reserve of approximately 30–40 L potable water for two days of drinking for five, plus additional water for heat/cooking. Replenish based on actual consumption, tank capacity and watermaker output; never rely on watermaker alone.
-- Aim for shore dinners [The Mill, Christiansted](islands/st-croix.md) Jan 1/2, [Bananas, Esperanza](islands/vieques.md) Jan 3/4, [Mamacita’s or Dinghy Dock, Dewey](islands/culebra.md) Jan 5/6; choose two with a third optional, conditional on weather and access.
-- Prepare easy passage meals ahead of Jan 1, 3, 5, 7. Avoid hot galley work underway in rough seas.
-
-Starting quantities, not orders; verify dietary needs, beverages and refrigerator capacity.
+**Water** · The organizer’s ½ US gal × 5 × 10 days = 25 US gal (about 95 L) covers only that drinking allocation. Add water for extra nights, heat and cooking. Keep an independent 30–40 L emergency drinking reserve and check actual daily consumption. Verify watermaker operation offshore.

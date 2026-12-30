@@ -18,6 +18,8 @@ Primary charter base; early boarding Dec 30 arranged. [Waypoints USVI base](http
 
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.337° N, 64.940° W — approximate place only, **not for navigation**.
 
+**Arrival handout** · Gates locked 17:00–08:00. Save instructions privately before arrival. Use shore restrooms and showers beside the office (women right, men left facing it). Ice is on the right. Four bags included, then $4 each per handout. Confirm onsite. [Shopping list](../meals.md) · [Boat inventory and contacts](../boat.md)
+
 ### 2. Water Island / Honeymoon Beach
 
 **Type:** anchorage · **Verification:** Pending vessel-specific and current-source checks
@@ -52,7 +54,7 @@ Optional lunch and snorkeling stop in settled conditions. Use authorized mooring
 
 ## Overnight, fuel and water
 
-Frenchtown is the departure/return base. Start full; Crown Bay is a verified fuel-dock candidate to use on Jan 9 if Waypoints directs. Confirm fuel, water and waste service details directly with Waypoints; final-night Water Island remains conditional. Final fuel before dock closing Jan 9 or approved Jan 10 arrangements; confirm with Waypoints.
+Frenchtown is the departure/return base. Start full; Confirm Crown Bay Sunday diesel, water and pump-out for Jan 10. The alternate [Yacht Haven Grande](https://www.igymarinas.com/marinas/marina-yacht-haven-grande/) lists office hours of 08:00–17:00. Confirm actual transient diesel service before committing. [Checkout timing](../flights.md).
 
 ## Weather and safe sailing
 

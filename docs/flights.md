@@ -1,26 +1,18 @@
 # Flights and ground logistics
 
-**Five travelers · Wednesday Dec 30 arrival · early boarding aboard Salacia arranged · Sunday Jan 10 morning return approved.**
+## Wednesday Dec 30
 
-| Traveler origin | Outbound Dec 30 | Return Jan 10 |
-|---|---|---|
-| New York JFK (1) | Delta DL1930 JFK → STT | Delta DL1950 STT → JFK |
-| Providence (1) | Arriving STT around similar time | Confirm privately |
-| Michigan (2) | Arriving STT around similar time | Confirm privately |
-| California (1) | Arriving STT around similar time | Confirm privately |
+**Meet at STT baggage claim.** Waypoints arranged one taxi for five to Frenchtown. Bring cash and message the organizer privately if delayed. Confirm pickup point and driver, collect remaining groceries and sleep aboard. [Base and access](islands/st-thomas.md) · [Shopping](meals.md)
 
-Flight identifiers supplied by crew; exact schedules and gates must be checked in airline apps. St. Thomas and Puerto Rico are AST (UTC−4), one hour ahead of Eastern Standard Time.
+The organizer’s EIS entry appears to be a typo. [AA2618](https://www.flight.info/AA2618) is scheduled from Grand Rapids at 06:04 to Charlotte at 08:20. [AA2684](https://www.flight.info/AA2684) leaves Charlotte at 08:57 and arrives **St. Thomas (STT) at 13:33**. Only 37 minutes between flights. Check the next gate before landing and go straight there. Verify STT on the ticket and bag tag.
 
-## Dec 30
-- Meet in STT baggage claim/ground transportation after all five arrive; coordinate privately if a flight is delayed.
-- Shared taxi to Waypoints at Frenchtown Marina. Request capacity for five people and sailing luggage. [Waypoints base details](https://waypoints.com/destinations/us-virgin-islands/usvi-base-information/) lists a 12–15 USD/person approximate taxi fare depending on group size; confirm current quote. Base 3562 Honduras, #4 Frenchtown Marina, +1 443-225-4355 ext. 444, office 08:00–17:00 AST.
-- Early boarding and sleep aboard Salacia arranged; confirm base contact and after-hours access.
-- Confirm groceries pickup/delivery and cold storage; stow supplies and fill drinking-water reserves.
+Other handout arrivals are JFK [DL1930](https://www.flight.info/DL1930) around 13:55, Miami [AA831](https://www.flight.info/AA831) 14:37 and Orlando WN2876 15:00. These are coordination estimates. Times are local to each airport. AST runs one hour ahead of EST.
 
-## Jan 10
-- Planning target base arrival 08:30 AST if compatible with Waypoints' exact deadline. If weather/timing is uncertain, return Jan 9.
-- Inspection, refueling and checkout; remove all gear.
-- Arrange airport transportation, allowing airline-recommended check-in time, USVI departure inspection and contingency time.
-- DL1950 home; other travelers coordinate departures individually.
+## Sunday Jan 10
 
-Public website: never post booking references, names associated with travel details, passports, home addresses, personal contacts or confidential charter paperwork.
+- Confirm Sunday fuel, pump-out and taxi with Waypoints before leaving on Dec 31 and again Jan 9. Morning return approved. Ask for specific instructions if already back Saturday or weather prevents safe maneuvering.
+- Follow the checkout captain’s directions. Refuel **on return day** at Crown Bay or Yacht Haven Grande. Return with full fuel and empty holding tanks using a lawful pump-out. Keep receipts.
+- Aim for **10:00** at base. Organizer’s instructions say reach the field before **11:00**, remove trash, complete inspection and vacate by **noon**. Plan to leave earlier for the first flight. Arrange split taxis if necessary.
+- [AA2734](https://www.flight.info/AA2734) departs STT for Miami at 15:00. The onward Michigan flight number was omitted. Other handout departures are 15:45 (flight unspecified), AA2733 to Miami at 17:04 and [DL1950](https://www.flight.info/DL1950) to JFK. **Check Delta now** — the published Jan schedule shows 16:59–20:24 versus 17:25–20:50 in the handout. Plan for the earlier time until confirmed.
+
+Public schedules checked Dec 29 do not verify individual tickets or real-time gates. Use [American](https://www.aa.com/travelInformation/flights/status), [Delta](https://www.delta.com/flightstatus/search) and [Southwest](https://www.southwest.com/air/flight-status/) for current details and airport arrival requirements. Keep booking references private.

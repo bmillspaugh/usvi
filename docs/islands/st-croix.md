@@ -30,7 +30,7 @@ Primary overnight region; charted reef approach mandatory.
 
 **Type:** snorkel · **Verification:** Pending vessel-specific and current-source checks
 
-Optional day sail; [NPS rules](https://www.nps.gov/buis/learn/management/lawsandpolicies.htm): anchoring limited to designated area with permit; check access to snorkeling moorings, closures and operating conditions.
+Jan 2 snorkeling goal. [NPS basic information](https://www.nps.gov/buis/planyourvisit/basicinfo.htm) describes a permit even for lagoon access and five business days for processing. Other park wording distinguishes private boats. Confirm charter treatment with CHRI_Permits@nps.gov now. If not cleared, skip the yacht visit or use an authorized concessionaire. No anchoring in the lagoon. See [NPS rules](https://www.nps.gov/buis/learn/management/lawsandpolicies.htm): anchoring limited to designated area with permit; check access to snorkeling moorings, closures and operating conditions.
 
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 17.788° N, 64.625° W — approximate place only, **not for navigation**.
 
@@ -42,6 +42,10 @@ Optional day sail; [NPS rules](https://www.nps.gov/buis/learn/management/lawsand
 
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 17.746° N, 64.704° W — approximate place only, **not for navigation**.
 
+
+### 5. Shupe’s on the Boardwalk
+
+Organizer’s Jan 1 pick. [Kitchen hours](https://www.shupesontheboardwalk.com/location.html) · [Menu](https://www.shupesontheboardwalk.com/menus.html) · 1102 Strand Street · 340-773-3400. Regular Friday hours 11:00–22:00, holiday unconfirmed. Budget $15–25 for burgers and sides. [Alternatives](../meals.md). Marker represents the boardwalk area.
 
 ## Guide connection
 

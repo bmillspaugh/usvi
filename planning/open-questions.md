@@ -8,19 +8,23 @@ Updated December 29, 2026. Crew-confirmed decisions are distinct from operator/b
 - Salacia, 2023 Dufour 470 four-cabin monohull, watermaker aboard, Waypoints Yacht Charters.
 - Five adults; two independently qualified skippers.
 - Moorings preferred; lawful, suitable anchoring acceptable if rental mooring unavailable.
-- Sailing/snorkeling first; 2–3 dinners ashore.
+- Sailing/snorkeling first; three dinners ashore planned, with onboard backups.
 - Jan 10 morning return expressly approved. Earlier return is a weather contingency.
 - Desired overnights: St. John, St. Croix, Vieques, Culebra.
 - Public GitHub repo is the source of truth; free GitHub Pages; selectable street, satellite, nautical charts and depths.
 - Crew can propose updates, subject to owner approval before merging.
 - Five arriving STT Dec 30 around similar times, shared taxi, early boarding confirmed. See travel page.
 
+## Organizer update accepted Dec 29
+
+Retain Jan 9 positioning. No early departures approved. Resolve Jan 3 arrival margin and Jan 5 routing before committing. Confirm Buck Island permit immediately, Sunday fuel service, taxi timing and dietary needs privately. No shore reservations inferred.
+
 ## Confirm before departure
 
 1. Exact Jan 10 dock/checkout time, Saturday night away from base permission, fueling and checkout instructions.
 2. Island approvals confirmed by charterer. Check remaining waivers, reporting, no-night-sailing policy and insurance limits. Independent skipper qualification confirmed by crew, charter acceptance separate.
 3. Reserve St. Croix Marine Center mooring; verify holiday hours, vessel rating, fuel/water/dinghy access.
-4. Esperanza: February 2022 Waypoints guide p. 37 reported ~6 private rental balls (~$25), manager contact in original PDF; verify current contact, availability, Salacia capacity and price; anchoring fallback only after Waypoints approval, legality, current charts and conditions checks. Culebra overnight mooring also unverified; no overnight use of day-use buoys.
+4. Confirm lawful sand anchoring and a daylight approach to Esperanza. Do not rely on rental balls. Confirm Culebra and north Dakity overnight eligibility.
 5. Verify actual draft, LOA, tank capacities, fuel burn, watermaker output, safety inventory.
 6. Plot and review all passages on current official charts; website schematic route and approximate places are not navigation fixes.
 7. Confirm guide's CBP ROAM reporting requirements, current clearance process, vessel documentation and USVI/Puerto Rico reporting requirements with Waypoints and relevant authorities.

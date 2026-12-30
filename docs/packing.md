@@ -21,3 +21,10 @@
 - [ ] Confirm New Year's Day service availability in Christiansted
 - [ ] Confirm cross-jurisdiction check-in/reporting guidance with Waypoints and CBP
 - [ ] Confirm Sunday morning return requirement and whether Saturday night must be at base
+
+## Organizer’s additions
+
+- [ ] Bring $100 each in small US bills ($5, $10 and $20), including cash for the taxi.
+- [ ] Reusable water cup, mask and snorkel, headlamp, sun hat, swimsuits, cover-ups, tanks and flip-flops.
+- [ ] Coordinate dry bag, cards or games, cleaning cloths, zip bags, two large trash bags, chives and nutritional yeast.
+- [ ] Download the [guide](waypoints-svi-cruising-guide-2022.pdf) and [crew plan](crew-plan.docx). No printed guide expected. Keep dock codes, Wi-Fi credentials and delay contacts privately offline.

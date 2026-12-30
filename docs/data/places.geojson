@@ -284,8 +284,8 @@
         "id": "esperanza",
         "island": "vieques",
         "name": "Esperanza / Puerto Real",
-        "category": "mooring",
-        "description": "2022 guide reported six private rental moorings; current availability, rating and fee unverified; legal sand fallback only if authorized.",
+        "category": "anchorage",
+        "description": "Authorized sand anchoring only if cleared. Do not rely on moorings.",
         "url": "https://www.noonsite.com/place/puerto-rico/spanish-virgin-islands/vieques/view/docking/",
         "verification": "approximate geographic location; not a navigation waypoint",
         "coordinate_accuracy": "approximate-place",
@@ -932,6 +932,54 @@
         "verification": "Geographic place only, not exclusion boundary",
         "guide_source": "Waypoints SVI guide (Feb 2022), p. 42",
         "checked": "2026-12-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.7033,
+          17.746
+        ]
+      },
+      "properties": {
+        "id": "shupes",
+        "island": "st-croix",
+        "name": "Shupe’s on the Boardwalk",
+        "category": "restaurant",
+        "description": "Organizer’s dinner choice · see Meals for menu and hours",
+        "url": "https://www.shupesontheboardwalk.com/",
+        "verification": "Area only, not exact premises. Confirm holiday opening.",
+        "coordinate_accuracy": "approximate-place",
+        "number": 5,
+        "coordinate_source": "Existing waterfront area reference offset for display",
+        "contact": "340-773-3400",
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.4753,
+          18.097
+        ]
+      },
+      "properties": {
+        "id": "duffys",
+        "island": "vieques",
+        "name": "Duffy’s Esperanza",
+        "category": "restaurant",
+        "number": 15,
+        "description": "Organizer’s dinner choice · see Meals for menu and hours",
+        "url": "https://www.duffysesperanza.com/",
+        "contact": "787-435-6585",
+        "checked": "2026-12-29",
+        "coordinate_source": "Existing waterfront area reference offset for display",
+        "coordinate_accuracy": "approximate-place",
+        "verification": "Area only, not exact premises. Confirm holiday opening."
       }
     }
   ]

@@ -8,6 +8,10 @@ Select street, satellite, NOAA chart imagery or coarse GEBCO depths using the la
 
 [Original Waypoints guide — Culebra section](../waypoints-svi-cruising-guide-2022.pdf#page=17) · [Guide notes and distances](../cruising-guide.md). Historic mooring counts and shops are leads, not confirmed. **No overnight on day-use buoys; southern Dakity and Ensenada Malena off-limits.**
 
+## Jan 5–7 crew plan
+
+Ensenada Honda here is the planned first stop. Do not confuse it with the off-limits bay on Vieques. Confirm the waiver, overnight permission and ground tackle before relying on any buoy. Inspect safely and avoid shoals between Culebra and Culebrita. Prefer **north Dakity only** Jan 6 if suitable. [Dewey dinner menus, budgets and hours](../meals.md) · check Three Kings Day service. Jan 7 proposed 07:00 is too early. Allow until at least local sunrise plus one hour (about 07:55 AST).
+
 ## December 29, 2026 review of Culebra
 
 - **Dakity and Almodóvar.** [BoatMap’s October Dakity listing](https://boatmap.app/en/place/ensenada-dakity) describes over 20 buoys across the area. The guide counted nine northern balls in 2019. These counts cover different areas. [DRNA’s February 2026 maintenance solicitation](https://www.drna.pr.gov/wp-content/uploads/2026/02/RFP_BIG_Tier1_mooring_Culebra.pdf) covers repair and replacement work. It provides no completion certificate for individual buoys. Neither source clears the southern field or establishes a rental. [Almodóvar’s November listing](https://boatmap.app/en/place/bahia-de-almodovar) still flags a narrow approach in good light and no fuel dock.

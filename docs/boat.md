@@ -51,3 +51,10 @@ Never navigate solely using coordinates from this planning site.
 ## Spanish Virgin Islands briefing and reporting
 
 Use the [original Waypoints guide](waypoints-svi-cruising-guide-2022.pdf#page=8) and [its planning notes](cruising-guide.md). Before castoff verify current official charts and Navionics/plotter updates, Waypoints reef entry and navigation limits, exclusion areas, mooring ratings, and CBP reporting for Puerto Rico and return USVI. Prepare ROAM/Login.gov before departure if required, with vessel information from Waypoints and crew documents held privately; do not enter personal details in this public repository. Verify the <5-ft seas / <15-kn wind guide reference for eastbound return and 10:00–14:00 reef entry window; actual conditions and charter orders control. Obtain alternate return instructions rather than press on in unsafe conditions.
+
+## Dec 30 handover notes from the organizer
+
+- Complete the clipboard inventory before briefing. Locate the red lanyard, tender kill switch and silver key for the dinghy lock, ice machine, carts and fin boxes. Locate the sealed blue emergency bag and leave sealed except in emergency.
+- Dinghy ladder reported reserved. Confirm delivery. Optional Sunchill quote via Virgin Islands Auto Rental $220, booking unconfirmed.
+- Owner’s reported Starlink allowance is 300 GB per month. Check remaining data before streaming and ask about the reset date. A crew member plans to bring a Starlink Mini. Download charts and documents independently.
+- Handout contacts to confirm at briefing — pre-charter 443-225-4355 ext. 202, technical assistance ext. 2, USVI front desk 386-245-0797 and technicians 386-245-0731. Save the current duty number offline.
