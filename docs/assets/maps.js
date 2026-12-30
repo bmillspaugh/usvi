@@ -103,7 +103,7 @@ async function renderMaps() {
         attribution:'<a href="https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9">Esri World Imagery</a> · Esri, Vantor, Earthstar Geographics and GIS User Community', maxZoom:19
       });
       const chartURL="https://gis.charttools.noaa.gov/arcgis/rest/services/MCS/NOAAChartDisplay/MapServer/exts/MaritimeChartService/WMSServer";
-      const chart=L.tileLayer.wms(chartURL,{layers:"0,1,2,3,4,5,6,7,8,9,10,11,12",format:"image/png",version:"1.1.1",attribution:'<a href="https://nauticalcharts.noaa.gov/">NOAA Chart Display Service</a> · NOT FOR NAVIGATION',maxZoom:19});
+      const chart=L.tileLayer.wms(chartURL,{layers:"0,1,2,3,4,5,6,7,9,10,11,12",format:"image/png",version:"1.1.1",attribution:'<a href="https://nauticalcharts.noaa.gov/">NOAA Chart Display Service</a> · NOT FOR NAVIGATION',maxZoom:19});
       const bathy=L.tileLayer.wms("https://wms.gebco.net/mapserv?",{layers:"gebco_latest_2",format:"image/jpeg",version:"1.3.0",attribution:'<a href="https://www.gebco.net/">GEBCO global grid</a> · coarse bathymetry, not for navigation',maxNativeZoom:12,maxZoom:19});
       const services={};
       const routeLayer=L.layerGroup();
@@ -151,6 +151,33 @@ async function renderMaps() {
       });
       if(bounds.isValid()) map.fitBounds(bounds.pad(0.11),{maxZoom:overview?9:13});
       weather(map,node,island,selector);
+      const wrap=node.parentElement,bar=wrap.querySelector('.wxbar');
+      const legend=document.createElement('details');legend.className='tripkey';
+      legend.innerHTML=`<summary>Map legend</summary>
+      <div class="keybody"><b>Trip markers</b><div class="keycolors"></div>
+      <p>Dots on the overview become numbered places on island maps. Select a marker for details. The orange dashed line shows island order only. Red pins flag hazards or exclusions. They do not show boundaries.</p>
+      <b>NOAA survey confidence (CATZOC)</b>
+      <p>Repeated stars describe the survey across an area. They give no depth or clearance. More stars indicate greater confidence.</p>
+      <div class="keygrid"><strong>▽ 6 stars · A1</strong><span>Highest accuracy, full seabed search.</span>
+      <strong>▽ 5 stars · A2</strong><span>Full search, lower accuracy than A1.</span>
+      <strong>▽ 4 stars · B</strong><span>Incomplete search. Uncharted hazards are possible.</span>
+      <strong>▭ 3 stars · C</strong><span>Incomplete search. Depth anomalies may occur.</span>
+      <strong>▭ 2 stars · D</strong><span>Lower quality than C. Large errors possible.</span>
+      <strong>U</strong><span>Survey quality unassessed.</span></div>
+      <p><a href="https://www.notmar.gc.ca/publications/monthly/east-est-07-26-en.php">Survey confidence reference</a> · <a href="https://nauticalcharts.noaa.gov/publications/us-chart-1.html">NOAA Chart No. 1 illustrated symbol guide</a></p>
+      <b>Other NOAA chart markings</b>
+      <ul><li>Small numbers in water are soundings. Curved depth contours connect equal depths. Verify units and datum on the official chart.</li>
+      <li>Magenta information boxes indicate additional chart information. A magenta flare marks a light. Fl means flashing, F fixed, R red and G green in light descriptions.</li>
+      <li>Isolated star-like marks can indicate rocks. Crosses, dotted danger lines and reef symbols require a closer look at Chart No. 1, section K. Only grouped stars inside outlines indicate survey confidence here.</li>
+      <li>Blue shading emphasizes shallow water. White water gives no guarantee of clearance. GEBCO is regional relief only.</li></ul>
+      <b>Weather</b><p>AMZ numbers identify forecast zones. Arrows point downwind. Letter directions show where wind or waves come from. G = gust, kt = knots, ft = feet, s = seconds. Parentheses show occasional larger seas. H and L are high and low tides relative to mean lower low water. AST is UTC−4.</p>
+      <p>Use the stacked layers control to hide individual trip categories or switch backgrounds. Street and satellite views omit nautical chart information.</p></div>`;
+      for(const k of Object.keys(groups)){const item=document.createElement('span');item.style.setProperty('--dot',categoryColor[k]||'#0c6076');item.textContent=labels[k]||k;legend.querySelector('.keycolors').append(item)}
+      const survey=document.createElement('label');survey.className='surveykey';survey.innerHTML='<input type="checkbox"> Show NOAA survey confidence stars · hidden by default';
+      survey.hidden=true;
+      survey.firstChild.onchange=()=>{const show=survey.firstChild.checked;chart.setParams({layers:show?'0,1,2,3,4,5,6,7,8,9,10,11,12':'0,1,2,3,4,5,6,7,9,10,11,12'});survey.lastChild.textContent=show?' Survey confidence stars visible · see Map legend':' Show NOAA survey confidence stars · currently hidden'};
+      map.on('baselayerchange',e=>survey.hidden=e.layer!==chart);
+      bar.after(legend,survey);
       // Rebuild after Material for MkDocs instant navigation as necessary.
       setTimeout(()=>map.invalidateSize(),200);
     });

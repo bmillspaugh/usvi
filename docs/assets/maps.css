@@ -20,3 +20,13 @@
 .wxpin{background:#073951;color:white;font:600 12px/1.35 sans-serif;padding:5px;border-radius:6px;box-shadow:0 1px 5px #0004;text-align:center}
 .wxwarn{background:#993d12}
 .wx .leaflet-control-layers-list{max-height:280px;overflow:auto}
+
+.wx .tripkey{margin:.3rem 0;background:#fff;border:1px solid #b5cfd5;font-size:14px;box-shadow:none;color:#12374a;padding:0;border-radius:7px}
+.wx .tripkey summary{background:#eef6f8;cursor:pointer;color:#075c69;margin:0;padding:7px 12px;font-weight:700;display:list-item}
+.wx .tripkey summary:before,.wx .tripkey summary:after{display:none}
+.keybody{padding:12px;max-height:50vh;overflow:auto}
+.keygrid{display:grid;grid-template-columns:auto 1fr;gap:7px 12px}
+.keycolors{display:flex;flex-wrap:wrap;gap:5px 15px;margin-top:6px}
+.keycolors span:before{content:"";display:inline-block;background:var(--dot);width:12px;height:12px;border-radius:50%;margin-right:5px}
+.surveykey{display:block;font:600 14px/1.5 sans-serif;background:#fff4d8;color:#563900;padding:8px;cursor:pointer}
+.wxbar button,.wxbar select{min-height:34px}
