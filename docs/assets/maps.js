@@ -3,7 +3,7 @@
   "use strict";
   const pageRoot = new URL(".", new URL(document.currentScript.src, location.href));
   const root = new URL("../", pageRoot);
-  const dataUrl = (path) => new URL(path, root).href;
+  const dataUrl = (path) => { const url=new URL(path,root); url.searchParams.set("v","2026-12-29-r2"); return url.href; };
   const islandPages = {
     "st-thomas": "islands/st-thomas/",
     "st-john": "islands/st-john/",
@@ -22,8 +22,8 @@
     let points, routes;
     try {
       const responses = await Promise.all([
-        fetch(dataUrl("data/places.geojson")),
-        fetch(dataUrl("data/route.geojson"))
+        fetch(dataUrl("data/places.geojson"),{cache:"no-store"}),
+        fetch(dataUrl("data/route.geojson"),{cache:"no-store"})
       ]);
       if (responses.some(r => !r.ok)) throw Error("map data request failed");
       [points, routes] = await Promise.all(responses.map(r => r.json()));
