@@ -1,0 +1,6 @@
+@import url('https://unpkg.com/leaflet@1.9.4/dist/leaflet.css');
+.trip-map {width:100%;height:430px;min-height:360px;border:1px solid #b9c7d0;border-radius:9px;margin:0 0 1.5rem 0;z-index:0}
+.leaflet-container {font:inherit;}
+.map-note{font-size:0.75rem;padding:0.4rem 0.65rem;background:#fff;color:#333;box-shadow:0 1px 6px #888;max-width:270px}
+.map-pin{background:#0c6076;border:2px solid white;border-radius:50%;box-shadow:0 1px 4px #333;color:white;font:bold 12px sans-serif;text-align:center;line-height:24px;width:24px;height:24px;}
+@media(max-width:600px){.trip-map{height:375px;}}
