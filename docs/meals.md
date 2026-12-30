@@ -1,6 +1,6 @@
 # Meals and provisioning
 
-**St. Croix is excluded under [Waypoints’ published USVI bareboat terms](https://waypoints.com/terms/) (Limitations of Use).** Keep the Jan 1–3 Christiansted plan on hold unless the signed Salacia agreement or a written amendment specifically permits it. Obtain the current off-limits list and written approval for the relief skipper. Cruising starts one hour after sunrise and ends one hour before sunset under those terms. Check the local [daily times](https://bmillspaugh.github.io/usvi/#daily-sunrise-sunset-and-lunar-timing) before moving. Morning checkout approval alone does not change cruising hours.
+**The charterer confirms Waypoints approved Salacia for St. Croix, Vieques and Culebra.** Keep the trip-specific approval aboard privately because [standard terms](https://waypoints.com/terms/) exclude St. Croix. Obtain the current off-limits list and written approval for the relief skipper. Cruising starts one hour after sunrise and ends one hour before sunset under those terms. Check the local [daily times](https://bmillspaugh.github.io/usvi/#daily-sunrise-sunset-and-lunar-timing) before moving. Morning checkout approval alone does not change cruising hours.
 
 Crew: five adults; sailing-first itinerary; most meals aboard; 2–3 dinners ashore; watermaker on board.
 
@@ -24,7 +24,7 @@ Arrange groceries **on Dec 30 or before the Dec 31 departure** (holiday hours, d
 
 ## Replenishment
 
-Provision in St. Thomas for the full loop. Omit Christiansted dinner and restock unless expressly cleared. Do not depend on Vieques or Culebra for major groceries. Mooring-to-shore access and store hours are unconfirmed. The [Waypoints guide (pp. 5, 16, 37)](waypoints-svi-cruising-guide-2022.pdf#page=9) names Colmado Milka, Costa del Sol and Mayra's on Culebra; Green Store for groceries/ice in Esperanza. See [Culebra](islands/culebra.md) and [Vieques](islands/vieques.md) for contact leads and complete guide dining suggestions. Treat these as minor restocks only; no verified yacht diesel or dock water. Dakiti Gas Station historically supplies dinghy gasoline only. Confirm Jan 6 holiday hours.
+Provision in St. Thomas for the full loop. Christiansted dinner and restock are optional. Do not depend on Vieques or Culebra for major groceries. Mooring-to-shore access and store hours are unconfirmed. The [Waypoints guide (pp. 5, 16, 37)](waypoints-svi-cruising-guide-2022.pdf#page=9) names Colmado Milka, Costa del Sol and Mayra's on Culebra; Green Store for groceries/ice in Esperanza. See [Culebra](islands/culebra.md) and [Vieques](islands/vieques.md) for contact leads and complete guide dining suggestions. Treat these as minor restocks only; no verified yacht diesel or dock water. Dakiti Gas Station historically supplies dinghy gasoline only. Confirm Jan 6 holiday hours.
 
 For each finalized meal add ingredients, quantities, cooking method, estimated prep time and assigned cook.
 

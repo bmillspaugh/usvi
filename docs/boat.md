@@ -1,6 +1,6 @@
 # Salacia and charter
 
-**St. Croix is excluded under [Waypoints’ published USVI bareboat terms](https://waypoints.com/terms/) (Limitations of Use).** Keep the Jan 1–3 Christiansted plan on hold unless the signed Salacia agreement or a written amendment specifically permits it. Obtain the current off-limits list and written approval for the relief skipper. Cruising starts one hour after sunrise and ends one hour before sunset under those terms. Check the local [daily times](https://bmillspaugh.github.io/usvi/#daily-sunrise-sunset-and-lunar-timing) before moving. Morning checkout approval alone does not change cruising hours.
+**The charterer confirms Waypoints approved Salacia for St. Croix, Vieques and Culebra.** Keep the trip-specific approval aboard privately because [standard terms](https://waypoints.com/terms/) exclude St. Croix. Obtain the current off-limits list and written approval for the relief skipper. Cruising starts one hour after sunrise and ends one hour before sunset under those terms. Check the local [daily times](https://bmillspaugh.github.io/usvi/#daily-sunrise-sunset-and-lunar-timing) before moving. Morning checkout approval alone does not change cruising hours.
 
 **2023 Dufour 470, four-cabin monohull** · Waypoints Yacht Charters · Five adults, including two independently qualified skippers · Watermaker reported aboard.
 
@@ -24,7 +24,7 @@ Do not treat unverified listing specifications as measurements of this particula
 
 ## Mandatory charter confirmations
 
-Both skippers are independently qualified (crew confirmed); document Waypoints' acceptance, permitted Puerto Rico/St. Croix cruising grounds, any special waivers, no-night-sailing and daylight arrival requirements, mandatory check-in time, permitted overnight moorings, fuel/pumpout policies, dinghy/outboard and reefing systems. Jan 10 morning return approved. Confirm exact deadline and whether Jan 9 night away from base is permitted. Dec 30 early boarding arranged. 
+Both skippers are independently qualified (crew confirmed); document Waypoints' acceptance, any special waivers, no-night-sailing and daylight arrival requirements, mandatory check-in time, permitted overnight moorings, fuel/pumpout policies, dinghy/outboard and reefing systems. Jan 10 morning return approved. Confirm exact deadline and whether Jan 9 night away from base is permitted. Dec 30 early boarding arranged. 
 
 ## Operating checklist
 

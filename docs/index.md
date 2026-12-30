@@ -2,9 +2,9 @@
 
 **December 31, 2026 – January 10, 2027 · 10 charter nights (+ Dec 30 early boarding) · Five adults · Two independently qualified skippers**
 
-**St. Croix is excluded under [Waypoints’ published USVI bareboat terms](https://waypoints.com/terms/) (Limitations of Use).** Keep the Jan 1–3 Christiansted plan on hold unless the signed Salacia agreement or a written amendment specifically permits it. Obtain the current off-limits list and written approval for the relief skipper. Cruising starts one hour after sunrise and ends one hour before sunset under those terms. Check the local [daily times](https://bmillspaugh.github.io/usvi/#daily-sunrise-sunset-and-lunar-timing) before moving. Morning checkout approval alone does not change cruising hours.
+**The charterer confirms Waypoints approved Salacia for St. Croix, Vieques and Culebra.** Keep the trip-specific approval aboard privately because [standard terms](https://waypoints.com/terms/) exclude St. Croix. Obtain the current off-limits list and written approval for the relief skipper. Cruising starts one hour after sunrise and ends one hour before sunset under those terms. Check the local [daily times](https://bmillspaugh.github.io/usvi/#daily-sunrise-sunset-and-lunar-timing) before moving. Morning checkout approval alone does not change cruising hours.
 
-**Working alternative for Jan 1–3** — Stay in approved St. John or St. Thomas waters and use local sailing days. Reassess a direct St. Thomas departure to the Spanish Virgin Islands with Waypoints. Recalculate all later legs and provisions before committing. The dotted loop and daily table preserve the original proposal for comparison. [Read the review](cruising-guide.md).
+**Weather fallback for Jan 1–3** — Stay in approved St. John or St. Thomas waters and use local sailing days. Reassess a direct St. Thomas departure to the Spanish Virgin Islands with Waypoints. Recalculate all later legs and provisions before committing. The dotted loop shows the planned island order. [Read the review](cruising-guide.md).
 
 <div class="trip-map" data-map="overview"></div>
 
@@ -22,7 +22,7 @@
 
 See also: [Boat](boat.md) · [Meals](meals.md) · [Packing](packing.md) · [Flights](flights.md).
 
-## Original proposal · Jan 1–3 suspended
+## Daily passage plan
 
 **Dec 30:** arrive STT, shared taxi, early boarding and sleep aboard at Frenchtown; arrange provisions before Dec 31. [Travel details](flights.md).
 
@@ -50,7 +50,7 @@ Distances are **coarse estimates**, not plotted navigation-leg distances. Exact 
 
 ## Fuel, water and contingency plan
 
-Start with full tanks; check measured burn after first motor-sail and reserve enough to reach a verified fuel dock plus weather margin. Do not assume fuel in Vieques/Culebra. Do not count on a St. Croix stop. Only with written exception, Jan 2 St. Croix Marine Center fuel dock (normally Mon–Sat 08:00–16:00), water at slips; Green Cay alternate. Jan 9 Crown Bay fuel before 17:00 if Waypoints directs; final checkout Jan 10. Watermaker offshore when authorized, not in polluted harbor water; carry independent drinking reserve. Confirm exact dock hours in advance, particularly holidays.
+Start with full tanks; check measured burn after first motor-sail and reserve enough to reach a verified fuel dock plus weather margin. Do not assume fuel in Vieques/Culebra. Jan 2 St. Croix Marine Center fuel dock (normally Mon–Sat 08:00–16:00), water at slips; Green Cay alternate. Jan 9 Crown Bay fuel before 17:00 if Waypoints directs; final checkout Jan 10. Watermaker offshore when authorized, not in polluted harbor water; carry independent drinking reserve. Confirm exact dock hours in advance, particularly holidays.
 
 | Day | If plan is unsuitable |
 |---|---|
@@ -66,7 +66,7 @@ Start with full tanks; check measured burn after first motor-sail and reserve en
 | Jan 9 | Return to Frenchtown before deadline. Skip Water Island if forecast/checkout uncertain. |
 | Jan 10 | If at dock, checkout only; if nearby and conditions unsafe, notify Waypoints immediately and coordinate safe return. |
 
-## Original daily notes · St. Croix requires written exception
+## Daily notes
 
 ### Thu Dec 31 · Boarding and St. John
 
@@ -74,7 +74,7 @@ Check charter inventory, safety equipment, reefing, nav equipment, watermaker, c
 
 ### Fri Jan 1 · St. Croix offshore passage
 
-Only with written exception and favorable passage conditions, depart in daylight for Christiansted, using approved charted approaches and an advance-confirmed suitable mooring. Do not assume holiday fuel availability. Shore dinner optional. If conditions are unfavorable, remain at St. John and revise the remaining route. **Weather:** see [forecast snapshot](#weather-and-astronomy).
+With favorable passage conditions, depart in daylight for Christiansted, using approved charted approaches and an advance-confirmed suitable mooring. Do not assume holiday fuel availability. Shore dinner optional. If conditions are unfavorable, remain at St. John and revise the remaining route. **Weather:** see [forecast snapshot](#weather-and-astronomy).
 
 ### Sat Jan 2 · St. Croix sailing and snorkeling
 
@@ -144,7 +144,7 @@ Astronomy table is generated during site build from the itinerary date/location 
 
 ## Passage and docking decision gates
 
-- **Charter permission:** St. Croix, Vieques and Culebra, qualifications, required waivers, navigation limits, no-night-sailing, pickup/return windows.
+- **Charter checks** — qualifications, required waivers, navigation limits, no-night-sailing, pickup/return windows.
 - **Overnight:** written or authoritative confirmation of vessel-length/draft eligibility, overnight legality, fee, capacity, first-come versus reservation status and dinghy access.
 - **Navigation:** high-sun reef arrivals, current exclusion boundaries, modern charted passage tracks, shallow reefs/channel entries, depths, tides, wind and current. Website markers **are not waypoints**.
 - **Safety:** use live marine warnings and observed conditions, vessel/crew capability and sensible reserve fuel; use the guide's conservative eastbound reference, not universal safety thresholds.
