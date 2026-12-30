@@ -1,0 +1,51 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -64.94,
+            18.337
+          ],
+          [
+            -64.745,
+            18.358
+          ],
+          [
+            -64.7,
+            17.746
+          ],
+          [
+            -65.471,
+            18.095
+          ],
+          [
+            -65.283,
+            18.302
+          ],
+          [
+            -64.747,
+            18.366
+          ],
+          [
+            -64.957,
+            18.318
+          ],
+          [
+            -64.94,
+            18.337
+          ]
+        ]
+      },
+      "properties": {
+        "id": "schematic-overview",
+        "name": "Illustrative island sequence",
+        "status": "SCHEMATIC — straight segments are NOT safe navigational courses; never use to route vessel",
+        "routing": "none"
+      }
+    }
+  ]
+}
