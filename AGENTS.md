@@ -18,3 +18,5 @@ The overview and island maps read days and nights from marine.json using identic
 ## Continuity
 
 Keep a credible Plan B and C for each day, including a stay-put decision if appropriate. Recheck daylight at the departure port, use 12-hour departure labels with the Waypoints threshold, and keep the daily table, map legs and astronomy locations in sync. Update dated passage assumptions with new forecasts and flag missing inputs. Keep organizer notes accessible in Markdown.
+
+Use weekday labels, linked island names, (>departure limit) and (<arrival limit) in local AM/PM. Compute the first from departure sunrise plus an hour and the second from destination sunset minus an hour. Preserve Sun Jan 3 as Plan A with a visible timing risk. Update docs/confirmations.md when the crew confirms outstanding items. Do not publish personal contacts or private access codes.

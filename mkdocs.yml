@@ -15,6 +15,7 @@ theme:
     accent: teal
 nav:
   - Overview: index.md
+  - Confirmations: confirmations.md
   - Marine weather: marine.md
   - Islands:
       - St. Thomas: islands/st-thomas.md

@@ -3,66 +3,66 @@
     "date": "2026-12-31",
     "lat": 18.337,
     "lon": -64.94,
-    "port": "Frenchtown"
+    "port": "Frenchtown (St. Thomas)"
   },
   {
     "date": "2027-01-01",
     "lat": 18.358,
     "lon": -64.745,
-    "port": "Maho"
+    "port": "Maho (St. John)"
   },
   {
     "date": "2027-01-02",
     "lat": 17.747,
     "lon": -64.699,
-    "port": "Gallows Bay"
+    "port": "Gallows Bay (St. Croix)"
   },
   {
     "date": "2027-01-03",
     "lat": 17.747,
     "lon": -64.699,
-    "port": "Gallows Bay"
+    "port": "Gallows Bay (St. Croix)"
   },
   {
     "date": "2027-01-04",
     "lat": 18.095,
     "lon": -65.471,
-    "port": "Esperanza"
+    "port": "Esperanza (Vieques)"
   },
   {
     "date": "2027-01-05",
     "lat": 18.095,
     "lon": -65.471,
-    "port": "Esperanza"
+    "port": "Esperanza (Vieques)"
   },
   {
     "date": "2027-01-06",
     "lat": 18.304,
     "lon": -65.299,
-    "port": "Dewey"
+    "port": "Dewey (Culebra)"
   },
   {
     "date": "2027-01-07",
     "lat": 18.287,
     "lon": -65.282,
-    "port": "Northern Dakity"
+    "port": "Northern Dakity (Culebra)"
   },
   {
     "date": "2027-01-08",
     "lat": 18.366,
     "lon": -64.747,
-    "port": "Francis"
+    "port": "Francis (St. John)"
   },
   {
     "date": "2027-01-09",
     "lat": 18.366,
     "lon": -64.747,
-    "port": "Francis"
+    "port": "Francis (St. John)"
   },
   {
     "date": "2027-01-10",
     "lat": 18.318,
     "lon": -64.957,
-    "port": "Water Island"
+    "port": "Water Island (St. Thomas)"
   }
 ]

@@ -8,9 +8,9 @@ Select street, satellite, NOAA chart imagery or coarse GEBCO depths using the la
 
 [Original Waypoints guide — Culebra section](../waypoints-svi-cruising-guide-2022.pdf#page=17) · [Guide notes and distances](../cruising-guide.md). Historic mooring counts and shops are leads, not confirmed. **No overnight on day-use buoys; southern Dakity and Ensenada Malena off-limits.**
 
-## Jan 5–7 crew plan
+## Tue Jan 5–7 crew plan
 
-Ensenada Honda here is the planned first stop. Do not confuse it with the off-limits bay on Vieques. Confirm the waiver, overnight permission and ground tackle before relying on any buoy. Inspect safely and avoid shoals between Culebra and Culebrita. Prefer **north Dakity only** Jan 6 if suitable. [Dewey dinner menus, budgets and hours](../meals.md) · check Three Kings Day service. Jan 7 proposed 7:00 AM is too early. See the [daily departure limits](../index.md#departure-and-arrival-estimates).
+Ensenada Honda here is the planned first stop. Do not confuse it with the off-limits bay on Vieques. Confirm the waiver, overnight permission and ground tackle before relying on any buoy. Inspect safely and avoid shoals between Culebra and Culebrita. Prefer **north Dakity only** Wed Jan 6 if suitable. [Dewey dinner menus, budgets and hours](../meals.md) · check Three Kings Day service. Thu Jan 7 proposed 7:00 AM is too early. See the [daily departure limits](../index.md#departure-and-arrival-estimates).
 
 ## December 29, 2026 review of Culebra
 
@@ -57,7 +57,7 @@ Southwest of the island is a fair-weather snorkeling possibility, conditional on
 
 **Type:** restaurant · **Verification:** Pending vessel-specific and current-source checks
 
-[Mamacita’s](https://www.eatatmamacitas.com/), 64 Calle Castelar, +1 787-742-0090, published daily 13:00–21:00. [Dinghy Dock](https://www.discoverpuertorico.com/profile/dinghy-dock/2458), Calle Fulladoza, +1 787-742-0233; reported hours vary, call before going. Plan Jan 5/6, verify holiday/Three Kings Day openings and dinghy permission. Marker indicates Dewey dining area, not exact business/dock location. [Waypoints guide, p. 16–20](../waypoints-svi-cruising-guide-2022.pdf#page=20): other historical choices (call for current menu, hours and service):
+[Mamacita’s](https://www.eatatmamacitas.com/), 64 Calle Castelar, +1 787-742-0090, published daily 13:00–21:00. [Dinghy Dock](https://www.discoverpuertorico.com/profile/dinghy-dock/2458), Calle Fulladoza, +1 787-742-0233; reported hours vary, call before going. Plan Tue Jan 5/6, verify holiday/Three Kings Day openings and dinghy permission. Marker indicates Dewey dining area, not exact business/dock location. [Waypoints guide, p. 16–20](../waypoints-svi-cruising-guide-2022.pdf#page=20): other historical choices (call for current menu, hours and service):
 
 | Restaurant | Historical contact / guide notes |
 |---|---|
@@ -67,7 +67,7 @@ Southwest of the island is a fair-weather snorkeling possibility, conditional on
 | El Eden | 787-617-8517; formerly Wed–Sat |
 | Krusty Krab | 787-435-0671; formerly Wed–Sun |
 
-Mamacita's was noted for whole red snapper. **Jan 6 is Three Kings Day:** verify opening and book only after arrival is safe. Municipal dinghy landing, ferry landing at Bahía de Sardinas, historic Héctor Protector statue and taxis near ferry are useful local references. Historic taxi/car leads: Carlos Jeep Rental 787-742-3514, Jerry's 787-742-0526, Xavier transport 787-463-0475 (2016). Guide's $10 round trip Flamenco taxi price is dated; land visit only as optional fallback.
+Mamacita's was noted for whole red snapper. **Wed Jan 6 is Three Kings Day:** verify opening and book only after arrival is safe. Municipal dinghy landing, ferry landing at Bahía de Sardinas, historic Héctor Protector statue and taxis near ferry are useful local references. Historic taxi/car leads: Carlos Jeep Rental 787-742-3514, Jerry's 787-742-0526, Xavier transport 787-463-0475 (2016). Guide's $10 round trip Flamenco taxi price is dated; land visit only as optional fallback.
 
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.304° N, 65.299° W — approximate place only, **not for navigation**.
 

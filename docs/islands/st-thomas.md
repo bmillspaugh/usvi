@@ -14,9 +14,11 @@ Select street, satellite, NOAA chart imagery or coarse GEBCO depths using the la
 
 **Type:** marina · **Verification:** Pending vessel-specific and current-source checks
 
-Primary charter base; early boarding Dec 30 arranged. [Waypoints USVI base](https://waypoints.com/destinations/us-virgin-islands/usvi-base-information/), 3562 Honduras #4 Frenchtown Marina, office 08:00–17:00 AST, +1 443-225-4355 ext. 444. Taxi from STT usually under 15 min; holiday traffic and boarding access to confirm. Confirm fuel dock hours, water, waste handling and handover timing.
+Primary charter base; early boarding Wed Dec 30 arranged. [Waypoints USVI base](https://waypoints.com/destinations/us-virgin-islands/usvi-base-information/), 3562 Honduras #4 Frenchtown Marina, office 08:00–17:00 AST, +1 443-225-4355 ext. 444. Taxi from STT usually under 15 min; holiday traffic and boarding access to confirm. Confirm fuel dock hours, water, waste handling and handover timing.
 
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.337° N, 64.940° W — approximate place only, **not for navigation**.
+
+**Marina Wi-Fi** · Waypoints Dock. Check the private handout for the password. No onboard Starlink password supplied.
 
 **Arrival handout** · Gates locked 17:00–08:00. Save instructions privately before arrival. Use shore restrooms and showers beside the office (women right, men left facing it). Ice is on the right. Four bags included, then $4 each per handout. Confirm onsite. [Shopping list](../meals.md) · [Boat inventory and contacts](../boat.md)
 
@@ -24,7 +26,7 @@ Primary charter base; early boarding Dec 30 arranged. [Waypoints USVI base](http
 
 **Type:** anchorage · **Verification:** Pending vessel-specific and current-source checks
 
-Potential final-night alternative; Jan 10 morning return approved, but overnight away from base requires separate confirmation. Check shelter, legal holding and dinghy access. Return to dock Jan 9 if uncertain.
+Potential final-night alternative; Sun Jan 10 morning return approved, but overnight away from base requires separate confirmation. Check shelter, legal holding and dinghy access. Return to dock Sat Jan 9 if uncertain.
 
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.318° N, 64.957° W — approximate place only, **not for navigation**.
 
@@ -54,7 +56,7 @@ Optional lunch and snorkeling stop in settled conditions. Use authorized mooring
 
 ## Overnight, fuel and water
 
-Frenchtown is the departure/return base. Start full; Confirm Crown Bay Sunday diesel, water and pump-out for Jan 10. The alternate [Yacht Haven Grande](https://www.igymarinas.com/marinas/marina-yacht-haven-grande/) lists office hours of 08:00–17:00. Confirm actual transient diesel service before committing. [Checkout timing](../flights.md).
+Frenchtown is the departure/return base. Start full; Confirm Crown Bay Sunday diesel, water and pump-out for Sun Jan 10. The alternate [Yacht Haven Grande](https://www.igymarinas.com/marinas/marina-yacht-haven-grande/) [340-774-9500](tel:+13407749500) lists office hours of 08:00–17:00. Confirm actual transient diesel service before committing. [Checkout timing](../flights.md).
 
 ## Weather and safe sailing
 

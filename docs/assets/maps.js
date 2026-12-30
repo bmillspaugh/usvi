@@ -65,10 +65,11 @@ window.salaciaPin=function(parts,warning){
    const lo=elapsed(leg.low,leg.fast,Math.floor),hi=elapsed(leg.high,leg.slow,Math.ceil);
    const clock=m=>{const h=Math.floor(m/60);return (h%12||12)+':'+String(m%60).padStart(2,'0')+(h%24<12?' AM':' PM')+(h>=24?' +'+Math.floor(h/24)+'d':'')};
    const duration=m=>Math.floor(m/60)+'h'+String(m%60).padStart(2,'0');
-   summary.textContent=leg.name+' · '+leg.low+'–'+leg.high+' NM · '+leg.hour+':00 AM (Waypoints > 7:'+leg.gate+' AM) · '+duration(lo)+'–'+duration(hi)+' · ETA '+clock(60*leg.hour+lo)+'–'+clock(60*leg.hour+hi)+' AST. '+leg.note+(leg.hour*60+hi>990?' Late case exceeds 4:30 PM target.':'')+' Planning only.';
+   summary.classList.toggle('time-risk',leg.date==='2027-01-03'||leg.hour*60+hi>=leg.cutoff);
+   summary.textContent=leg.label+' · '+leg.name+' · '+leg.low+'–'+leg.high+' NM · '+leg.hour+':00 AM (>7:'+leg.gate+' AM) · '+duration(lo)+'–'+duration(hi)+' · ETA '+clock(60*leg.hour+lo)+'–'+clock(60*leg.hour+hi)+' (<'+clock(leg.cutoff)+') AST. '+leg.note+(leg.hour*60+hi>990?' Late case exceeds 4:30 PM target.':'')+' Planning only.';
  }
  inputs.forEach(i=>i.oninput=passage);
- for(let i=0;i<12;i++){const s=new Date(Date.UTC(2026,11,30+i)).toISOString().slice(0,10);date.add(new Option(s,s))}
+ for(let i=0;i<12;i++){const s=new Date(Date.UTC(2026,11,30+i)).toISOString().slice(0,10);date.add(new Option(new Date(s+'T12:00:00Z').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',timeZone:'UTC'}).replace(',',''),s))}
  const now=new Date(Date.now()-14400000).toISOString().slice(0,10);date.value=now<'2026-12-30'?'2026-12-30':now>'2027-01-10'?'2027-01-10':now;
  const pins=L.layerGroup().addTo(map),layers={},zones={'716':[18.56,-65.14],'726':[18.2,-65.23],'733':[17.79,-65.03],'723':[18.04,-64.5]},ids=island==='overview'?Object.keys(zones):island==='st-croix'?['733','723']:island==='vieques'?['726']:['726','716'];
  const tideCache=new Map();let data,failed=false,batch=false;
@@ -95,7 +96,7 @@ window.salaciaPin=function(parts,warning){
  if(active('Warnings')){const a=document.createElement('a');a.href='https://www.weather.gov/sju/marine';a.textContent='Check active NWS warnings and zone boundaries';info.append(a)}
  if(active('Tides')){
  const line=s=>{const div=document.createElement('div');div.textContent=s;tides.append(div);return div};
- line('NOAA tides · '+date.value+' AST · H high, L low · feet relative to MLLW');
+ line('NOAA tides · '+date.selectedOptions[0].text+' AST · H high, L low · feet relative to MLLW');
  
  for(const [key,id,name] of [['st-thomas','9751639','Charlotte Amalie'],['st-john','9751472','Cruz Bay'],['st-croix','9751364','Christiansted'],['vieques','9752695','Esperanza'],['culebra','9752235','Culebra']]){
  if(island!=='overview'&&island!==key)continue;
@@ -137,8 +138,8 @@ async function renderMaps() {
       const overview = island==="overview";
       const items = points.features.filter(f=> overview || f.properties.island===island);
       const map = L.map(node, {scrollWheelZoom:false, tap:false});
-      const street=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-        attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>', maxZoom:19
+      const street=L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png", {
+        attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · <a href="https://carto.com/attributions">© CARTO</a>', subdomains:'abcd', maxZoom:19
       });
       const satellite=L.tileLayer("https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", {
         attribution:'<a href="https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9">Esri World Imagery</a> · Esri, Vantor, Earthstar Geographics and GIS User Community', maxZoom:19
@@ -150,14 +151,13 @@ async function renderMaps() {
       const routeLayer=L.layerGroup();
       const groups={};
       items.forEach(f=>{const k=f.properties.category;if(!groups[k])groups[k]=L.layerGroup().addTo(map);});
-      const status=L.control({position:"bottomleft"});
-      status.onAdd=()=>{const n=L.DomUtil.create("div","map-note");n.textContent="Planning map only · approximate locations · not for navigation. Schematic island order only.";return n;};
-      status.addTo(map);
-      const note=status.getContainer();
+      const note=document.createElement('small');
+      note.className='trip-disclaimer';
+      note.textContent='Approximate locations · not for navigation';
       const setNote=(msg)=>{note.textContent=msg;};
       for(const [label,layer] of Object.entries({"Street":street,"Satellite":satellite,"NOAA nautical chart":chart,"Depths (GEBCO relief)":bathy})){
         layer.on("tileerror",()=>{if(map.hasLayer(layer))setNote(label+" tiles unavailable or restricted. Switch layers; use official onboard charts.");});
-        layer.on("load",()=>{if(map.hasLayer(layer))setNote("Planning map only · approximate locations · not for navigation. Schematic island order only.");});
+        layer.on("load",()=>{if(map.hasLayer(layer))setNote("Approximate locations · not for navigation");});
       }
       street.addTo(map);
       const labels={marina:"Marinas / fuel & water",mooring:"Mooring candidates",anchorage:"Anchorage candidates",snorkel:"Snorkeling",restaurant:"Dining",activity:"Activities",fuel:"Fuel",water:"Water",hazard:"Hazards / OFF LIMITS",provisioning:"Provisioning / shore services"};
@@ -174,7 +174,7 @@ async function renderMaps() {
       if(overview) {
         L.geoJSON(routes,{style:{color:'#cc4c2c',dashArray:'7 7'},onEachFeature:(f,l)=>{
           const p=f.properties;
-          l.bindPopup(p.date+' · '+p.name+' · '+p.low+'–'+p.high+' NM<br>Sequence only. Never follow this line.');
+          l.bindPopup(p.label+' · '+p.name+' · '+p.low+'–'+p.high+' NM<br>Sequence only. Never follow this line.');
         }}).eachLayer(l=>routeLayer.addLayer(l));
       }
       items.forEach((feature,index) => {
@@ -198,7 +198,7 @@ async function renderMaps() {
         bounds.extend([xy[1],xy[0]]);
       });
       if(bounds.isValid()) map.fitBounds(bounds.pad(0.11),{maxZoom:overview?9:13});
-      weather(map,node,island,selector,routes,routeLayer);node.before(caution);
+      weather(map,node,island,selector,routes,routeLayer);node.before(caution);node.after(note);
       const wrap=node.parentElement,bar=wrap.querySelector('.wxbar');
       const legend=document.createElement('details');legend.className='tripkey';
       legend.innerHTML=`<summary>Map legend</summary>

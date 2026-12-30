@@ -22,7 +22,7 @@ Primary overnight region; charted reef approach mandatory.
 
 **Type:** mooring · **Verification:** Pending vessel-specific and current-source checks
 
-[Current operator website](https://stcroixmarine.com/slips-moorings/) advertises nine moorings near Protestant Cay/docks at **$30/day**, with operator mooring map and reservation request. Call **+1 340-773-0289**, VHF 16/06. Diesel and gasoline dock Mon–Sat 08:00–16:00; water charged by gallon at slips; confirm short-term dinghy access, yacht rating and New Year's Day holiday hours. Book Jan 1–3; reserve by phone and use the assigned ball, not the map marker. Current listing verified online Dec 29; not a confirmed reservation.
+[Current operator website](https://stcroixmarine.com/slips-moorings/) advertises nine moorings near Protestant Cay/docks at **$30/day**, with operator mooring map and reservation request. Call **+1 340-773-0289**, VHF 16/06. Diesel and gasoline dock Mon–Sat 08:00–16:00; water charged by gallon at slips; confirm short-term dinghy access, yacht rating and New Year's Day holiday hours. Book Fri Jan 1–3; reserve by phone and use the assigned ball, not the map marker. Current listing verified online Dec 29; not a confirmed reservation.
 
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 17.747° N, 64.699° W — approximate place only, **not for navigation**.
 
@@ -30,7 +30,11 @@ Primary overnight region; charted reef approach mandatory.
 
 **Type:** snorkel · **Verification:** Pending vessel-specific and current-source checks
 
-Jan 2 snorkeling goal. [NPS basic information](https://www.nps.gov/buis/planyourvisit/basicinfo.htm) describes a permit even for lagoon access and five business days for processing. Other park wording distinguishes private boats. Confirm charter treatment with CHRI_Permits@nps.gov now. If not cleared, skip the yacht visit or use an authorized concessionaire. No anchoring in the lagoon. See [NPS rules](https://www.nps.gov/buis/learn/management/lawsandpolicies.htm): anchoring limited to designated area with permit; check access to snorkeling moorings, closures and operating conditions.
+**Sat Jan 2 · Snorkeling planned.** The crew tried to obtain a permit and received no response. [NPS visitor rules](https://www.nps.gov/buis/planyourvisit/know-before-you-go.htm) exclude vessels over 42 ft from the lagoon. Salacia must remain outside even with a permit. Do not anchor inside.
+
+The [park’s basic information](https://www.nps.gov/buis/planyourvisit/basicinfo.htm) gives conflicting instructions on permits for private boats at West Beach. Ask [340-773-1460](tel:+13407731460) or CHRI_Permits@nps.gov whether the bareboat may use the marked West Beach area and what paperwork is required. No reply does not grant permission.
+
+For trail snorkeling, keep Salacia secured in Christiansted and check [Big Beard’s](https://www.bigbeards.com/) · [340-773-4482](tel:+13407734482), [Caribbean Sea Adventures](https://www.caribbeanseaadventures.com/) · [340-773-2628](tel:+13407732628) or [Jolly Roger Charters](https://www.jollyrogervi.com/) · [340-513-2508](tel:+13405132508). Confirm seats for five, pickup, return and swell cancellation terms. [All trip checks](../confirmations.md)
 
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 17.788° N, 64.625° W — approximate place only, **not for navigation**.
 
@@ -38,14 +42,14 @@ Jan 2 snorkeling goal. [NPS basic information](https://www.nps.gov/buis/planyour
 
 **Type:** restaurant · **Verification:** Pending vessel-specific and current-source checks
 
-[The Mill Boardwalk Bar & Brick Oven Pizza](https://www.visitusvi.com/listing/st-croix/127/the-mill-boardwalk-bar-brick-oven-pizza/), 1 Strand Street, +1 340-643-6455. Casual waterfront pizza, salads and takeout; Jan 1 or 2 dinner candidate. Call to confirm holiday hours and table for five. Marker is the waterfront area, not the exact restaurant.
+[The Mill Boardwalk Bar & Brick Oven Pizza](https://www.visitusvi.com/listing/st-croix/127/the-mill-boardwalk-bar-brick-oven-pizza/), 1 Strand Street, +1 340-643-6455. Casual waterfront pizza, salads and takeout; Fri Jan 1 or 2 dinner candidate. Call to confirm holiday hours and table for five. Marker is the waterfront area, not the exact restaurant.
 
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 17.746° N, 64.704° W — approximate place only, **not for navigation**.
 
 
 ### 5. Shupe’s on the Boardwalk
 
-Organizer’s Jan 1 pick. [Kitchen hours](https://www.shupesontheboardwalk.com/location.html) · [Menu](https://www.shupesontheboardwalk.com/menus.html) · 1102 Strand Street · 340-773-3400. Regular Friday hours 11:00–22:00, holiday unconfirmed. Budget $15–25 for burgers and sides. [Alternatives](../meals.md). Marker represents the boardwalk area.
+Organizer’s Fri Jan 1 pick. [Kitchen hours](https://www.shupesontheboardwalk.com/location.html) · [Menu](https://www.shupesontheboardwalk.com/menus.html) · 1102 Strand Street · 340-773-3400. Regular Friday hours 11:00–22:00, holiday unconfirmed. Budget $15–25 for burgers and sides. [Alternatives](../meals.md). Marker represents the boardwalk area.
 
 ## Guide connection
 
@@ -53,7 +57,7 @@ The [Waypoints Spanish Virgin Islands guide](../waypoints-svi-cruising-guide-202
 
 ## Overnight, fuel and water
 
-St. Croix Marine Center is the preferred candidate for paid moorings and fuel. Reserve and confirm yacht eligibility, holiday staffing, water and pumpout. Saturday Jan 2 before 16:00 is the preferred refueling opportunity if operating normally. [Green Cay Marina](https://tamarindreefstx.com/marina) is a backup for transient slip, gas/diesel and freshwater; call +1 340-718-1453, check current charted entrance and availability. No exact harbor approach is implied.
+St. Croix Marine Center is the preferred candidate for paid moorings and fuel. Reserve and confirm yacht eligibility, holiday staffing, water and pumpout. Sat Jan 2 before 16:00 is the preferred refueling opportunity if operating normally. [Green Cay Marina](https://tamarindreefstx.com/marina) is a backup for transient slip, gas/diesel and freshwater; call +1 340-718-1453, check current charted entrance and availability. No exact harbor approach is implied.
 
 ## Weather and safe sailing
 

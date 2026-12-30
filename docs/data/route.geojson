@@ -4,7 +4,7 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Frenchtown → Maho",
+        "name": "Frenchtown (St. Thomas) → Maho (St. John)",
         "date": "2026-12-31",
         "ids": [
           "frenchtown",
@@ -23,7 +23,9 @@
         ],
         "routing": "none",
         "status": "Schematic only. Never follow these lines.",
-        "gate": 52
+        "gate": 52,
+        "cutoff": 1013,
+        "label": "Thu Dec 31"
       },
       "geometry": {
         "type": "LineString",
@@ -42,7 +44,7 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Maho → Gallows Bay",
+        "name": "Maho (St. John) → Gallows Bay (St. Croix)",
         "date": "2027-01-01",
         "ids": [
           "maho",
@@ -61,7 +63,9 @@
         ],
         "routing": "none",
         "status": "Schematic only. Never follow these lines.",
-        "gate": 51
+        "gate": 51,
+        "cutoff": 1015,
+        "label": "Fri Jan 1"
       },
       "geometry": {
         "type": "LineString",
@@ -80,7 +84,7 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Gallows Bay → Buck Island → Gallows Bay",
+        "name": "Gallows Bay (St. Croix) → Buck Island (St. Croix) → Gallows Bay (St. Croix)",
         "date": "2027-01-02",
         "ids": [
           "st-croix-marine",
@@ -93,13 +97,15 @@
         "slow": 4,
         "fast": 5,
         "extra": 30,
-        "note": "Light NW wind and 3 ft seas. Clearance required. Excludes snorkeling.",
+        "note": "Snorkel via an authorized operator if access is unresolved. Salacia exceeds the 42 ft lagoon limit. Yacht times exclude snorkeling.",
         "islands": [
           "st-croix"
         ],
         "routing": "none",
         "status": "Schematic only. Never follow these lines.",
-        "gate": 50
+        "gate": 50,
+        "cutoff": 1015,
+        "label": "Sat Jan 2"
       },
       "geometry": {
         "type": "LineString",
@@ -122,7 +128,7 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Gallows Bay → Esperanza",
+        "name": "Gallows Bay (St. Croix) → Esperanza (Vieques)",
         "date": "2027-01-03",
         "ids": [
           "st-croix-marine",
@@ -134,14 +140,16 @@
         "slow": 5,
         "fast": 6,
         "extra": 30,
-        "note": "HOLD · NE 10–15 kt, seas 2–4 ft. Even the fast case misses high sun. No approved approach assumed.",
+        "note": "Timing risk · NE 10–15 kt, seas 2–4 ft. Even the fast case misses high sun. No approved approach assumed.",
         "islands": [
           "st-croix",
           "vieques"
         ],
         "routing": "none",
         "status": "Schematic only. Never follow these lines.",
-        "gate": 51
+        "gate": 51,
+        "cutoff": 1018,
+        "label": "Sun Jan 3"
       },
       "geometry": {
         "type": "LineString",
@@ -160,7 +168,7 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Esperanza · local return",
+        "name": "Esperanza · local return (Vieques)",
         "date": "2027-01-04",
         "ids": [
           "esperanza"
@@ -177,14 +185,16 @@
         ],
         "routing": "none",
         "status": "Schematic only. Never follow these lines.",
-        "gate": 55
+        "gate": 55,
+        "cutoff": 1019,
+        "label": "Mon Jan 4"
       },
       "geometry": null
     },
     {
       "type": "Feature",
       "properties": {
-        "name": "Esperanza → Dewey, Ensenada Honda",
+        "name": "Esperanza (Vieques) → Dewey, Ensenada Honda (Culebra)",
         "date": "2027-01-05",
         "ids": [
           "esperanza",
@@ -203,7 +213,9 @@
         ],
         "routing": "none",
         "status": "Schematic only. Never follow these lines.",
-        "gate": 55
+        "gate": 55,
+        "cutoff": 1019,
+        "label": "Tue Jan 5"
       },
       "geometry": {
         "type": "LineString",
@@ -222,7 +234,7 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Dewey → northern Dakity",
+        "name": "Dewey (Culebra) → northern Dakity (Culebra)",
         "date": "2027-01-06",
         "ids": [
           "dewey",
@@ -240,7 +252,9 @@
         ],
         "routing": "none",
         "status": "Schematic only. Never follow these lines.",
-        "gate": 55
+        "gate": 55,
+        "cutoff": 1019,
+        "label": "Wed Jan 6"
       },
       "geometry": {
         "type": "LineString",
@@ -259,7 +273,7 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Northern Dakity → Francis",
+        "name": "Northern Dakity (Culebra) → Francis (St. John)",
         "date": "2027-01-07",
         "ids": [
           "dakity",
@@ -278,7 +292,9 @@
         ],
         "routing": "none",
         "status": "Schematic only. Never follow these lines.",
-        "gate": 55
+        "gate": 55,
+        "cutoff": 1017,
+        "label": "Thu Jan 7"
       },
       "geometry": {
         "type": "LineString",
@@ -297,7 +313,7 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Francis → Leinster → Francis",
+        "name": "Francis (St. John) → Leinster (St. John) → Francis (St. John)",
         "date": "2027-01-08",
         "ids": [
           "francis",
@@ -316,7 +332,9 @@
         ],
         "routing": "none",
         "status": "Schematic only. Never follow these lines.",
-        "gate": 53
+        "gate": 53,
+        "cutoff": 1018,
+        "label": "Fri Jan 8"
       },
       "geometry": {
         "type": "LineString",
@@ -339,7 +357,7 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Francis → Water Island",
+        "name": "Francis (St. John) → Water Island (St. Thomas)",
         "date": "2027-01-09",
         "ids": [
           "francis",
@@ -358,7 +376,9 @@
         ],
         "routing": "none",
         "status": "Schematic only. Never follow these lines.",
-        "gate": 54
+        "gate": 54,
+        "cutoff": 1020,
+        "label": "Sat Jan 9"
       },
       "geometry": {
         "type": "LineString",
@@ -377,7 +397,7 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Water Island → Crown Bay → Frenchtown",
+        "name": "Water Island (St. Thomas) → Crown Bay (St. Thomas) → Frenchtown (St. Thomas)",
         "date": "2027-01-10",
         "ids": [
           "water-island",
@@ -396,7 +416,9 @@
         ],
         "routing": "none",
         "status": "Schematic only. Never follow these lines.",
-        "gate": 55
+        "gate": 55,
+        "cutoff": 1020,
+        "label": "Sun Jan 10"
       },
       "geometry": {
         "type": "LineString",

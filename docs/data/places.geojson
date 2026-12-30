@@ -237,9 +237,10 @@
       "properties": {
         "id": "buck-island",
         "island": "st-croix",
-        "name": "Buck Island Reef",
+        "name": "Buck Island Reef · St. Croix",
+        "contact": "NPS 340-773-1460",
         "category": "snorkel",
-        "description": "NPS regulated; access/permit requirements",
+        "description": "Salacia exceeds the 42 ft lagoon limit. Snorkel via an authorized operator. Confirm West Beach access with NPS.",
         "url": "https://www.nps.gov/buis/index.htm",
         "verification": "approximate geographic location; not a navigation waypoint",
         "coordinate_accuracy": "approximate-place",

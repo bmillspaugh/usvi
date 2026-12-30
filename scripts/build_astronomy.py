@@ -1,4 +1,4 @@
-"""Derive illustrative local ephemeris from versioned approximate overnight locations."""
+"""Derive illustrative local ephemeris from versioned approximate departure and arrival locations."""
 import json
 import datetime as dt
 from pathlib import Path
@@ -15,11 +15,14 @@ def fmt(observer, body, method, start, end):
     local = event.datetime().replace(tzinfo=dt.timezone.utc).astimezone(AST)
     return local.strftime("%H:%M") if local.date() == end else "—"
 
-rows = ["| Date | Sunrise | Sunset | Moon phase at noon (illuminated) | Moonrise | Moonset |",
+rows = ["| Date | Sunrise | Destination sunset | Moon phase at noon (illuminated) | Moonrise | Moonset |",
         "|---|---|---|---|---|---|"]
 route_file = Path("docs/data/route.geojson")
 routes = json.loads(route_file.read_text())
 gates = {}
+points = {f['properties']['id']: f['geometry']['coordinates'] for f in json.loads(Path("docs/data/places.geojson").read_text())['features']}
+legs = {f['properties']['date']:f['properties'] for f in routes['features']}
+cutoffs = {}
 for loc in locs:
     day = dt.date.fromisoformat(loc["date"])
     midnight = dt.datetime.combine(day, dt.time(), tzinfo=AST).astimezone(dt.timezone.utc).replace(tzinfo=None)
@@ -46,7 +49,15 @@ for loc in locs:
     gate = (rise + dt.timedelta(hours=1,seconds=59,microseconds=999999)).replace(second=0,microsecond=0)
     assert gate.hour == 7
     gates[loc["date"]] = gate.minute
-    cells = [loc["date"]+" · "+loc["port"], fmt(obs,sun,"next_rising",midnight,day), fmt(obs,sun,"next_setting",midnight,day), f"{phase} ({percent:.0f}%)", fmt(obs,moon,"next_rising",midnight,day), fmt(obs,moon,"next_setting",midnight,day)]
+    leg = legs[loc["date"]]
+    lon, lat = points[leg["ids"][-1]]
+    dest = ephem.Observer()
+    dest.lon, dest.lat = str(lon), str(lat)
+    dest.pressure, dest.horizon = 0, "-0:34"
+    sunset = dest.next_setting(sun,start=ephem.Date(midnight)).datetime().replace(tzinfo=dt.timezone.utc).astimezone(AST)
+    assert sunset.date() == day
+    cutoffs[loc["date"]] = sunset.hour*60 + sunset.minute - 60
+    cells = [leg["label"]+" · "+loc["port"], fmt(obs,sun,"next_rising",midnight,day), sunset.strftime("%H:%M")+" · "+leg["name"].split(" → ")[-1], f"{phase} ({percent:.0f}%)", fmt(obs,moon,"next_rising",midnight,day), fmt(obs,moon,"next_setting",midnight,day)]
     rows.append("| " + " | ".join(cells) + " |")
 p = Path("docs/index.md")
 s = p.read_text()
@@ -54,10 +65,14 @@ for feature in routes["features"]:
     leg = feature["properties"]
     old = leg["gate"]
     leg["gate"] = gates[leg["date"]]
-    label = dt.date.fromisoformat(leg["date"]).strftime("%b %-d")
-    prefix = "| "+label+" | "+leg["name"]+" | "
-    assert s.count(prefix)==1
-    s = "\n".join(line.replace(f"Waypoints > 7:{old:02d}",f"Waypoints > 7:{leg['gate']:02d}") if line.startswith(prefix) else line for line in s.split("\n"))
+    def clock(minutes):
+        return f"{minutes//60%12 or 12}:{minutes%60:02d} PM"
+    original = clock(leg["cutoff"])
+    leg["cutoff"] = cutoffs[leg["date"]]
+    prefix = "| "+leg["label"]+" | "
+    assert s.count(prefix) >= 2
+    s = "\n".join(line.replace(f"(>7:{old:02d}",f"(>7:{leg['gate']:02d}").replace("(<"+original+")","(<"+clock(leg["cutoff"])+")") if line.startswith(prefix) and "(>7:" in line else line for line in s.split("\n"))
+    assert "(<"+clock(leg["cutoff"])+")" in next(line for line in s.splitlines() if line.startswith(prefix))
 route_file.write_text(json.dumps(routes,ensure_ascii=False,indent=2)+"\n")
 marker = "<!-- ASTRONOMY_TABLE -->"
 assert s.count(marker) == 1, "Expected exactly one ephemeris marker"

@@ -6,13 +6,15 @@
 
 Select street, satellite, NOAA chart imagery or coarse GEBCO depths using the layer selector. Turn place categories on/off; marker numbers match the list below. Depth layer is illustrative regional relief, not soundings or clearance data.
 
+[Virgin Islands National Park information desk](https://www.nps.gov/viis/contacts.htm) · [340-776-6201](tel:+13407766201). Check closures, mooring limits and fees. Availability is assessed on arrival.
+
 ## Numbered places on map
 
 ### 1. Maho Bay
 
 **Type:** mooring · **Verification:** Pending vessel-specific and current-source checks
 
-Dec 31 first choice with Francis as backup, also a Jan 7–8 option, turtle snorkeling. NPS first-come overnight mooring, subject to limits and conditions.
+Thu Dec 31 first choice with Francis as backup, also a Thu Jan 7–8 option, turtle snorkeling. NPS first-come overnight mooring, subject to limits and conditions.
 
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.358° N, 64.745° W — approximate place only, **not for navigation**.
 

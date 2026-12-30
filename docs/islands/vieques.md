@@ -8,19 +8,19 @@ Select street, satellite, NOAA chart imagery or coarse GEBCO depths using the la
 
 [Original Waypoints guide — Vieques section](../waypoints-svi-cruising-guide-2022.pdf#page=39) · [Guide notes and distances](../cruising-guide.md). **Eastern restricted waters and UXO: no entry to entire Ensenada Honda, Bahía Salina del Sur, Bahía Icacos or Bahía Salinas.** Confirm current Navy/FWS boundaries before any passage; hazard markers are not boundaries.
 
-## Jan 3–5 crew limits
+## Sun Jan 3–5 crew limits
 
 Plan for **authorized sand anchoring only**. The organizer warns against relying on any Vieques buoy. Historical rentals below are background only. No confirmed marina fallback. Avoid the northwest coast over ordnance concerns. The exposed northeast is outside this plan. Report suspicious objects without touching them.
 
 Stay west of Esperanza for local exploration. Sun Bay is east of town and grassy, so the organizer’s Sun Bay suggestion conflicts with the same handout’s shoaling warning. Leave Sun Bay and Chiva out unless explicitly cleared. Resolve the through-route conflict for both offshore legs with the base. Allow for less depth than charted, monitor the sounder and confirm holding and swing on bare sand. Check the set visually where safe.
 
-For Jan 3 consider a licensed shore-based Mosquito Bay kayak tour only after safe arrival and reporting. Verify operator, transport and permitted return. Jan 4 snorkeling and [Duffy’s or Bananas](../meals.md) remain conditional.
+For Sun Jan 3 consider a licensed shore-based Mosquito Bay kayak tour only after safe arrival and reporting. Verify operator, transport and permitted return. Mon Jan 4 snorkeling and [Duffy’s or Bananas](../meals.md) remain conditional.
 
 ## December 29, 2026 review of Vieques
 
 - **Esperanza rentals remain unresolved.** [BoatMap’s October 2026 listing](https://boatmap.app/en/place/esperanza) describes about 15 buoys of mixed paid and private use. This is consistent with some paid moorings but does not validate six rentals, the historic $25 fee, the manager or availability. [Cruiser forum discussion](https://www.traveltalkonline.com/ubbthreads.php/topics/296223/svi-please-help-us-to-enjoy-vieques.html) also treats rental availability as conditional. Ask the base to identify the operator and confirm date, load rating, permission, price and pickup procedure before departure. Carry independent fuel and water. Lock the tender and outboard even during dinner.
 - **Unsafe fallback advice.** The same forum suggests eastern Ensenada Honda in southerlies. Reject that suggestion for Salacia. Guide p. 35 excludes the entire bay. Review the [Navy safety-zone map](https://www.navfac.navy.mil/Portals/68/Documents/Business-Lines/Environmental/Environmental-Restoration/NAVFAC-Atlantic/Vieques/RAB/2025/Vieques_RAB_Poster_Handouts_2025Aug.pdf#page=5) and latest notices for additional restrictions. No current clearance for Chiva or eastern waters has been established here.
-- **Dinner.** [El Quenepo’s 2026–27 reservations page](https://www.elquenepovieques.com/reservations) resolves [seasonal closure reports](https://www.reddit.com/r/vieques/comments/1vq390t). Its winter service generally runs Tuesday through Saturday, with holiday exceptions. Skip Sunday Jan 3 and assume Monday Jan 4 is unavailable unless the restaurant confirms a holiday exception at 787-741-1215. Keep Bananas or dinner aboard as alternatives.
+- **Dinner.** [El Quenepo’s 2026–27 reservations page](https://www.elquenepovieques.com/reservations) resolves [seasonal closure reports](https://www.reddit.com/r/vieques/comments/1vq390t). Its winter service generally runs Tuesday through Saturday, with holiday exceptions. Skip Sun Jan 3 and assume Mon Jan 4 is unavailable unless the restaurant confirms a holiday exception at 787-741-1215. Keep Bananas or dinner aboard as alternatives.
 
 ## Numbered places on map
 
@@ -44,7 +44,7 @@ Preferred overnight region, protected except southerly swell. **Historically pri
 
 **Type:** activity · **Verification:** Pending vessel-specific and current-source checks
 
-Optional licensed shore-based evening kayak tour only; yacht must not enter the bay. [Waypoints guide, p. 40](../waypoints-svi-cruising-guide-2022.pdf#page=44): Melaya’s Tours, historical 787-222-7055, [historical website](https://www.melayastours.net/vieques), old price $60/person, pickup near Green Store and clear-bottom kayaks. Verify licensing, tour availability, rates and moon/weather. Best darkness near new moon; guide suggests from 3 days after full through 3 days after new; Jan 3–4 worth checking moonrise/setting and tour times, no guaranteed bioluminescence.
+Optional licensed shore-based evening kayak tour only; yacht must not enter the bay. [Waypoints guide, p. 40](../waypoints-svi-cruising-guide-2022.pdf#page=44): Melaya’s Tours, historical 787-222-7055, [historical website](https://www.melayastours.net/vieques), old price $60/person, pickup near Green Store and clear-bottom kayaks. Verify licensing, tour availability, rates and moon/weather. Best darkness near new moon; guide suggests from 3 days after full through 3 days after new; Sun Jan 3–4 worth checking moonrise/setting and tour times, no guaranteed bioluminescence.
 
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.096° N, 65.449° W — approximate place only, **not for navigation**.
 
@@ -57,7 +57,7 @@ Optional licensed shore-based evening kayak tour only; yacht must not enter the 
 
 ### 5. Esperanza waterfront — Bananas Beach Bar & Grill
 
-**Type:** restaurant · [Website](https://www.bananasvqs.com/) · +1 787-705-2506 · 142 Calle Flamboyan. Operator advertises lunch/dinner Sun–Fri from 11:00 (closed Sat); Jan 3 or 4 candidate if landing safely. Call first for closing time/holiday hours. Waterfront marker is approximate, not exact business position.
+**Type:** restaurant · [Website](https://www.bananasvqs.com/) · +1 787-705-2506 · 142 Calle Flamboyan. Operator advertises lunch/dinner Sun–Fri from 11:00 (closed Sat); Sun Jan 3 or 4 candidate if landing safely. Call first for closing time/holiday hours. Waterfront marker is approximate, not exact business position.
 
 Other guide leads ([Waypoints guide, p. 37–39](../waypoints-svi-cruising-guide-2022.pdf#page=41)): Duffy’s (use current number below); El Quenepo 787-741-1215 (then Tue–Sat 17:30–21:30); El Blok 787-741-6020 (then Wed–Sun 18:00–22:00); Bananas' guide phone 787-718-6349 superseded by current operator number above. Verify current days/hours and reservations, don't count on El Quenepo on Sun/Mon. No shore dinner required if the group prefers to remain aboard.
 
@@ -114,7 +114,7 @@ Other guide leads ([Waypoints guide, p. 37–39](../waypoints-svi-cruising-guide
 
 ### 15. Duffy’s Esperanza
 
-Organizer’s Jan 4 choice. [Menu](https://www.duffysesperanza.com/food) · [Hours](https://www.duffysesperanza.com/) · 787-435-6585 · kitchen 10:00–22:00. Budget $15–35. Confirm Monday service. The marker represents the Malecón area.
+Organizer’s Mon Jan 4 choice. [Menu](https://www.duffysesperanza.com/food) · [Hours](https://www.duffysesperanza.com/) · 787-435-6585 · kitchen 10:00–22:00. Budget $15–35. Confirm Monday service. The marker represents the Malecón area.
 
 ## Overnight, fuel and water
 

@@ -19,6 +19,8 @@ Updated December 29, 2026. Crew-confirmed decisions are distinct from operator/b
 
 Retain Jan 9 positioning. No early departures approved. Resolve Jan 3 arrival margin and Jan 5 routing before committing. Confirm Buck Island permit immediately, Sunday fuel service, taxi timing and dietary needs privately. No shore reservations inferred.
 
+[Crew walkthrough and business numbers](../docs/confirmations.md). Buck Island snorkeling requested. Permit inquiry unanswered. Salacia exceeds the lagoon limit. Sun Jan 3 is the planned crossing with a timing warning.
+
 ## Confirm before departure
 
 1. Exact Jan 10 dock/checkout time, Saturday night away from base permission, fueling and checkout instructions.
@@ -46,7 +48,7 @@ Use current main as authoritative. Record decisions and sources. Public reposito
 
 - Confirm actual charter no-go zones and most recent Navy UXO, FWS and DRNA restrictions, including entire Vieques Ensenada Honda / Salina del Sur / Icacos / Salinas, southern Dakity / Malena, Cayo Real and Isla Chiva shallow passages and no-landings. Never assume map dots delineate prohibited areas.
 - Validate north Dakity, Almodóvar, Luis Peña and other public buoys and permitted use durations; DRNA 8-hour general rule is not overnight permission. Confirm any exception in writing and load limits for Salacia.
-- Resolve Jan 3 45–60 NM St Croix–Vieques timing versus guide 10:00–14:00 high-sun reef window. Independent route and safe overnight or revise itinerary. Guide does not provide this passage.
+- Resolve Jan 3 49–54 NM St Croix–Vieques timing versus guide 10:00–14:00 high-sun reef window. Independent route and safe overnight or revise itinerary. Guide does not provide this passage.
 - Eastbound return <5 ft seas and <15 kn winds guide reference; check actual forecasts and conservative VMG, preserve weather buffer and return sooner if needed.
 - Confirm current status/operating hours of historical stores, taxis, tour and restaurants; confirm legal dinghy landing. Guide original checked in full; see [crew guide notes](../docs/cruising-guide.md).
 

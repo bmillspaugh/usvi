@@ -90,3 +90,7 @@ Guide pp. 4–8, 21–22, 30–32, 35–42 checked against the proposal. Keep sc
 Map legs use existing approximate place IDs. Only distances in the daily table are intended for time budgeting. Measure the actual authorized course on current charts. Rough lower bounds from endpoint separation are 11.2, 36.8, 9.8 round trip, 48.8, 15.9, 1.4, 30.9, 2.6 round trip, 12.3 and 1.7 NM respectively, excluding the unassigned Jan 4 loop. Allowances are judgment calls, particularly uncertain around islands. Guide pp. 7–8 give 24 NM Esperanza to Dewey and 34 NM Ensenada Honda to Francis. The chart display omits NOAA WMS 4 and 10 for traffic and information leaders while retaining 6 for lights and aids.
 
 Departure gates calculated from local PyEphem sunrise rounded up in the Pages build. Adjust departure position, day notes, ETA, backup and map data together when plans change. Do not infer speed from water level. Flight sources and schedule conflicts are on the flights page.
+
+## Map and timing review · Dec 29
+
+Street imagery uses CARTO Positron with OpenStreetMap attribution. Administrative and protected-area outlines on the prior Street tiles were not route lines. Check official boundaries separately. The Pages build calculates sunrise at departure and sunset at the last place ID for each trip day. Sunset minus one hour is rounded down. See the St. Croix page for conflicting NPS anchoring language and the 42 ft lagoon maximum.

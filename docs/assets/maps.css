@@ -32,3 +32,7 @@
 .wxbar button,.wxbar select{min-height:34px}
 
 .wxpin{line-height:17px;font-variant-numeric:tabular-nums}.wxpin[data-warning]::before{content:attr(data-warning);position:absolute;right:-6px;top:-8px;color:#fff;background:#93330a;border-radius:50%;padding:2px 5px}
+
+.wx small.trip-disclaimer{display:block;color:#465566;font-size:12px;padding:2px 6px}
+.md-typeset .time-risk,.wx .time-risk{color:#a51b16;font-weight:700}
+.wx .time-risk{background:#fff1ef;border-color:#a51b16}
