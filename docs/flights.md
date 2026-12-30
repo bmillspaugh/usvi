@@ -6,7 +6,7 @@
 
 The organizer’s EIS entry appears to be a typo. [AA2618](https://www.flight.info/AA2618) is scheduled from Grand Rapids at 06:04 to Charlotte at 08:20. [AA2684](https://www.flight.info/AA2684) leaves Charlotte at 08:57 and arrives **St. Thomas (STT) at 13:33**. Only 37 minutes between flights. Check the next gate before landing and go straight there. Verify STT on the ticket and bag tag.
 
-Other handout arrivals are JFK [DL1930](https://www.flight.info/DL1930) around 13:55, Miami [AA831](https://www.flight.info/AA831) 14:37 and Orlando WN2876 15:00. These are coordination estimates. Times are local to each airport. AST runs one hour ahead of EST.
+**JFK timing change** · [DL1930](https://www.flightstats.com/v2/flight-tracker/DL/1930) is listed Dec 30 at 09:13 EST → 14:10 AST, 15 minutes later than the 13:55 handout arrival. [AA831](https://www.flightstats.com/v2/flight-tracker/AA/831) from Miami is listed at 10:37 EST → 14:37 AST. Orlando WN2876 is expected at 15:00 per the handout, pending a date-specific airline check. [AA2684 date check](https://www.flightstats.com/v2/flight-tracker/AA/2684). Times are local to each airport. AST runs one hour ahead of EST.
 
 ## Sunday Jan 10
 
