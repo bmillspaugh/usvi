@@ -96,4 +96,4 @@ Forecasts should be labeled by issue time, model/source, valid date, location an
 - **Safety:** use live marine warnings and observed conditions, vessel/crew capability and sensible reserve fuel; avoid fixed universal wind/wave thresholds.
 - **Contingencies:** shorten local days first. A late eastbound return or missed St. Croix/Vieques weather gate may require dropping an island to make the charter return safely.
 
-[Open confirmations and decisions](../planning/open-questions.md).
+[Open confirmations and decisions](https://github.com/bmillspaugh/usvi/blob/main/planning/open-questions.md).
