@@ -1,0 +1,38 @@
+site_name: Salacia Sailing Trip
+site_description: Ten-night USVI, St. Croix and Spanish Virgin Islands bareboat sailing itinerary, 2026–27.
+site_url: https://bmillspaugh.github.io/usvi/
+repo_url: https://github.com/bmillspaugh/usvi
+docs_dir: docs
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+  palette:
+    primary: blue
+    accent: teal
+nav:
+  - Overview: index.md
+  - Islands:
+      - St. Thomas: islands/st-thomas.md
+      - St. John: islands/st-john.md
+      - St. Croix: islands/st-croix.md
+      - Vieques: islands/vieques.md
+      - Culebra: islands/culebra.md
+  - Boat: boat.md
+  - Meals: meals.md
+  - Packing: packing.md
+  - Flights: flights.md
+extra_css:
+  - assets/maps.css
+extra_javascript:
+  - https://unpkg.com/leaflet@1.9.4/dist/leaflet.js
+  - assets/maps.js
+markdown_extensions:
+  - tables
+  - attr_list
+  - admonition
+  - toc:
+      permalink: true
