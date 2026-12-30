@@ -8,6 +8,8 @@
 
 <div class="trip-map" data-map="overview"></div>
 
+[Open daily wind, waves and tides](marine.md)
+
 ## Explore the islands
 
 1. [St. Thomas](islands/st-thomas.md) — Frenchtown departure, provisioning, final fueling and return.
@@ -113,6 +115,8 @@ Sail to Christmas Cove or the Water Island area only if time and authorization a
 Complete return inspection, diesel, waste disposal and checkout as required by the signed charter agreement. **Weather:** see [forecast snapshot](#weather-and-astronomy).
 
 ## Weather and astronomy
+
+[Daily marine map, zone forecasts and local tide predictions](marine.md) · [NWS warnings](https://www.weather.gov/sju/marine)
 
 ### Verified forecast snapshot: Dec 29, 2026 · 16:03 AST
 
