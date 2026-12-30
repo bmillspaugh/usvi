@@ -1,0 +1,30 @@
+# Salacia — USVI & Spanish Virgin Islands Sailing Trip
+
+**December 31, 2026 – January 10, 2027** · 2023 Dufour 470 · Waypoints Yacht Charters · 4 crew
+
+This public repository is the **single source of truth** for the trip plan. The planned route is **Frenchtown, St. Thomas → St. John → St. Croix → Vieques → Culebra → St. John → St. Thomas**. Passage timing, safe overnight arrangements, charter approvals and weather gates remain subject to verification.
+
+## Trip website
+
+The intended shareable website is **https://bmillspaugh.github.io/usvi/** once GitHub Pages is enabled and a successful deployment is verified. Until then, [browse the source documents](docs/index.md).
+
+## Source-of-truth documents
+
+- [Overview & daily itinerary](docs/index.md)
+- [St. Thomas](docs/islands/st-thomas.md)
+- [St. John](docs/islands/st-john.md)
+- [St. Croix](docs/islands/st-croix.md)
+- [Vieques](docs/islands/vieques.md)
+- [Culebra](docs/islands/culebra.md)
+- [Salacia & charter requirements](docs/boat.md)
+- [Provisioning & meals](docs/meals.md)
+- [Packing](docs/packing.md)
+- [Travel & flights](docs/flights.md)
+- [Sources, mapping, licensing & verification](planning/sources.md)
+- [Questions and outstanding confirmations](planning/open-questions.md)
+
+## Navigation and safety
+
+**This is a planning website, not a navigation chart or weather-routing service.** Map markers represent general places unless the exact position and status are explicitly verified. Do not navigate to approximate marker coordinates or rely on them for reef, channel, depth, anchoring or mooring clearance. Use up-to-date official charts, notices, observations and your charter briefing. Respect Waypoints' permitted sailing areas, return time and no-night-sailing policy.
+
+Never publish passports, full flight booking references, emergency medical information, passwords, or other personal data in this public repository. `planning/` is **not private**—it holds editorial metadata and links only.
