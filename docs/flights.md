@@ -13,7 +13,7 @@ Flight identifiers supplied by crew; exact schedules and gates must be checked i
 
 ## Dec 30
 - Meet in STT baggage claim/ground transportation after all five arrive; coordinate privately if a flight is delayed.
-- Shared taxi to Waypoints at Frenchtown Marina. Request capacity for five people and sailing luggage.
+- Shared taxi to Waypoints at Frenchtown Marina. Request capacity for five people and sailing luggage. [Waypoints base details](https://waypoints.com/destinations/us-virgin-islands/usvi-base-information/) lists a 12–15 USD/person approximate taxi fare depending on group size; confirm current quote. Base 3562 Honduras, #4 Frenchtown Marina, +1 443-225-4355 ext. 444, office 08:00–17:00 AST.
 - Early boarding and sleep aboard Salacia arranged; confirm base contact and after-hours access.
 - Confirm groceries pickup/delivery and cold storage; stow supplies and fill drinking-water reserves.
 

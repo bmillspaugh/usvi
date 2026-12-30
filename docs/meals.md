@@ -18,6 +18,8 @@ Arrange groceries **on Dec 30 or before the Dec 31 departure** (holiday hours, d
 
 **Food safety:** manage seafood/meat temperatures and carry shelf-stable alternatives for passage delays. Beverage quantities and dietary needs are outstanding questions.
 
+[Waypoints base information](https://waypoints.com/destinations/us-virgin-islands/usvi-base-information/) and [Crown Bay marina crew guide](https://crownbay.com/wp-content/uploads/2026/10/Captain-and-Crew-Resource-List-Updated.pdf) list local shops, Pueblo (340-774-2400) and Gourmet Gallery (340-514-2662); confirm availability and holiday hours. Coordinate delivery or taxi shopping on Dec 30.
+
 ## Replenishment
 
 St. Croix is the preferred mid-trip restock if shops are open. Do not depend on Vieques or Culebra for major groceries. Mooring-to-shore access and store hours are unconfirmed.
@@ -33,7 +35,7 @@ Five adults, 11 nights including early boarding: plan 11 breakfasts, about 50 lu
 - Dinner: protein and legumes for 40–45 servings, 2 kg pasta, 2 kg rice, 6–8 canned tomatoes, 8 cans beans, vegetables, oil and spices. Use perishables first; keep at least three meals shelf-stable.
 - Snacks: nuts, fruit, granola bars, crackers, enough for offshore passages.
 - Drinking water: independent reserve of approximately 30–40 L potable water for two days of drinking for five, plus additional water for heat/cooking. Replenish based on actual consumption, tank capacity and watermaker output; never rely on watermaker alone.
-- Aim for shore dinners Christiansted Jan 1/2, Esperanza Jan 3/4, Dewey Jan 5/6; choose two with a third optional, conditional on weather and access.
+- Aim for shore dinners [The Mill, Christiansted](islands/st-croix.md) Jan 1/2, [Bananas, Esperanza](islands/vieques.md) Jan 3/4, [Mamacita’s or Dinghy Dock, Dewey](islands/culebra.md) Jan 5/6; choose two with a third optional, conditional on weather and access.
 - Prepare easy passage meals ahead of Jan 1, 3, 5, 7. Avoid hot galley work underway in rough seas.
 
 Starting quantities, not orders; verify dietary needs, beverages and refrigerator capacity.

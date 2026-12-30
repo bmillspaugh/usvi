@@ -45,3 +45,13 @@ Starting points only. Cross-check all inherited itinerary claims and coordinates
 - [Esri attribution](https://support.esri.com/en-us/knowledge-base/what-is-the-correct-way-to-cite-an-arcgis-online-basemap-000012040), [OSM tile usage](https://operations.osmfoundation.org/policies/tiles/). External services are subject to terms and availability; layer errors displayed. Do not cache/download without permission.
 
 All chart coordinates inherited from the initial schematic plan remain approximate geographic references, not surveyed or safe waypoints. Add future building, contour and high-resolution depth datasets as independently sourced layers with license, datum, resolution, and current-service verification.
+
+## Deployment and additional verification · 2026-12-29
+
+GitHub Pages source set to GitHub Actions and first deployment succeeded (run 52647868401, commit 3bb93c6106b8e73bce6301dbc5f2c3a6051f71c4); site opened successfully. At overview zoom checked street, Esri satellite, NOAA chart and GEBCO tiles loaded. NOAA chart imagery and GEBCO relief remain NOT for navigation. Build-generated moon/sun table verified visually; independent USNO cross-check still outstanding.
+
+- [Waypoints base info](https://waypoints.com/destinations/us-virgin-islands/usvi-base-information/) office/hours/address and transfer guidance.
+- [Crown Bay Marina](https://crownbay.com/) fuel dock, contact, published reference location; [Waterway Guide](https://www.waterwayguide.com/marina/crown-bay-marina-vi) water/diesel/pumpout candidate. Verify actual hours and approach with Waypoints.
+- [Current St Croix Marine Center](https://stcroixmarine.com/slips-moorings/) nine moorings, fuel times, fees, reservation process; [Green Cay](https://tamarindreefstx.com/marina) alternate fuel/berth.
+- [NPS fees](https://www.nps.gov/viis/planyourvisit/fees.htm) overnight mooring $26.
+- [The Mill](https://www.visitusvi.com/listing/st-croix/127/the-mill-boardwalk-bar-brick-oven-pizza/), [Bananas](https://www.bananasvqs.com/), [Mamacita's](https://www.eatatmamacitas.com/), [Dinghy Dock](https://www.discoverpuertorico.com/profile/dinghy-dock/2458) dinner candidates; website listings checked Dec 29; holiday operation and exact dinghy access unconfirmed. Restaurant markers represent approximate waterfront area unless individually geocoded.

@@ -38,6 +38,24 @@ See also: [Boat](boat.md) · [Meals](meals.md) · [Packing](packing.md) · [Flig
 
 Distances are **coarse estimates**, not plotted navigation-leg distances. Exact departure/arrival times and safe passages require a verified charted route, boat performance and up-to-date marine forecast. **Plan to be secured before Waypoints' applicable cutoff; do not assume night sailing is permitted.**
 
+## Fuel, water and contingency plan
+
+Start with full tanks; check measured burn after first motor-sail and reserve enough to reach a verified fuel dock plus weather margin. Do not assume fuel in Vieques/Culebra. Jan 2 St. Croix Marine Center fuel dock (normally Mon–Sat 08:00–16:00), water at slips; Green Cay alternate. Jan 9 Crown Bay fuel before 17:00 if Waypoints directs; final checkout Jan 10. Watermaker offshore when authorized, not in polluted harbor water; carry independent drinking reserve. Confirm exact dock hours in advance, particularly holidays.
+
+| Day | If plan is unsuitable |
+|---|---|
+| Dec 31 | Swell affects St. John: shorter sheltered sail or remain at charter base. |
+| Jan 1 | Offshore crossing or berth not confirmed: remain in suitable St. John/St. Thomas harbor; reconsider St. Croix. |
+| Jan 2 | Buck Island access/permit/swell unsafe: stay Christiansted, replenish and prepare; approved transient slip if mooring unavailable. |
+| Jan 3 | No lawful suitable Vieques overnight, or ETA too late: remain Christiansted; reassess entire island loop with Waypoints. |
+| Jan 4 | Use reserve day and remain in confirmed sheltered overnight location; skip bio-bay. |
+| Jan 5 | Unsafe Culebra passage/arrival: stay in confirmed Vieques harbor if safe, or reassess route with base. |
+| Jan 6 | Skip outer reef/Culebrita; remain sheltered and prepare early return. |
+| Jan 7 | Delay only with adequate return buffer; consider closer authorized St. Thomas landing when safe; avoid committing to night passage. |
+| Jan 8 | Use for missed eastbound return; omit coastal sailing. |
+| Jan 9 | Return to Frenchtown before deadline. Skip Water Island if forecast/checkout uncertain. |
+| Jan 10 | If at dock, checkout only; if nearby and conditions unsafe, notify Waypoints immediately and coordinate safe return. |
+
 ## Day-by-day itinerary and expected conditions
 
 ### Thu Dec 31 · Boarding and St. John

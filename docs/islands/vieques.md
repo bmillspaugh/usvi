@@ -41,6 +41,12 @@ Reference only, NOT a bad-weather fallback. Military legacy restricted waters an
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.119° N, 65.358° W — approximate place only, **not for navigation**.
 
 
+### 5. Esperanza waterfront — Bananas Beach Bar & Grill
+
+**Type:** restaurant · [Website](https://www.bananasvqs.com/) · +1 787-705-2506 · 142 Calle Flamboyan. Operator advertises lunch/dinner Sun–Fri from 11:00 (closed Sat); Jan 3 or 4 candidate if landing safely. Call first for closing time/holiday hours. Waterfront marker is approximate, not exact business position.
+
+Duffy's and El Quenepo are alternatives only if opening days match; do not count on them on Sun/Mon. No shore dinner required if the group prefers to remain aboard.
+
 ## Overnight, fuel and water
 
 **Major open issue:** no suitable, bookable overnight rental mooring has been verified. Do not promise or assume one. Waypoints must approve the lawful alternate anchoring/berthing arrangement; do not proceed if no safe confirmed overnight site.

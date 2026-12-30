@@ -6,7 +6,7 @@ This public repository is the **single source of truth** for the trip plan. The 
 
 ## Trip website
 
-The intended shareable website is **https://bmillspaugh.github.io/usvi/** once GitHub Pages is enabled and a successful deployment is verified. Until then, [browse the source documents](docs/index.md).
+**[Open the live trip website](https://bmillspaugh.github.io/usvi/)** — GitHub Pages enabled and first deployment verified December 29, 2026. No GitHub account needed to read it. [Browse Markdown source](docs/index.md).
 
 ## Source-of-truth documents
 

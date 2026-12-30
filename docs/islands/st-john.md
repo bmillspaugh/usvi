@@ -51,7 +51,7 @@ Optional shore dining and supplies; shore access from current mooring must be pl
 
 ## Overnight, fuel and water
 
-[NPS quick mooring information](https://www.nps.gov/viis/planyourvisit/quick-mooring-information.htm) describes white/blue-striped balls for vessels up to 60 ft LOA, overnight payment, and no more than seven consecutive nights in one bay. Orange/blue balls are diving/snorkeling use. Confirm current fees, availability, actual LOA, closures and specific use before picking up any ball. Checked Dec 29. North-facing bays may be unsuitable during long-period northeast swell.
+[NPS quick mooring information](https://www.nps.gov/viis/planyourvisit/quick-mooring-information.htm) describes white/blue-striped balls for vessels up to 60 ft LOA, [overnight payment of $26](https://www.nps.gov/viis/planyourvisit/fees.htm), and no more than seven consecutive nights in one bay. Orange/blue balls are diving/snorkeling use. Confirm current fees, availability, actual LOA, closures and specific use before picking up any ball. Checked Dec 29. North-facing bays may be unsuitable during long-period northeast swell.
 
 ## Weather and safe sailing
 

@@ -20,7 +20,7 @@ Primary overnight region; charted reef approach mandatory.
 
 **Type:** mooring · **Verification:** Pending vessel-specific and current-source checks
 
-Operator advertises **$30/day** short-term moorings; contact **+1 340-773-0289**, VHF 16, [moorings](https://stcroixmarinecenter.com/moorings/), [dockage/water](https://stcroixmarinecenter.com/dockage/), [contact](https://stcroixmarinecenter.com/contact/). Confirm reservations, Salacia's actual LOA and draft, holiday hours, diesel availability, water and dinghy privileges. Rate verified online Dec 29; not a reservation.
+[Current operator website](https://stcroixmarine.com/slips-moorings/) advertises nine moorings near Protestant Cay/docks at **$30/day**, with operator mooring map and reservation request. Call **+1 340-773-0289**, VHF 16/06. Diesel and gasoline dock Mon–Sat 08:00–16:00; water charged by gallon at slips; confirm short-term dinghy access, yacht rating and New Year's Day holiday hours. Book Jan 1–3; reserve by phone and use the assigned ball, not the map marker. Current listing verified online Dec 29; not a confirmed reservation.
 
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 17.747° N, 64.699° W — approximate place only, **not for navigation**.
 
@@ -32,18 +32,18 @@ Optional day sail; [NPS rules](https://www.nps.gov/buis/learn/management/lawsand
 
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 17.788° N, 64.625° W — approximate place only, **not for navigation**.
 
-### 4. Christiansted Waterfront
+### 4. Christiansted Waterfront — The Mill
 
 **Type:** restaurant · **Verification:** Pending vessel-specific and current-source checks
 
-Potential shore dinner and provisioning; current hours unverified.
+[The Mill Boardwalk Bar & Brick Oven Pizza](https://www.visitusvi.com/listing/st-croix/127/the-mill-boardwalk-bar-brick-oven-pizza/), 1 Strand Street, +1 340-643-6455. Casual waterfront pizza, salads and takeout; Jan 1 or 2 dinner candidate. Call to confirm holiday hours and table for five. Marker is the waterfront area, not the exact restaurant.
 
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 17.746° N, 64.704° W — approximate place only, **not for navigation**.
 
 
 ## Overnight, fuel and water
 
-St. Croix Marine Center is the preferred candidate for paid moorings and fuel. Confirm reservation, 48.7-ft yacht eligibility, holiday staffing, water and pumpout.
+St. Croix Marine Center is the preferred candidate for paid moorings and fuel. Reserve and confirm yacht eligibility, holiday staffing, water and pumpout. Saturday Jan 2 before 16:00 is the preferred refueling opportunity if operating normally. [Green Cay Marina](https://tamarindreefstx.com/marina) is a backup for transient slip, gas/diesel and freshwater; call +1 340-718-1453, check current charted entrance and availability. No exact harbor approach is implied.
 
 ## Weather and safe sailing
 

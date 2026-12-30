@@ -40,11 +40,11 @@ Optional snorkeling; verify protected-water access and mooring rules.
 
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.306° N, 65.334° W — approximate place only, **not for navigation**.
 
-### 5. Dewey
+### 5. Dewey waterfront dining
 
 **Type:** restaurant · **Verification:** Pending vessel-specific and current-source checks
 
-Optional dinghy-accessible dinner, shopping and shoreside services; check hours.
+[Mamacita’s](https://www.eatatmamacitas.com/), 64 Calle Castelar, +1 787-742-0090, published daily 13:00–21:00. [Dinghy Dock](https://www.discoverpuertorico.com/profile/dinghy-dock/2458), Calle Fulladoza, +1 787-742-0233; reported hours vary, call before going. Plan Jan 5/6, verify holiday/Three Kings Day openings and dinghy permission. Marker indicates Dewey dining area, not exact business/dock location.
 
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.304° N, 65.299° W — approximate place only, **not for navigation**.
 

@@ -16,11 +16,13 @@
         "name": "Frenchtown Marina",
         "category": "marina",
         "description": "Charter base; docking, fuel and water operations to confirm",
-        "url": null,
+        "url": "https://waypoints.com/destinations/us-virgin-islands/usvi-base-information/",
         "verification": "approximate geographic location; not a navigation waypoint",
         "coordinate_accuracy": "approximate-place",
         "number": 1,
-        "coordinate_source": "Existing approximate editorial marker; not chart validated"
+        "coordinate_source": "Existing approximate editorial marker; not chart validated",
+        "contact": "+1 443-225-4355 ext. 444; 08:00–17:00",
+        "checked": "2026-12-29"
       }
     },
     {
@@ -213,13 +215,13 @@
         "island": "st-croix",
         "name": "St. Croix Marine Center",
         "category": "mooring",
-        "description": "Operator advertises $30/day short-term moorings and transient dockage/water; confirm Salacia and holiday availability",
-        "url": "https://stcroixmarinecenter.com/moorings/",
+        "description": "Nine harbor moorings advertised; $30/day. Fuel dock Mon–Sat 08–16, diesel/gas, water at marina. Confirm holiday operations and yacht rating.",
+        "url": "https://stcroixmarine.com/slips-moorings/",
         "verification": "approximate geographic location; not a navigation waypoint",
         "coordinate_accuracy": "approximate-place",
         "number": 2,
         "coordinate_source": "Existing approximate editorial marker; not chart validated",
-        "contact": "+1 340 773 0289; VHF 16",
+        "contact": "+1 340 773 0289; VHF 16/06",
         "checked": "2026-12-29"
       }
     },
@@ -257,14 +259,16 @@
       "properties": {
         "id": "christiansted-town",
         "island": "st-croix",
-        "name": "Christiansted Waterfront",
+        "name": "Christiansted waterfront dining (The Mill)",
         "category": "restaurant",
-        "description": "Optional shore dinner",
-        "url": null,
+        "description": "The Mill boardwalk pizza, 1 Strand St; area marker rather than exact restaurant position",
+        "url": "https://www.visitusvi.com/listing/st-croix/127/the-mill-boardwalk-bar-brick-oven-pizza/",
         "verification": "approximate geographic location; not a navigation waypoint",
         "coordinate_accuracy": "approximate-place",
         "number": 4,
-        "coordinate_source": "Existing approximate editorial marker; not chart validated"
+        "coordinate_source": "Existing approximate editorial marker; not chart validated",
+        "contact": "+1 340-643-6455",
+        "checked": "2026-12-29"
       }
     },
     {
@@ -455,14 +459,63 @@
       "properties": {
         "id": "dewey",
         "island": "culebra",
-        "name": "Dewey",
+        "name": "Dewey waterfront dining (Mamacita's / Dinghy Dock)",
         "category": "restaurant",
-        "description": "Optional shore dinner/provisions",
-        "url": null,
+        "description": "Waterfront dining area reference; see addresses and contacts on island page",
+        "url": "https://www.eatatmamacitas.com/",
         "verification": "approximate geographic location; not a navigation waypoint",
         "coordinate_accuracy": "approximate-place",
         "number": 5,
-        "coordinate_source": "Existing approximate editorial marker; not chart validated"
+        "coordinate_source": "Existing approximate editorial marker; not chart validated",
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.9518,
+          18.33335
+        ]
+      },
+      "properties": {
+        "id": "crown-bay",
+        "island": "st-thomas",
+        "name": "Crown Bay Marina (fuel / water)",
+        "category": "fuel",
+        "number": 4,
+        "description": "Marina publishes fuel dock and daily 08:00–17:00 operations; confirm fuel/water and holiday hours",
+        "url": "https://crownbay.com/",
+        "contact": "+1 340-774-2255; VHF 16/11",
+        "checked": "2026-12-29",
+        "coordinate_source": "Operator homepage reference 18°20.001′ N, 64°57.108′ W; not a channel/dock approach fix",
+        "coordinate_accuracy": "approximate-place",
+        "verification": "Place reference only; not navigational position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.476,
+          18.097
+        ]
+      },
+      "properties": {
+        "id": "esperanza-dining",
+        "island": "vieques",
+        "name": "Esperanza waterfront dining (Bananas)",
+        "category": "restaurant",
+        "number": 5,
+        "description": "Bananas, 142 Calle Flamboyan; approximate Esperanza waterfront area marker, not precise restaurant position",
+        "url": "https://www.bananasvqs.com/",
+        "contact": "+1 787-705-2506",
+        "checked": "2026-12-29",
+        "coordinate_source": "Approximate Esperanza waterfront locality, not independently geocoded",
+        "coordinate_accuracy": "approximate-place",
+        "verification": "Place reference only; not navigational position"
       }
     }
   ]
