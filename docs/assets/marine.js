@@ -19,7 +19,7 @@ const p=document.createElement('p');p.textContent=[name,...parts,...details].joi
 if(map&&parts.length)L.marker([y,x],{icon:window.salaciaPin(parts,warning),title:name}).bindPopup(p.cloneNode(true)).addTo(pins)
 }
 el('tides').replaceChildren();
-for(const [id,name] of [['9751639','Charlotte Amalie'],['9751472','Cruz Bay'],['9751364','Christiansted'],['9752695','Esperanza']]){
+for(const [id,name] of [['9751639','Charlotte Amalie'],['9751472','Cruz Bay'],['9751364','Christiansted'],['9752695','Esperanza'],['9752235','Culebra']]){
 const a=document.createElement('a'),p=document.createElement('p'),s=document.createElement('span'),dt=date.replaceAll('-','');a.textContent=name;a.href='https://tidesandcurrents.noaa.gov/noaatidepredictions.html?id='+id+'&bdate='+dt+'&edate='+dt;s.textContent=' · Loading…';p.append(a,s);el('tides').append(p);
 fetch('https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=Salacia&datum=MLLW&interval=hilo&time_zone=lst&units=english&format=json&station='+id+'&begin_date='+dt+'&end_date='+dt,{signal:AbortSignal.timeout(10000)}).then(r=>r.json()).then(j=>{let v=j.predictions.filter(t=>t.t.startsWith(date)).map(t=>t.t.slice(11,16)+' '+t.type+' '+t.v+' ft');if(!v.length)throw Error();if(n===seq)s.textContent=' · '+v.join(' · ')}).catch(()=>s.textContent=' · Unavailable here. Open NOAA station.')
 }}
