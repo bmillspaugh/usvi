@@ -49,4 +49,4 @@ Seasonal easterly trades and northerly swell may materially alter safe arrivals 
 
 ## Sources and remaining verification
 
-See [editorial source register](../../planning/sources.md) and [open questions](../../planning/open-questions.md). Entries are not definitive navigation recommendations.
+See [editorial source register](https://github.com/bmillspaugh/usvi/blob/main/planning/sources.md) and [open questions](https://github.com/bmillspaugh/usvi/blob/main/planning/open-questions.md). Entries are not definitive navigation recommendations.
