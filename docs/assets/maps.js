@@ -42,12 +42,32 @@ window.salaciaPin=function(parts,warning){
     mooring:"#147d71", marina:"#0d5598", anchorage:"#8b5cba",
     snorkel:"#bd6e18", restaurant:"#9b3754", activity:"#607488", hazard:"#b91c1c", provisioning:"#346d32"
   };
-  function weather(map,node,island,control){
+  function weather(map,node,island,control,routes,routeLayer){
  const box=document.createElement('section');box.className='wx';node.before(box);
  box.innerHTML='<div class="wxbar"><button aria-pressed="false">Weather</button><button aria-label="Previous day">‹</button><select aria-label="Date AST"></select><button aria-label="Next day">›</button><select aria-label="Forecast period"><option value="days">Day</option><option value="nights">Night</option></select><button>Full screen</button><a>Marine details</a></div><small aria-live="polite"></small>';
  const [toggle,prev,next,full]=box.querySelectorAll('button'),[date,period]=box.querySelectorAll('select'),status=box.querySelector('small');
  box.querySelector('a').href=new URL('marine/',root);
- const opts=document.createElement('div'),info=document.createElement('div');opts.className='wxopts';info.className='wxinfo';const tides=document.createElement('div');tides.className='wxinfo';box.append(opts,tides,node,info);
+ const opts=document.createElement('div'),info=document.createElement('div');opts.className='wxopts';info.className='wxinfo';const tides=document.createElement('div');tides.className='wxinfo';const summary=document.createElement('div'),calc=document.createElement('details');
+ summary.className=calc.className='wxinfo';
+ calc.innerHTML='<summary>Adjust passage estimate</summary><label>Along-track current in kt (+ assists, − opposes) <input type="number" min="-3" max="3" step="0.1" value="0"></label> <label>Extra tide or dock wait in minutes <input type="number" min="0" max="720" step="1" value="0"></label> <label>Wind and wave speed adjustment in kt <input type="number" min="-3" max="2" step="0.1" value="0"></label><p>Scenario only. Use verified local conditions. Zero means no adjustment. No current measurement is assumed. Resets on date change. Estimates exclude shore and swim stops.</p>';
+ box.append(opts,summary,calc,tides,node,info);
+ const inputs=[...calc.querySelectorAll('input')];
+ let lastDate;
+ function passage(){
+   const day=date.value,leg=routes.features.find(f=>f.properties.date===day)?.properties;
+   routeLayer.eachLayer(l=>{if(l.feature)l.setStyle({weight:l.feature.properties.date===day?6:3,opacity:l.feature.properties.date===day?1:.65})});
+   if(lastDate!==day){inputs.forEach(i=>i.value=0);lastDate=day}
+   calc.hidden=summary.hidden=!leg||(island!=='overview'&&!leg.islands.includes(island));
+   if(summary.hidden)return;
+   const [current,wait,wind]=inputs.map(i=>i.valueAsNumber),offset=current+wind;
+   if(inputs.some(i=>!i.checkValidity()||!Number.isFinite(i.valueAsNumber))||leg.slow+offset<=0){summary.textContent='Check inputs. No usable progress estimate.';return}
+   const elapsed=(nm,speed,round)=>round((60*nm/(speed+offset)+leg.extra+wait)/5)*5;
+   const lo=elapsed(leg.low,leg.fast,Math.floor),hi=elapsed(leg.high,leg.slow,Math.ceil);
+   const clock=m=>{const h=Math.floor(m/60);return (h%12||12)+':'+String(m%60).padStart(2,'0')+(h%24<12?' AM':' PM')+(h>=24?' +'+Math.floor(h/24)+'d':'')};
+   const duration=m=>Math.floor(m/60)+'h'+String(m%60).padStart(2,'0');
+   summary.textContent=leg.name+' · '+leg.low+'–'+leg.high+' NM · '+leg.hour+':00 AM (Waypoints > 7:'+leg.gate+' AM) · '+duration(lo)+'–'+duration(hi)+' · ETA '+clock(60*leg.hour+lo)+'–'+clock(60*leg.hour+hi)+' AST. '+leg.note+(leg.hour*60+hi>990?' Late case exceeds 4:30 PM target.':'')+' Planning only.';
+ }
+ inputs.forEach(i=>i.oninput=passage);
  for(let i=0;i<12;i++){const s=new Date(Date.UTC(2026,11,30+i)).toISOString().slice(0,10);date.add(new Option(s,s))}
  const now=new Date(Date.now()-14400000).toISOString().slice(0,10);date.value=now<'2026-12-30'?'2026-12-30':now>'2027-01-10'?'2027-01-10':now;
  const pins=L.layerGroup().addTo(map),layers={},zones={'716':[18.56,-65.14],'726':[18.2,-65.23],'733':[17.79,-65.03],'723':[18.04,-64.5]},ids=island==='overview'?Object.keys(zones):island==='st-croix'?['733','723']:island==='vieques'?['726']:['726','716'];
@@ -55,7 +75,7 @@ window.salaciaPin=function(parts,warning){
  const active=k=>map.hasLayer(layers[k]);
  function line(s){const p=document.createElement('div');p.textContent=s;info.append(p);return p}
  function render(){
- if(batch)return;
+ if(batch)return;passage();
  pins.clearLayers();info.replaceChildren();tides.replaceChildren();tides.hidden=!active("Tides");const on=Object.keys(layers).some(active);
  toggle.setAttribute('aria-pressed',String(on));opts.hidden=info.hidden=!on;
  prev.disabled=date.selectedIndex===0;next.disabled=date.selectedIndex===11;
@@ -124,7 +144,7 @@ async function renderMaps() {
         attribution:'<a href="https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9">Esri World Imagery</a> · Esri, Vantor, Earthstar Geographics and GIS User Community', maxZoom:19
       });
       const chartURL="https://gis.charttools.noaa.gov/arcgis/rest/services/MCS/NOAAChartDisplay/MapServer/exts/MaritimeChartService/WMSServer";
-      const chart=L.tileLayer.wms(chartURL,{layers:"0,1,2,4,6,7,9,10,11,12",format:"image/png",version:"1.1.1",attribution:'<a href="https://nauticalcharts.noaa.gov/">NOAA Chart Display Service</a> · NOT FOR NAVIGATION',maxZoom:19});
+      const chart=L.tileLayer.wms(chartURL,{layers:"0,1,2,6,7,9,11,12",format:"image/png",version:"1.1.1",attribution:'<a href="https://nauticalcharts.noaa.gov/">NOAA Chart Display Service</a> · NOT FOR NAVIGATION',maxZoom:19});
       const bathy=L.tileLayer.wms("https://wms.gebco.net/mapserv?",{layers:"gebco_latest_2",format:"image/jpeg",version:"1.3.0",attribution:'<a href="https://www.gebco.net/">GEBCO global grid</a> · coarse bathymetry, not for navigation',maxNativeZoom:12,maxZoom:19});
       const services={};
       const routeLayer=L.layerGroup();
@@ -146,15 +166,16 @@ async function renderMaps() {
       // NOAA WMS 3 includes cables and obstructions, 5 carries special areas.
       const caution=document.createElement('div');
       caution.className='wxinfo';caution.hidden=true;
-      caution.innerHTML='<strong>Simplified chart</strong> · Omits underwater obstructions, cables and special areas including restrictions. Check the <a href="https://nauticalcharts.noaa.gov/enconline/enconline.html">official NOAA ENC</a> before routing or anchoring.';
+      caution.innerHTML='<strong>Simplified chart</strong> · Omits chart information pointers, traffic routes, underwater obstructions, cables and special areas including restrictions. Check the <a href="https://nauticalcharts.noaa.gov/enconline/enconline.html">official NOAA ENC</a> before routing or anchoring.';
       
       chart.on('add remove',()=>caution.hidden=!map.hasLayer(chart));
       const selector=L.control.layers({"Street":street,"Satellite":satellite,"NOAA simplified · hazards omitted":chart,"Depths (GEBCO)":bathy},services,{collapsed:true}).addTo(map);
       const bounds = L.latLngBounds([]);
       if(overview) {
-        L.geoJSON(routes, {style:{color:"#cc4c2c",weight:3,opacity:0.8,dashArray:"7 7"}})
-          .bindPopup("Schematic island order only. <strong>NOT a safe navigational route.</strong>")
-          .addTo(routeLayer);
+        L.geoJSON(routes,{style:{color:'#cc4c2c',dashArray:'7 7'},onEachFeature:(f,l)=>{
+          const p=f.properties;
+          l.bindPopup(p.date+' · '+p.name+' · '+p.low+'–'+p.high+' NM<br>Sequence only. Never follow this line.');
+        }}).eachLayer(l=>routeLayer.addLayer(l));
       }
       items.forEach((feature,index) => {
         const p=feature.properties, xy=feature.geometry.coordinates;
@@ -177,16 +198,16 @@ async function renderMaps() {
         bounds.extend([xy[1],xy[0]]);
       });
       if(bounds.isValid()) map.fitBounds(bounds.pad(0.11),{maxZoom:overview?9:13});
-      weather(map,node,island,selector);node.before(caution);
+      weather(map,node,island,selector,routes,routeLayer);node.before(caution);
       const wrap=node.parentElement,bar=wrap.querySelector('.wxbar');
       const legend=document.createElement('details');legend.className='tripkey';
       legend.innerHTML=`<summary>Map legend</summary>
       <div class="keybody"><b>Trip markers</b><div class="keycolors"></div>
-      <p>Dots on the overview become numbered places on island maps. Select a marker for details. The orange dashed line shows island order only. Red pins flag hazards or exclusions. They do not show boundaries.</p>
+      <p>Dots on the overview become numbered places on island maps. Select a marker for details. Orange dashes connect planned stops, including across land. Select a date for a thicker leg or tap a line for mileage. Never steer along a connector. Red pins flag hazards or exclusions. They do not show boundaries.</p>
       <p><a href="https://nauticalcharts.noaa.gov/publications/us-chart-1.html">NOAA Chart No. 1 illustrated symbol guide</a></p>
       <b>What the simplified NOAA view leaves out</b><p>Wavy magenta lines usually mark submarine cables. Lines with T-shaped ticks or crosses can outline restricted waters or maritime limits. Check sections L and N of Chart No. 1 and the full chart before anchoring. Other obstructions are also omitted.</p><b>Other NOAA chart markings</b>
       <ul><li>Small numbers in water are soundings. Curved depth contours connect equal depths. Verify units and datum on the official chart.</li>
-      <li>Magenta information boxes indicate additional chart information. A magenta flare marks a light. Fl means flashing, F fixed, R red and G green in light descriptions.</li>
+      <li>Straight leaders to magenta i boxes point to chart notes. The planning view hides those and the traffic layer. Colored lines at lights may mark sector limits. A magenta flare marks a light. Fl means flashing, F fixed, R red and G green in light descriptions.</li>
       <li>Isolated star-like marks can indicate rocks. Crosses, dotted danger lines and reef symbols require a closer look at Chart No. 1, section K.</li>
       <li>Blue shading emphasizes shallow water. White water gives no guarantee of clearance. GEBCO is regional relief only.</li></ul>
       <b>Weather</b><p>Arrows point toward travel. Wind and wave letters show where they come from. Parentheses show gusts (kt) or occasional larger seas (ft). Wave direction follows the tallest reported component. A dash means direction unavailable. Current letters show flow toward the named direction. H and L are high and low tides relative to mean lower low water. AST is UTC−4.</p>

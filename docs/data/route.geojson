@@ -3,6 +3,28 @@
   "features": [
     {
       "type": "Feature",
+      "properties": {
+        "name": "Frenchtown → Maho",
+        "date": "2026-12-31",
+        "ids": [
+          "frenchtown",
+          "maho"
+        ],
+        "low": 15,
+        "high": 18,
+        "hour": 10,
+        "slow": 4.5,
+        "fast": 5.5,
+        "extra": 30,
+        "note": "SE 10–15 kt, gusts 20, seas 3–5 ft. Allow for chop eastbound and check north swell at Maho.",
+        "islands": [
+          "st-thomas",
+          "st-john"
+        ],
+        "routing": "none",
+        "status": "Schematic only. Never follow these lines.",
+        "gate": 52
+      },
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -13,19 +35,334 @@
           [
             -64.745,
             18.358
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Maho → Gallows Bay",
+        "date": "2027-01-01",
+        "ids": [
+          "maho",
+          "st-croix-marine"
+        ],
+        "low": 42,
+        "high": 47,
+        "hour": 8,
+        "slow": 5,
+        "fast": 6,
+        "extra": 30,
+        "note": "Light S to SE headwinds, 2–4 ft seas. Assumes motor-sailing and fuel reserve. Late case misses daylight margin.",
+        "islands": [
+          "st-john",
+          "st-croix"
+        ],
+        "routing": "none",
+        "status": "Schematic only. Never follow these lines.",
+        "gate": 52
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -64.745,
+            18.358
           ],
           [
-            -64.7,
-            17.746
+            -64.699,
+            17.747
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gallows Bay → Buck Island → Gallows Bay",
+        "date": "2027-01-02",
+        "ids": [
+          "st-croix-marine",
+          "buck-island",
+          "st-croix-marine"
+        ],
+        "low": 11,
+        "high": 14,
+        "hour": 9,
+        "slow": 4,
+        "fast": 5,
+        "extra": 30,
+        "note": "Light NW wind and 3 ft seas. Clearance required. Excludes snorkeling.",
+        "islands": [
+          "st-croix"
+        ],
+        "routing": "none",
+        "status": "Schematic only. Never follow these lines.",
+        "gate": 51
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -64.699,
+            17.747
           ],
+          [
+            -64.625,
+            17.788
+          ],
+          [
+            -64.699,
+            17.747
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gallows Bay → Esperanza",
+        "date": "2027-01-03",
+        "ids": [
+          "st-croix-marine",
+          "esperanza"
+        ],
+        "low": 49,
+        "high": 54,
+        "hour": 8,
+        "slow": 5,
+        "fast": 6,
+        "extra": 30,
+        "note": "HOLD · NE 10–15 kt, seas 2–4 ft. Even the fast case misses high sun. No approved approach assumed.",
+        "islands": [
+          "st-croix",
+          "vieques"
+        ],
+        "routing": "none",
+        "status": "Schematic only. Never follow these lines.",
+        "gate": 51
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -64.699,
+            17.747
+          ],
+          [
+            -65.471,
+            18.095
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Esperanza · local return",
+        "date": "2027-01-04",
+        "ids": [
+          "esperanza"
+        ],
+        "low": 4,
+        "high": 8,
+        "hour": 9,
+        "slow": 3,
+        "fast": 4,
+        "extra": 30,
+        "note": "Optional west-side outing only. Zero miles if staying put.",
+        "islands": [
+          "vieques"
+        ],
+        "routing": "none",
+        "status": "Schematic only. Never follow these lines.",
+        "gate": 55
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Esperanza → Dewey, Ensenada Honda",
+        "date": "2027-01-05",
+        "ids": [
+          "esperanza",
+          "dewey"
+        ],
+        "low": 24,
+        "high": 26,
+        "hour": 9,
+        "slow": 5,
+        "fast": 6,
+        "extra": 30,
+        "note": "Guide benchmark plus modest allowance only. Confirm permitted rounding. Late case misses high sun.",
+        "islands": [
+          "vieques",
+          "culebra"
+        ],
+        "routing": "none",
+        "status": "Schematic only. Never follow these lines.",
+        "gate": 55
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
           [
             -65.471,
             18.095
           ],
           [
-            -65.283,
-            18.302
+            -65.299,
+            18.304
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dewey → northern Dakity",
+        "date": "2027-01-06",
+        "ids": [
+          "dewey",
+          "dakity"
+        ],
+        "low": 2,
+        "high": 4,
+        "hour": 10,
+        "slow": 3,
+        "fast": 4,
+        "extra": 30,
+        "note": "Short harbor move only. Check shoaling, light, permission and buoy rating.",
+        "islands": [
+          "culebra"
+        ],
+        "routing": "none",
+        "status": "Schematic only. Never follow these lines.",
+        "gate": 55
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -65.299,
+            18.304
           ],
+          [
+            -65.282,
+            18.287
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Northern Dakity → Francis",
+        "date": "2027-01-07",
+        "ids": [
+          "dakity",
+          "francis"
+        ],
+        "low": 33,
+        "high": 36,
+        "hour": 8,
+        "slow": 4,
+        "fast": 5.5,
+        "extra": 30,
+        "note": "Upwind scenario. Allow for tacking and head seas. Delay if slow case cannot meet cutoff.",
+        "islands": [
+          "culebra",
+          "st-john"
+        ],
+        "routing": "none",
+        "status": "Schematic only. Never follow these lines.",
+        "gate": 55
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -65.282,
+            18.287
+          ],
+          [
+            -64.747,
+            18.366
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Francis → Leinster → Francis",
+        "date": "2027-01-08",
+        "ids": [
+          "francis",
+          "leinster",
+          "francis"
+        ],
+        "low": 4,
+        "high": 7,
+        "hour": 9,
+        "slow": 3,
+        "fast": 4,
+        "extra": 30,
+        "note": "Optional local loop. Verify a suitable overnight before releasing the mooring.",
+        "islands": [
+          "st-john"
+        ],
+        "routing": "none",
+        "status": "Schematic only. Never follow these lines.",
+        "gate": 54
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -64.747,
+            18.366
+          ],
+          [
+            -64.724,
+            18.365
+          ],
+          [
+            -64.747,
+            18.366
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Francis → Water Island",
+        "date": "2027-01-09",
+        "ids": [
+          "francis",
+          "water-island"
+        ],
+        "low": 16,
+        "high": 20,
+        "hour": 9,
+        "slow": 5,
+        "fast": 6,
+        "extra": 30,
+        "note": "Westbound scenario. Confirm overnight and morning fuel access.",
+        "islands": [
+          "st-john",
+          "st-thomas"
+        ],
+        "routing": "none",
+        "status": "Schematic only. Never follow these lines.",
+        "gate": 54
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
           [
             -64.747,
             18.366
@@ -33,18 +370,50 @@
           [
             -64.957,
             18.318
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Water Island → Crown Bay → Frenchtown",
+        "date": "2027-01-10",
+        "ids": [
+          "water-island",
+          "crown-bay",
+          "frenchtown"
+        ],
+        "low": 2,
+        "high": 4,
+        "hour": 8,
+        "slow": 3,
+        "fast": 4,
+        "extra": 45,
+        "note": "Harbor maneuvering and 45 minutes for service. Add queue and pump-out delays.",
+        "islands": [
+          "st-thomas"
+        ],
+        "routing": "none",
+        "status": "Schematic only. Never follow these lines.",
+        "gate": 55
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -64.957,
+            18.318
+          ],
+          [
+            -64.9518,
+            18.33335
           ],
           [
             -64.94,
             18.337
           ]
         ]
-      },
-      "properties": {
-        "id": "schematic-overview",
-        "name": "Illustrative island sequence",
-        "status": "SCHEMATIC — straight segments are NOT safe navigational courses; never use to route vessel",
-        "routing": "none"
       }
     }
   ]

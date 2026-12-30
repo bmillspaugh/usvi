@@ -10,7 +10,7 @@ Select street, satellite, NOAA chart imagery or coarse GEBCO depths using the la
 
 ## Jan 5–7 crew plan
 
-Ensenada Honda here is the planned first stop. Do not confuse it with the off-limits bay on Vieques. Confirm the waiver, overnight permission and ground tackle before relying on any buoy. Inspect safely and avoid shoals between Culebra and Culebrita. Prefer **north Dakity only** Jan 6 if suitable. [Dewey dinner menus, budgets and hours](../meals.md) · check Three Kings Day service. Jan 7 proposed 07:00 is too early. Allow until at least local sunrise plus one hour (about 07:55 AST).
+Ensenada Honda here is the planned first stop. Do not confuse it with the off-limits bay on Vieques. Confirm the waiver, overnight permission and ground tackle before relying on any buoy. Inspect safely and avoid shoals between Culebra and Culebrita. Prefer **north Dakity only** Jan 6 if suitable. [Dewey dinner menus, budgets and hours](../meals.md) · check Three Kings Day service. Jan 7 proposed 7:00 AM is too early. See the [daily departure limits](../index.md#departure-and-arrival-estimates).
 
 ## December 29, 2026 review of Culebra
 

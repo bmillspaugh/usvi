@@ -17,6 +17,9 @@ def fmt(observer, body, method, start, end):
 
 rows = ["| Date | Sunrise | Sunset | Moon phase at noon (illuminated) | Moonrise | Moonset |",
         "|---|---|---|---|---|---|"]
+route_file = Path("docs/data/route.geojson")
+routes = json.loads(route_file.read_text())
+gates = {}
 for loc in locs:
     day = dt.date.fromisoformat(loc["date"])
     midnight = dt.datetime.combine(day, dt.time(), tzinfo=AST).astimezone(dt.timezone.utc).replace(tzinfo=None)
@@ -39,10 +42,23 @@ for loc in locs:
         event = fn(ephem.Date(midnight) - 0.00001).datetime().replace(tzinfo=dt.timezone.utc).astimezone(AST)
         if event.date() == day:
             phase = label
-    cells = [loc["date"], fmt(obs,sun,"next_rising",midnight,day), fmt(obs,sun,"next_setting",midnight,day), f"{phase} ({percent:.0f}%)", fmt(obs,moon,"next_rising",midnight,day), fmt(obs,moon,"next_setting",midnight,day)]
+    rise = obs.next_rising(sun,start=ephem.Date(midnight)).datetime().replace(tzinfo=dt.timezone.utc).astimezone(AST)
+    gate = (rise + dt.timedelta(hours=1,seconds=59,microseconds=999999)).replace(second=0,microsecond=0)
+    assert gate.hour == 7
+    gates[loc["date"]] = gate.minute
+    cells = [loc["date"]+" · "+loc["port"], fmt(obs,sun,"next_rising",midnight,day), fmt(obs,sun,"next_setting",midnight,day), f"{phase} ({percent:.0f}%)", fmt(obs,moon,"next_rising",midnight,day), fmt(obs,moon,"next_setting",midnight,day)]
     rows.append("| " + " | ".join(cells) + " |")
 p = Path("docs/index.md")
 s = p.read_text()
+for feature in routes["features"]:
+    leg = feature["properties"]
+    old = leg["gate"]
+    leg["gate"] = gates[leg["date"]]
+    label = dt.date.fromisoformat(leg["date"]).strftime("%b %-d")
+    prefix = "| "+label+" | "+leg["name"]+" | "
+    assert s.count(prefix)==1
+    s = "\n".join(line.replace(f"Waypoints > 7:{old:02d}",f"Waypoints > 7:{leg['gate']:02d}") if line.startswith(prefix) else line for line in s.split("\n"))
+route_file.write_text(json.dumps(routes,ensure_ascii=False,indent=2)+"\n")
 marker = "<!-- ASTRONOMY_TABLE -->"
 assert s.count(marker) == 1, "Expected exactly one ephemeris marker"
 p.write_text(s.replace(marker, "\n".join(rows) + "\n\n— = no event on that local calendar day. Calculated with PyEphem; independently cross-check against USNO."))
