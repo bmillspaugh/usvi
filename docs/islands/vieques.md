@@ -8,6 +8,12 @@ Select street, satellite, NOAA chart imagery or coarse GEBCO depths using the la
 
 [Original Waypoints guide — Vieques section](../waypoints-svi-cruising-guide-2022.pdf#page=39) · [Guide notes and distances](../cruising-guide.md). **Eastern restricted waters and UXO: no entry to entire Ensenada Honda, Bahía Salina del Sur, Bahía Icacos or Bahía Salinas.** Confirm current Navy/FWS boundaries before any passage; hazard markers are not boundaries.
 
+## December 29, 2026 review of Vieques
+
+- **Esperanza rentals remain unresolved.** [BoatMap’s October 2026 listing](https://boatmap.app/en/place/esperanza) describes about 15 buoys of mixed paid and private use. This is consistent with some paid moorings but does not validate six rentals, the historic $25 fee, the manager or availability. [Cruiser forum discussion](https://www.traveltalkonline.com/ubbthreads.php/topics/296223/svi-please-help-us-to-enjoy-vieques.html) also treats rental availability as conditional. Ask the base to identify the operator and confirm date, load rating, permission, price and pickup procedure before departure. Carry independent fuel and water. Lock the tender and outboard even during dinner.
+- **Unsafe fallback advice.** The same forum suggests eastern Ensenada Honda in southerlies. Reject that suggestion for Salacia. Guide p. 35 excludes the entire bay. Review the [Navy safety-zone map](https://www.navfac.navy.mil/Portals/68/Documents/Business-Lines/Environmental/Environmental-Restoration/NAVFAC-Atlantic/Vieques/RAB/2025/Vieques_RAB_Poster_Handouts_2025Aug.pdf#page=5) and latest notices for additional restrictions. No current clearance for Chiva or eastern waters has been established here.
+- **Dinner.** [El Quenepo’s 2026–27 reservations page](https://www.elquenepovieques.com/reservations) resolves [seasonal closure reports](https://www.reddit.com/r/vieques/comments/1vq390t). Its winter service generally runs Tuesday through Saturday, with holiday exceptions. Skip Sunday Jan 3 and assume Monday Jan 4 is unavailable unless the restaurant confirms a holiday exception at 787-741-1215. Keep Bananas or dinner aboard as alternatives.
+
 ## Numbered places on map
 
 ### 1. Esperanza / Puerto Real

@@ -1,5 +1,7 @@
 # Salacia and charter
 
+**St. Croix is excluded under [Waypoints’ published USVI bareboat terms](https://waypoints.com/terms/) (Limitations of Use).** Keep the Jan 1–3 Christiansted plan on hold unless the signed Salacia agreement or a written amendment specifically permits it. Obtain the current off-limits list and written approval for the relief skipper. Cruising starts one hour after sunrise and ends one hour before sunset under those terms. Check the local [daily times](https://bmillspaugh.github.io/usvi/#daily-sunrise-sunset-and-lunar-timing) before moving. Morning checkout approval alone does not change cruising hours.
+
 **2023 Dufour 470, four-cabin monohull** · Waypoints Yacht Charters · Five adults, including two independently qualified skippers · Watermaker reported aboard.
 
 ## Vessel details to confirm against charter inventory

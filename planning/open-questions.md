@@ -19,7 +19,7 @@ Updated December 29, 2026. Crew-confirmed decisions are distinct from operator/b
 
 1. Exact Jan 10 dock/checkout time, Saturday night away from base permission, fueling and checkout instructions.
 2. Charter cruising permission for St. Croix, Vieques and Culebra; waivers, reporting, no-night-sailing policy and insurance limits. Independent skipper qualification confirmed by crew, charter acceptance separate.
-3. Reserve St. Croix Marine Center mooring; verify holiday hours, vessel rating, fuel/water/dinghy access.
+3. Only after written St. Croix exception, reserve St. Croix Marine Center mooring; verify holiday hours, vessel rating, fuel/water/dinghy access.
 4. Esperanza: February 2022 Waypoints guide p. 37 reported ~6 private rental balls (~$25), manager contact in original PDF; verify current contact, availability, Salacia capacity and price; anchoring fallback only after Waypoints approval, legality, current charts and conditions checks. Culebra overnight mooring also unverified; no overnight use of day-use buoys.
 5. Verify actual draft, LOA, tank capacities, fuel burn, watermaker output, safety inventory.
 6. Plot and review all passages on current official charts; website schematic route and approximate places are not navigation fixes.
@@ -45,3 +45,6 @@ Use current main as authoritative. Record decisions and sources. Public reposito
 - Resolve Jan 3 45–60 NM St Croix–Vieques timing versus guide 10:00–14:00 high-sun reef window. Independent route and safe overnight or revise itinerary. Guide does not provide this passage.
 - Eastbound return <5 ft seas and <15 kn winds guide reference; check actual forecasts and conservative VMG, preserve weather buffer and return sooner if needed.
 - Confirm current status/operating hours of historical stores, taxis, tour and restaurants; confirm legal dinghy landing. Guide original checked in full; see [crew guide notes](../docs/cruising-guide.md).
+
+
+**St. Croix is excluded under [Waypoints’ published USVI bareboat terms](https://waypoints.com/terms/) (Limitations of Use).** Keep the Jan 1–3 Christiansted plan on hold unless the signed Salacia agreement or a written amendment specifically permits it. Obtain the current off-limits list and written approval for the relief skipper. Cruising starts one hour after sunrise and ends one hour before sunset under those terms. Check the local [daily times](https://bmillspaugh.github.io/usvi/#daily-sunrise-sunset-and-lunar-timing) before moving. Morning checkout approval alone does not change cruising hours.

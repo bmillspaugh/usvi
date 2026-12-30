@@ -1,8 +1,14 @@
 # Waypoints Spanish Virgin Islands cruising guide
 
+**St. Croix is excluded under [Waypoints’ published USVI bareboat terms](https://waypoints.com/terms/) (Limitations of Use).** Keep the Jan 1–3 Christiansted plan on hold unless the signed Salacia agreement or a written amendment specifically permits it. Obtain the current off-limits list and written approval for the relief skipper. Cruising starts one hour after sunrise and ends one hour before sunset under those terms. Check the local [daily times](https://bmillspaugh.github.io/usvi/#daily-sunrise-sunset-and-lunar-timing) before moving. Morning checkout approval alone does not change cruising hours.
+
 [Open or download the original February 2022 PDF](waypoints-svi-cruising-guide-2022.pdf) (48 PDF pages, 8.1 MB). Supplied to our crew by Waypoints Yacht Charters. The original is preserved unchanged; it includes the original charts, photographs and detailed local descriptions. The trip pages below paraphrase the guide and distinguish historical observations from current verification.
 
 **Important:** This guide is a planning reference, not an official navigation chart or a current operating authorization. It was updated in February 2022 and includes older observations, notably 2016–2019 mooring and service details. Actual availability, laws, fees, hazards, navigational marks, draft clearance and opening hours must be checked with Waypoints and current authorities. Page numbers below are printed guide pages (PDF viewer page = printed page + 4).
+
+## What changed since 2022
+
+Read the [Culebra checks](islands/culebra.md#december-29-2026-review-of-culebra) and [Vieques checks](islands/vieques.md#december-29-2026-review-of-vieques) for operator schedules, conflicting cruiser advice, mooring evidence and refuge access. The original PDF remains unchanged. Historical restaurant hours, taxi numbers, boat services, old prices, soundings and chart marks without newer confirmation remain unverified. Confirm CBP reporting directly for both crossings before sailing.
 
 ## Where to find the information
 

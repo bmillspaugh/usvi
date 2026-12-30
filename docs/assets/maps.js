@@ -51,23 +51,23 @@
       const groups={};
       items.forEach(f=>{const k=f.properties.category;if(!groups[k])groups[k]=L.layerGroup().addTo(map);});
       const status=L.control({position:"bottomleft"});
-      status.onAdd=()=>{const n=L.DomUtil.create("div","map-note");n.textContent="Planning map only · approximate locations · not for navigation. Dotted line is schematic.";return n;};
+      status.onAdd=()=>{const n=L.DomUtil.create("div","map-note");n.textContent="Planning map only · approximate locations · not for navigation. Proposed loop only. St. Croix excluded under published terms.";return n;};
       status.addTo(map);
       const note=status.getContainer();
       const setNote=(msg)=>{note.textContent=msg;};
       for(const [label,layer] of Object.entries({"Street":street,"Satellite":satellite,"NOAA nautical chart":chart,"Depths (GEBCO relief)":bathy})){
         layer.on("tileerror",()=>{if(map.hasLayer(layer))setNote(label+" tiles unavailable or restricted. Switch layers; use official onboard charts.");});
-        layer.on("load",()=>{if(map.hasLayer(layer))setNote("Planning map only · approximate locations · not for navigation. Dotted line is schematic.");});
+        layer.on("load",()=>{if(map.hasLayer(layer))setNote("Planning map only · approximate locations · not for navigation. Proposed loop only. St. Croix excluded under published terms.");});
       }
       street.addTo(map);
       const labels={marina:"Marinas / fuel & water",mooring:"Mooring candidates",anchorage:"Anchorage candidates",snorkel:"Snorkeling",restaurant:"Dining",activity:"Activities",fuel:"Fuel",water:"Water",hazard:"Hazards / OFF LIMITS",provisioning:"Provisioning / shore services"};
       for(const [key,group] of Object.entries(groups))services[labels[key]||key]=group;
-      if(overview){services["Schematic route"]=routeLayer;routeLayer.addTo(map);}
+      if(overview){services["Original proposal · St. Croix excluded"]=routeLayer;routeLayer.addTo(map);}
       L.control.layers({"Street":street,"Satellite":satellite,"Nautical chart (NOAA)":chart,"Depths (GEBCO)":bathy},services,{collapsed:true}).addTo(map);
       const bounds = L.latLngBounds([]);
       if(overview) {
         L.geoJSON(routes, {style:{color:"#cc4c2c",weight:3,opacity:0.8,dashArray:"7 7"}})
-          .bindPopup("Schematic island order only. <strong>NOT a safe navigational route.</strong>")
+          .bindPopup("St. Croix requires a written exception. <strong>NOT a safe navigational route.</strong>")
           .addTo(routeLayer);
       }
       items.forEach((feature,index) => {

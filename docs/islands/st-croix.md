@@ -6,6 +6,8 @@
 
 Select street, satellite, NOAA chart imagery or coarse GEBCO depths using the layer selector. Turn place categories on/off; marker numbers match the list below. Depth layer is illustrative regional relief, not soundings or clearance data.
 
+**St. Croix is excluded under [Waypoints’ published USVI bareboat terms](https://waypoints.com/terms/) (Limitations of Use).** Keep the Jan 1–3 Christiansted plan on hold unless the signed Salacia agreement or a written amendment specifically permits it. Obtain the current off-limits list and written approval for the relief skipper. Cruising starts one hour after sunrise and ends one hour before sunset under those terms. Check the local [daily times](https://bmillspaugh.github.io/usvi/#daily-sunrise-sunset-and-lunar-timing) before moving. Morning checkout approval alone does not change cruising hours.
+
 ## Numbered places on map
 
 ### 1. Christiansted / Gallows Bay

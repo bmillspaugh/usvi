@@ -2,6 +2,10 @@
 
 **December 31, 2026 – January 10, 2027 · 10 charter nights (+ Dec 30 early boarding) · Five adults · Two independently qualified skippers**
 
+**St. Croix is excluded under [Waypoints’ published USVI bareboat terms](https://waypoints.com/terms/) (Limitations of Use).** Keep the Jan 1–3 Christiansted plan on hold unless the signed Salacia agreement or a written amendment specifically permits it. Obtain the current off-limits list and written approval for the relief skipper. Cruising starts one hour after sunrise and ends one hour before sunset under those terms. Check the local [daily times](https://bmillspaugh.github.io/usvi/#daily-sunrise-sunset-and-lunar-timing) before moving. Morning checkout approval alone does not change cruising hours.
+
+**Working alternative for Jan 1–3** — Stay in approved St. John or St. Thomas waters and use local sailing days. Reassess a direct St. Thomas departure to the Spanish Virgin Islands with Waypoints. Recalculate all later legs and provisions before committing. The dotted loop and daily table preserve the original proposal for comparison. [Read the review](cruising-guide.md).
+
 <div class="trip-map" data-map="overview"></div>
 
 ## Explore the islands
@@ -18,23 +22,23 @@
 
 See also: [Boat](boat.md) · [Meals](meals.md) · [Packing](packing.md) · [Flights](flights.md).
 
-## Daily passage plan
+## Original proposal · Jan 1–3 suspended
 
 **Dec 30:** arrive STT, shared taxi, early boarding and sleep aboard at Frenchtown; arrange provisions before Dec 31. [Travel details](flights.md).
 
 | Date | Passage and overnight | Approx. NM | Target departure | Planning notes |
 |---|---|---:|---|---|
 | Thu 12/31 | Frenchtown → St. John (Maho/Francis) | 10–15 | 10:00 after briefing | New Year's Eve aboard; short first day. |
-| Fri 1/1 | St. John → Christiansted, St. Croix | 40–50 | 07:00 | Weather-gated exposed passage; verify marina holiday operations. |
+| Fri 1/1 | St. John → Christiansted, St. Croix | 40–50 | 08:00 or sunrise + 1 h, whichever is later | Weather-gated exposed passage; verify marina holiday operations. |
 | Sat 1/2 | St. Croix local sailing, Buck Island if permitted | 5–15 (local) | 09:00 | Snorkeling permits and designated-mooring rules to verify; weather buffer. |
-| Sun 1/3 | St. Croix → Vieques (Esperanza region) | 45–60 | 07:00 | **Conditional on verified overnight site, charter permission and safe high-light approach; direct leg not covered by guide.** |
+| Sun 1/3 | St. Croix → Vieques (Esperanza region) | 45–60 | 08:00 or sunrise + 1 h, whichever is later | **Conditional on verified overnight site, charter permission and safe high-light approach; direct leg not covered by guide.** |
 | Mon 1/4 | Vieques local sailing | 5–15 (local) | 09:00 | Bioluminescent bay optional; weather buffer. |
 | Tue 1/5 | Vieques → Culebra | 20–30 | 08:00 | Select authorized overnight location with confirmed limits. |
 | Wed 1/6 | Culebra local sailing | 5–15 (local) | 09:00 | Culebrita only in suitable conditions; weather buffer. |
-| Thu 1/7 | Culebra → St. John | 25–35 | 07:00 | Eastbound trade-wind passage may be slow, wet or impractical. |
+| Thu 1/7 | Culebra → St. John | 25–35 | 08:00 or sunrise + 1 h, whichever is later | Eastbound trade-wind passage may be slow, wet or impractical. |
 | Fri 1/8 | St. John coastal sailing | 5–15 (local) | 09:00 | Weather buffer; NPS moorings as available. |
 | Sat 1/9 | St. John → St. Thomas | 10–20 | 09:00 | Fuel before closing; nearby overnight only with permission and safe conditions. |
-| Sun 1/10 | Final checkout at Frenchtown | 0–4 | 07:30 if nearby | Approved morning return; target base 08:30, exact deadline to verify. |
+| Sun 1/10 | Final checkout at Frenchtown | 0–4 | After sunrise + 1 h if allowed | Approved morning return; target base 08:30, exact deadline to verify. |
 
 **Timing:** all times AST. Planning speed 5–6 kn on uncomplicated legs, lower against wind/swell; add reef-entry and mooring search allowances. Target arrival windows: Dec 31 13:00–15:00; Jan 1 15:00–16:30; Jan 3 **aim 10:00–14:00 for unfamiliar reef entry** (45–60 NM makes this unlikely at 5–6 kn; revise with Waypoints rather than force the leg); Jan 5 12:00–14:00 for reef arrival; Jan 7 daylight, high sun if reef entry required; Jan 9 12:00–14:00. Long legs may not fit daylight at slower average speed: delay/reroute rather than press on. Aim secured by 16:30 or earlier per charter. 
 
@@ -46,7 +50,7 @@ Distances are **coarse estimates**, not plotted navigation-leg distances. Exact 
 
 ## Fuel, water and contingency plan
 
-Start with full tanks; check measured burn after first motor-sail and reserve enough to reach a verified fuel dock plus weather margin. Do not assume fuel in Vieques/Culebra. Jan 2 St. Croix Marine Center fuel dock (normally Mon–Sat 08:00–16:00), water at slips; Green Cay alternate. Jan 9 Crown Bay fuel before 17:00 if Waypoints directs; final checkout Jan 10. Watermaker offshore when authorized, not in polluted harbor water; carry independent drinking reserve. Confirm exact dock hours in advance, particularly holidays.
+Start with full tanks; check measured burn after first motor-sail and reserve enough to reach a verified fuel dock plus weather margin. Do not assume fuel in Vieques/Culebra. Do not count on a St. Croix stop. Only with written exception, Jan 2 St. Croix Marine Center fuel dock (normally Mon–Sat 08:00–16:00), water at slips; Green Cay alternate. Jan 9 Crown Bay fuel before 17:00 if Waypoints directs; final checkout Jan 10. Watermaker offshore when authorized, not in polluted harbor water; carry independent drinking reserve. Confirm exact dock hours in advance, particularly holidays.
 
 | Day | If plan is unsuitable |
 |---|---|
@@ -62,7 +66,7 @@ Start with full tanks; check measured burn after first motor-sail and reserve en
 | Jan 9 | Return to Frenchtown before deadline. Skip Water Island if forecast/checkout uncertain. |
 | Jan 10 | If at dock, checkout only; if nearby and conditions unsafe, notify Waypoints immediately and coordinate safe return. |
 
-## Day-by-day itinerary and expected conditions
+## Original daily notes · St. Croix requires written exception
 
 ### Thu Dec 31 · Boarding and St. John
 
@@ -70,7 +74,7 @@ Check charter inventory, safety equipment, reefing, nav equipment, watermaker, c
 
 ### Fri Jan 1 · St. Croix offshore passage
 
-With favorable passage conditions, depart in daylight for Christiansted, using approved charted approaches and an advance-confirmed suitable mooring. Do not assume holiday fuel availability. Shore dinner optional. If conditions are unfavorable, remain at St. John and revise the remaining route. **Weather:** see [forecast snapshot](#weather-and-astronomy).
+Only with written exception and favorable passage conditions, depart in daylight for Christiansted, using approved charted approaches and an advance-confirmed suitable mooring. Do not assume holiday fuel availability. Shore dinner optional. If conditions are unfavorable, remain at St. John and revise the remaining route. **Weather:** see [forecast snapshot](#weather-and-astronomy).
 
 ### Sat Jan 2 · St. Croix sailing and snorkeling
 
@@ -78,7 +82,7 @@ Optional Buck Island day sail only after checking NPS access, permit and authori
 
 ### Sun Jan 3 · St. Croix to Vieques
 
-The long offshore leg requires a suitable wind/swell forecast, daylight arrival and **verified legal overnight arrangement in Vieques (moorings preferred; anchoring acceptable if authorized and suitable)**. The 2022 guide describes roughly six private rental moorings, but neither present availability nor Salacia rating is established. At 45–60 NM the proposed 07:00 start cannot reliably meet high-sun entry at 5–6 kn. Confirm independent charted route, legal safe-light arrival and Waypoints permission; if unavailable, stay Christiansted or revise the loop (e.g. skip St. Croix or Vieques with owner/base approval). No guide route from St. Croix. **Weather:** see [forecast snapshot](#weather-and-astronomy).
+The long offshore leg requires a suitable wind/swell forecast, daylight arrival and **verified legal overnight arrangement in Vieques (moorings preferred; anchoring acceptable if authorized and suitable)**. The 2022 guide describes roughly six private rental moorings, but neither present availability nor Salacia rating is established. At 45–60 NM even an 08:00 start cannot reliably meet high-sun entry at 5–6 kn. Confirm independent charted route, legal safe-light arrival and Waypoints permission; if unavailable, stay Christiansted or revise the loop (e.g. skip St. Croix or Vieques with owner/base approval). No guide route from St. Croix. **Weather:** see [forecast snapshot](#weather-and-astronomy).
 
 ### Mon Jan 4 · Vieques sailing day
 
