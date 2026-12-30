@@ -40,3 +40,8 @@ css = docs / "assets/maps.css"
 style = css.with_name("maps." + sha256(css.read_bytes()).hexdigest()[:12] + ".css")
 style.write_bytes(css.read_bytes())
 config.write_text(config.read_text().replace("  - assets/maps.css", "  - assets/" + style.name))
+
+marine = docs / "assets/marine.js"
+client = marine.with_name("marine." + sha256(marine.read_bytes()).hexdigest()[:12] + ".js")
+client.write_bytes(marine.read_bytes())
+config.write_text(config.read_text().replace("  - assets/marine.js", "  - assets/" + client.name))
