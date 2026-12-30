@@ -2,7 +2,7 @@
 
 <div id="sea"><label>Day in Atlantic time <select id="day"></select></label><p id="issued">Loading forecast…</p><div id="chart" style="height:390px"></div><div id="zones"></div></div>
 
-Wind is from the direction shown in knots. G means gusts. Seas are in feet with occasional higher waves in parentheses. Wave components show direction, feet and seconds. Labels represent broad forecast areas. Check [official zone boundaries and warnings](https://www.weather.gov/sju/marine) and [full day and night forecast](https://forecast.weather.gov/product.php?issuedby=SJU&product=CWF&site=SJU) before departure. This planning map cannot establish harbor conditions or safe routes.
+Line 1 shows wind. Line 2 shows combined seas. Line 3 appears for verified currents. Arrows point toward travel. Wind and wave letters show where they come from. Parentheses show gusts (kt) or occasional larger seas (ft). Wave direction follows the tallest reported component. A dash means direction unavailable. Current letters show flow toward the named direction. Wave details list each component separately. Labels represent broad forecast areas. Check [official zone boundaries and warnings](https://www.weather.gov/sju/marine) and [full day and night forecast](https://forecast.weather.gov/product.php?issuedby=SJU&product=CWF&site=SJU) before departure. This planning map cannot establish harbor conditions or safe routes.
 
 ## Tide predictions
 

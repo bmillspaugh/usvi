@@ -1,3 +1,30 @@
+window.salaciaForecast=function(raw,current,enabled=()=>true){
+ const [wind='',sea='',wave='',note='']=(raw||'').split('|');
+ const dirs=['N','NE','E','SE','S','SW','W','NW'];
+ function arrow(s,to=false){let i=dirs.indexOf(s);return i<0?'·':Array.from('↑↗→↘↓↙←↖')[(i+(to?0:4))%8]}
+ const parts=[],details=[];
+ if(enabled('Wind')&&wind){
+ const w=wind.replace(/\s+G\s*(\d+)/g,' ($1)').replace(/\b(NE|NW|SE|SW|N|E|W|S)\b/g,s=>arrow(s)+' '+s);
+ parts.push(w+' kt')}
+ const components=Array.from(wave.matchAll(/([NESW]{1,2})\s+([\d.]+)\/([\d.]+)/g)).sort((a,b)=>Number(b[2])-Number(a[2]));
+ if(enabled('Seas')&&sea){
+ const first=components[0],dir=first?components.filter(a=>a[2]===first[2]).map(a=>a[1]).filter((v,i,a)=>a.indexOf(v)===i).map(s=>arrow(s)+' '+s).join(' / '):'—';
+ parts.push(dir+' '+sea+' ft')}
+ if(enabled('Currents')&&current&&dirs.includes(current.to)&&Number.isFinite(current.knots)&&current.station&&current.validAST&&current.source){
+ parts.push(arrow(current.to,true)+' '+current.to+' '+current.knots+' kt current');
+ details.push([current.station,current.validAST,current.source].join(' · '))}
+ if(!raw)details.push('Forecast pending');
+ if(enabled('Wave components')&&components.length)details.push('Wave systems: '+components.map(a=>a[1]+' '+a[2]+' ft every '+a[3]+' s').join(' + '));
+ const warning=enabled('Warnings')&&/advisory|warning|watch/i.test(note);
+ if(warning||enabled('Showers')&&/shower|storm|rain/i.test(note))details.push(note);
+ return {parts,details,warning}
+};
+window.salaciaPin=function(parts,warning){
+ const tag=document.createElement('div');tag.className='wxpin'+(warning?' wxwarn':'');
+ for(const s of parts){const l=document.createElement('div');l.textContent=s;tag.append(l)}
+ if(warning)tag.setAttribute('data-warning','⚠');
+ return L.divIcon({className:'sea-label',html:tag,iconSize:[136,parts.length*17+10]})
+};
 /* Salacia trip maps: geographic editorial references, NOT navigation charts. */
 (function () {
   "use strict";
@@ -35,25 +62,17 @@
  const rows=data?.[period.value]?.[date.value];
  status.textContent='AST · '+(failed?'Forecast unavailable':!data?'Loading…':(Date.now()-Date.parse(data.issued)>43200000?'Older bulletin · ':'')+'NWS '+data.issued.slice(0,16).replace('T',' ')+' AST'+(rows?'':' · Forecast pending'));
  if(!on)return;
- line('Regional forecast · arrows point downwind · G = gusts · ( ) = occasional seas');
+ line('Wind (kt) · Waves (ft) · Current when available. Parentheses show gusts or larger seas.');
+ const names={'716':'Northern waters','726':'Vieques, Culebra and St. John','733':'St. Croix waters','723':'Anegada Passage'};
  for(const z of ids){
- const [wind,seas,wave,note]=(rows?.[z]||'').split('|'),parts=[];
- const arrow=({N:'↓',NE:'↙',E:'←',SE:'↖',S:'↑',SW:'↗',W:'→',NW:'↘'})[wind.split(' ')[0]]||'';
- if(active('Wind')&&wind)parts.push(arrow+' '+wind+' kt');
- if(active('Seas')&&seas)parts.push(seas+' ft');
- if(active('Wave components'))parts.push(wave?wave.replace(/(\d+)\/(\d+)/g,'$1 ft @ $2 s'):'Components unavailable');
- if(active('Showers')&&/shower|rain|storm/i.test(note||''))parts.push(note);
- const warning=/advisory|warning|watch/i.test(note||'')&&active('Warnings');
- if(warning&&!parts.includes(note))parts.push(note);
- if(!rows?.[z])parts.splice(0,parts.length,'Forecast pending');
- if(!parts.length)continue;
- const txt='AMZ'+z+' · '+parts.join(' · ');const row=line(txt);if(warning)row.style.color='#9c3106';
- if(island==='overview'&&rows?.[z]){
- const tag=document.createElement('div');tag.className='wxpin'+(warning?' wxwarn':'');tag.textContent='AMZ'+z+' '+(warning?'⚠ ':'')+parts.slice(0,map.getZoom()>9?3:2).join(' · ');
- L.marker(zones[z],{icon:L.divIcon({className:'',html:tag,iconSize:[115,42]})}).bindPopup(row.cloneNode(true)).addTo(pins)
+ const current=data?.currents?.[date.value]?.[period.value]?.[z];
+ const {parts,details,warning}=window.salaciaForecast(rows?.[z],current,active);
+ if(!parts.length&&!details.length)continue;
+ const row=line(names[z]+' · '+[...parts,...details].join(' · '));if(warning)row.style.color='#9c3106';
+ if(island==='overview'&&parts.length){
+ L.marker(zones[z],{icon:window.salaciaPin(parts,warning),title:names[z]}).bindPopup(row.cloneNode(true)).addTo(pins)
  }}
  if(active('Warnings')){const a=document.createElement('a');a.href='https://www.weather.gov/sju/marine';a.textContent='Check active NWS warnings and zone boundaries';info.append(a)}
- if(active('Currents'))line(data?.currents?.[date.value]?.[period.value]?.[island]||'Current set and drift unavailable for this view. See Marine details for observation links.');
  if(active('Tides')){
  line('Daily NOAA predictions · AST · ft above MLLW · H high, L low');
  if(island==='culebra')line('No local tide station configured for Culebra.');
@@ -156,28 +175,16 @@ async function renderMaps() {
       legend.innerHTML=`<summary>Map legend</summary>
       <div class="keybody"><b>Trip markers</b><div class="keycolors"></div>
       <p>Dots on the overview become numbered places on island maps. Select a marker for details. The orange dashed line shows island order only. Red pins flag hazards or exclusions. They do not show boundaries.</p>
-      <b>NOAA survey confidence (CATZOC)</b>
-      <p>Repeated stars describe the survey across an area. They give no depth or clearance. More stars indicate greater confidence.</p>
-      <div class="keygrid"><strong>▽ 6 stars · A1</strong><span>Highest accuracy, full seabed search.</span>
-      <strong>▽ 5 stars · A2</strong><span>Full search, lower accuracy than A1.</span>
-      <strong>▽ 4 stars · B</strong><span>Incomplete search. Uncharted hazards are possible.</span>
-      <strong>▭ 3 stars · C</strong><span>Incomplete search. Depth anomalies may occur.</span>
-      <strong>▭ 2 stars · D</strong><span>Lower quality than C. Large errors possible.</span>
-      <strong>U</strong><span>Survey quality unassessed.</span></div>
-      <p><a href="https://www.notmar.gc.ca/publications/monthly/east-est-07-26-en.php">Survey confidence reference</a> · <a href="https://nauticalcharts.noaa.gov/publications/us-chart-1.html">NOAA Chart No. 1 illustrated symbol guide</a></p>
+      <p><a href="https://nauticalcharts.noaa.gov/publications/us-chart-1.html">NOAA Chart No. 1 illustrated symbol guide</a></p>
       <b>Other NOAA chart markings</b>
       <ul><li>Small numbers in water are soundings. Curved depth contours connect equal depths. Verify units and datum on the official chart.</li>
       <li>Magenta information boxes indicate additional chart information. A magenta flare marks a light. Fl means flashing, F fixed, R red and G green in light descriptions.</li>
-      <li>Isolated star-like marks can indicate rocks. Crosses, dotted danger lines and reef symbols require a closer look at Chart No. 1, section K. Only grouped stars inside outlines indicate survey confidence here.</li>
+      <li>Isolated star-like marks can indicate rocks. Crosses, dotted danger lines and reef symbols require a closer look at Chart No. 1, section K.</li>
       <li>Blue shading emphasizes shallow water. White water gives no guarantee of clearance. GEBCO is regional relief only.</li></ul>
-      <b>Weather</b><p>AMZ numbers identify forecast zones. Arrows point downwind. Letter directions show where wind or waves come from. G = gust, kt = knots, ft = feet, s = seconds. Parentheses show occasional larger seas. H and L are high and low tides relative to mean lower low water. AST is UTC−4.</p>
+      <b>Weather</b><p>Arrows point toward travel. Wind and wave letters show where they come from. Parentheses show gusts (kt) or occasional larger seas (ft). Wave direction follows the tallest reported component. A dash means direction unavailable. Current letters show flow toward the named direction. H and L are high and low tides relative to mean lower low water. AST is UTC−4.</p>
       <p>Use the stacked layers control to hide individual trip categories or switch backgrounds. Street and satellite views omit nautical chart information.</p></div>`;
       for(const k of Object.keys(groups)){const item=document.createElement('span');item.style.setProperty('--dot',categoryColor[k]||'#0c6076');item.textContent=labels[k]||k;legend.querySelector('.keycolors').append(item)}
-      const survey=document.createElement('label');survey.className='surveykey';survey.innerHTML='<input type="checkbox"> Show NOAA survey confidence stars · hidden by default';
-      survey.hidden=true;
-      survey.firstChild.onchange=()=>{const show=survey.firstChild.checked;chart.setParams({layers:show?'0,1,2,3,4,5,6,7,8,9,10,11,12':'0,1,2,3,4,5,6,7,9,10,11,12'});survey.lastChild.textContent=show?' Survey confidence stars visible · see Map legend':' Show NOAA survey confidence stars · currently hidden'};
-      map.on('baselayerchange',e=>survey.hidden=e.layer!==chart);
-      bar.after(legend,survey);
+      bar.after(legend);
       // Rebuild after Material for MkDocs instant navigation as necessary.
       setTimeout(()=>map.invalidateSize(),200);
     });

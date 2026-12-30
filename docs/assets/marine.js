@@ -14,10 +14,9 @@ const date=day.value,n=++seq,rows=data?.days[date];
 el('issued').textContent=data?((Date.now()-Date.parse(data.issued)>43200000?'Older bulletin • ':'')+'NWS daytime forecast issued '+data.issued.slice(0,16).replace('T',' ')+' AST'+(rows?'':' • Forecast pending for this date')):'Forecast unavailable';
 pins?.clearLayers();el('zones').replaceChildren();
 for(const [id,name,y,x] of zones){
-const [wind,seas,waves,note]=(rows?.[id]||'').split('|'),label='AMZ'+id+' · '+name;
-const brief=wind?wind+' kt · '+seas+' ft':'Pending';
-const p=document.createElement('p');p.textContent=[label,brief,waves&&'Waves '+waves+' ft/s',note].filter(Boolean).join(' — ');el('zones').append(p);
-if(map){const box=document.createElement('div');box.style='background:#063855;color:white;padding:5px;border-radius:6px;text-align:center;font:12px/1.4 sans-serif';box.textContent='AMZ'+id+' · '+(wind?wind+' kt':'Pending');if(seas)box.append(document.createElement('br'),'Seas '+seas+' ft');L.marker([y,x],{icon:L.divIcon({html:box,className:'sea-label',iconSize:[124,48]})}).bindPopup(p.cloneNode(true)).addTo(pins)}
+const {parts,details,warning}=window.salaciaForecast(rows?.[id],data?.currents?.[date]?.days?.[id]);
+const p=document.createElement('p');p.textContent=[name,...parts,...details].join(' · ');el('zones').append(p);
+if(map&&parts.length)L.marker([y,x],{icon:window.salaciaPin(parts,warning),title:name}).bindPopup(p.cloneNode(true)).addTo(pins)
 }
 el('tides').replaceChildren();
 for(const [id,name] of [['9751639','Charlotte Amalie'],['9751472','Cruz Bay'],['9751364','Christiansted'],['9752695','Esperanza']]){

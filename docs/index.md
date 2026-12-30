@@ -10,6 +10,8 @@
 
 [Open daily wind, waves and tides](marine.md)
 
+Read wind (kt) first, waves (ft) second, and current third when available. Arrows point toward travel. Wind and wave letters show where they come from. Parentheses show gusts (kt) or occasional larger seas (ft). Wave direction follows the tallest reported component. A dash means direction unavailable. Current letters show flow toward the named direction.
+
 Use **Weather** to show or hide the forecast. Choose Day or Night in Atlantic time. Island maps show nearby zone summaries below the map. Zooming in does not resolve local reef or harbor conditions.
 
 ## Explore the islands
@@ -126,10 +128,10 @@ Complete return inspection, diesel, waste disposal and checkout as required by t
 
 | Date / planned area | Wind (kn) | Seas / swell | Showers and implications |
 |---|---|---|---|
-| Dec 31 · St Thomas/St John, AMZ726/716 | SE 10–15, gust 20 | 3–5 ft; NE component 3–5 ft at 11 s | Morning showers possible; north-facing Maho/Francis may be uncomfortable or unsafe. Pick protected legal alternate or stay at base. |
-| Jan 1 · St John–St Croix, AMZ726/733/723 | S 5–10; SE ~5 near St Croix | 2–4 ft; NE component up to 4 ft at 12 s; SE 2–3 ft at 5–6 s | Showers possible, especially morning near St Croix. Light/head winds favor motor-sailing; verify fuel, daylight and current forecast. |
-| Jan 2 · St Croix, AMZ733/723 | NW/SW ~5 | ~3 ft offshore | Scattered showers; reef conditions may differ. Buck Island permit and suitable entry required. |
-| Jan 3 · St Croix–Vieques, AMZ733/726 | NE 10–15 | ~3 ft offshore, 2–4 ft around Vieques (occasionally 5) | Scattered showers. Check swell, holding and authorized overnight arrival. |
+| Dec 31 · St Thomas/St John | SE 10–15 (20) | 3–5 ft; NE component 3–5 ft at 11 s | Morning showers possible; north-facing Maho/Francis may be uncomfortable or unsafe. Pick protected legal alternate or stay at base. |
+| Jan 1 · St John–St Croix | S 5–10; SE ~5 near St Croix | 2–4 ft; NE component up to 4 ft at 12 s; SE 2–3 ft at 5–6 s | Showers possible, especially morning near St Croix. Light/head winds favor motor-sailing; verify fuel, daylight and current forecast. |
+| Jan 2 · St Croix | NW/SW ~5 | ~3 ft offshore | Scattered showers; reef conditions may differ. Buck Island permit and suitable entry required. |
+| Jan 3 · St Croix–Vieques | NE 10–15 | ~3 ft offshore, 2–4 ft around Vieques (occasionally 5) | Scattered showers. Check swell, holding and authorized overnight arrival. |
 | Jan 4 | Pending | Pending | Reserve day. |
 | Jan 5 | Pending | Pending | Verify Culebra overnight location. |
 | Jan 6 | Pending | Pending | Local sailing only in suitable conditions. |
