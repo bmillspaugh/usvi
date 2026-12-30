@@ -41,14 +41,14 @@ See also: [Boat](boat.md) · [Meals](meals.md) · [Packing](packing.md) · [Flig
 | Date | Plan A | Departure | NM | Travel time | Arrival AST |
 |---|---|---|---:|---|---|
 | Dec 31 | Frenchtown → Maho | 10:00 AM (Waypoints > 7:52 AM) | 15–18 | 3h10–4h30 | 1:10 PM–2:30 PM |
-| Jan 1 | Maho → Gallows Bay | 8:00 AM (Waypoints > 7:52 AM) | 42–47 | 7h30–9h55 | 3:30 PM–5:55 PM |
-| Jan 2 | Gallows Bay → Buck Island → Gallows Bay | 9:00 AM (Waypoints > 7:51 AM) | 11–14 | 2h40–4h00 | 11:40 AM–1:00 PM |
+| Jan 1 | Maho → Gallows Bay | 8:00 AM (Waypoints > 7:51 AM) | 42–47 | 7h30–9h55 | 3:30 PM–5:55 PM |
+| Jan 2 | Gallows Bay → Buck Island → Gallows Bay | 9:00 AM (Waypoints > 7:50 AM) | 11–14 | 2h40–4h00 | 11:40 AM–1:00 PM |
 | Jan 3 | Gallows Bay → Esperanza | **HOLD** 8:00 AM (Waypoints > 7:51 AM) | 49–54 | 8h40–11h20 | 4:40 PM–7:20 PM |
 | Jan 4 | Esperanza · local return | 9:00 AM (Waypoints > 7:55 AM) | 4–8 | 1h30–3h10 | 10:30 AM–12:10 PM |
 | Jan 5 | Esperanza → Dewey, Ensenada Honda | 9:00 AM (Waypoints > 7:55 AM) | 24–26 | 4h30–5h45 | 1:30 PM–2:45 PM |
 | Jan 6 | Dewey → northern Dakity | 10:00 AM (Waypoints > 7:55 AM) | 2–4 | 1h00–1h50 | 11:00 AM–11:50 AM |
 | Jan 7 | Northern Dakity → Francis | 8:00 AM (Waypoints > 7:55 AM) | 33–36 | 6h30–9h30 | 2:30 PM–5:30 PM |
-| Jan 8 | Francis → Leinster → Francis | 9:00 AM (Waypoints > 7:54 AM) | 4–7 | 1h30–2h50 | 10:30 AM–11:50 AM |
+| Jan 8 | Francis → Leinster → Francis | 9:00 AM (Waypoints > 7:53 AM) | 4–7 | 1h30–2h50 | 10:30 AM–11:50 AM |
 | Jan 9 | Francis → Water Island | 9:00 AM (Waypoints > 7:54 AM) | 16–20 | 3h10–4h30 | 12:10 PM–1:30 PM |
 | Jan 10 | Water Island → Crown Bay → Frenchtown | 8:00 AM (Waypoints > 7:55 AM) | 2–4 | 1h15–2h05 | 9:15 AM–10:05 AM |
 

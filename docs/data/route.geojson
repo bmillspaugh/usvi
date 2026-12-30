@@ -61,7 +61,7 @@
         ],
         "routing": "none",
         "status": "Schematic only. Never follow these lines.",
-        "gate": 52
+        "gate": 51
       },
       "geometry": {
         "type": "LineString",
@@ -99,7 +99,7 @@
         ],
         "routing": "none",
         "status": "Schematic only. Never follow these lines.",
-        "gate": 51
+        "gate": 50
       },
       "geometry": {
         "type": "LineString",
@@ -316,7 +316,7 @@
         ],
         "routing": "none",
         "status": "Schematic only. Never follow these lines.",
-        "gate": 54
+        "gate": 53
       },
       "geometry": {
         "type": "LineString",
