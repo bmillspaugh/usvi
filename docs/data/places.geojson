@@ -125,9 +125,9 @@
       "properties": {
         "id": "leinster",
         "island": "st-john",
-        "name": "Leinster Bay / Waterlemon Cay",
+        "name": "Waterlemon Bay / Leinster Bay / Waterlemon Cay",
         "category": "snorkel",
-        "description": "Snorkeling; inspect mooring designation",
+        "description": "Dec 31 overnight reported by crew. Area reference only. Check mooring designation.",
         "url": null,
         "verification": "approximate geographic location; not a navigation waypoint",
         "coordinate_accuracy": "approximate-place",

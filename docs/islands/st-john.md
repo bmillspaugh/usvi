@@ -14,7 +14,7 @@ Select street, satellite, NOAA chart imagery or coarse GEBCO depths using the la
 
 **Type:** mooring · **Verification:** Pending vessel-specific and current-source checks
 
-Thu Dec 31 first choice with Francis as backup, also a Thu Jan 7–8 option, turtle snorkeling. NPS first-come overnight mooring, subject to limits and conditions.
+Jan 7–8 option for turtle snorkeling. NPS first-come overnight mooring, subject to limits and conditions.
 
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.358° N, 64.745° W — approximate place only, **not for navigation**.
 
@@ -26,7 +26,9 @@ Preferred return overnight; NPS moorings subject to availability.
 
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 18.366° N, 64.747° W — approximate place only, **not for navigation**.
 
-### 3. Leinster / Waterlemon Cay
+### 3. Waterlemon Bay / Leinster Bay / Waterlemon Cay
+
+**Crew log** · Overnight Dec 31 at Waterlemon Bay. Departed Jan 1 for Culebra. Marker 3 shows the general area only.
 
 **Type:** snorkel · **Verification:** Pending vessel-specific and current-source checks
 

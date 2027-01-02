@@ -4,7 +4,7 @@
 
 **The charterer confirms Waypoints approved Salacia for St. Croix, Vieques and Culebra.** Keep the trip-specific approval aboard privately because [standard terms](https://waypoints.com/terms/) exclude St. Croix. Waypoints approved both skippers and Sat Jan 9 away from base, per crew. Keep the approvals and current off-limits list aboard. Cruising starts one hour after sunrise and ends one hour before sunset under those terms. Check the local [daily times](https://bmillspaugh.github.io/usvi/#daily-sunrise-sunset-and-lunar-timing) before moving. Morning checkout approval alone does not change cruising hours.
 
-**Sat Jan 2 update** · We spent Friday night in Bahía de Almodóvar on Culebra. Today we’re heading to Bahía Flamenco for a few hours only. Tonight’s Culebra harbor is open. Sunday we plan to sail to Vieques, then St. Croix and back to St. John. Dates for Jan 4–7 are working estimates. Keep Jan 8 in reserve.
+**Sat Jan 2 update** · We spent Thursday night, Dec 31, at Waterlemon Bay on St. John and Friday night in Bahía de Almodóvar on Culebra. Today we’re heading to Bahía Flamenco for a few hours only. Tonight’s Culebra harbor is open. Sunday we plan to sail to Vieques, then St. Croix and back to St. John. Dates for Jan 4–7 are working estimates. Keep Jan 8 in reserve.
 
 <div class="trip-map" data-map="overview"></div>
 
@@ -40,8 +40,8 @@ See also: [Confirmations and phone directory](confirmations.md) · [Boat](boat.m
 
 | Date | Plan A | Departure | NM | Travel time | Arrival AST |
 |---|---|---|---:|---|---|
-| Thu Dec 31 | Frenchtown ([St. Thomas](islands/st-thomas.md)) → Maho ([St. John](islands/st-john.md)) | 10:00 AM (>7:52 AM) | 15–18 | 3h10–4h30 | 1:10 PM–2:30 PM (<4:53 PM) |
-| Fri Jan 1 | [St. John](islands/st-john.md) → Bahía de Almodóvar, [Culebra](islands/culebra.md) · Overnight confirmed by crew. | Past (>7:51 AM) | — | — | (<4:56 PM) |
+| Thu Dec 31 | Frenchtown ([St. Thomas](islands/st-thomas.md)) → Waterlemon Bay ([St. John](islands/st-john.md)) · Overnight confirmed | Past (>7:52 AM) | — | — | (<4:53 PM) |
+| Fri Jan 1 | Waterlemon Bay ([St. John](islands/st-john.md)) → Bahía de Almodóvar, [Culebra](islands/culebra.md) · Overnight confirmed by crew. | Past (>7:51 AM) | — | — | (<4:56 PM) |
 | Sat Jan 2 | Bahía de Almodóvar → Bahía Flamenco (day only) → [Culebra](islands/culebra.md) harbor TBD · Underway to Flamenco. Leave time to secure a separate overnight. | Underway (>7:54 AM) | — | — | (<4:57 PM) |
 | Sun Jan 3 | [Culebra](islands/culebra.md) → [Vieques](islands/vieques.md) · Plan A · timing risk. Confirm a legal approach and daylight arrival before leaving. | 8:00 AM target (>7:54 AM) | — | — | (<4:58 PM) |
 | Mon Jan 4 | [Vieques](islands/vieques.md) local / weather day · Tentative. Check fuel and water before the crossing. | Flexible (>7:55 AM) | — | — | (<4:59 PM) |
@@ -52,7 +52,7 @@ See also: [Confirmations and phone directory](confirmations.md) · [Boat](boat.m
 | Sat Jan 9 | Francis ([St. John](islands/st-john.md)) → Water Island ([St. Thomas](islands/st-thomas.md)) | 9:00 AM (>7:54 AM) | 16–20 | 3h10–4h30 | 12:10 PM–1:30 PM (<5:00 PM) |
 | Sun Jan 10 | Water Island ([St. Thomas](islands/st-thomas.md)) → Crown Bay ([St. Thomas](islands/st-thomas.md)) → Frenchtown ([St. Thomas](islands/st-thomas.md)) | 8:00 AM (>7:55 AM) | 2–4 | 1h15–2h05 | 9:15 AM–10:05 AM (<5:00 PM) |
 
-**Daylight limits only for Jan 1–7.** Reference locations for daylight calculations include Dewey, Esperanza, Christiansted and Francis Bay. No berth or track is implied. Recalculate distances, currents and arrival times from the chosen harbors before departure. The organizer’s original dates and meal stops have changed.
+**Daylight limits only for Dec 31–Jan 7.** Reference locations for daylight calculations include Dewey, Esperanza, Christiansted and Francis Bay. No berth or track is implied. Recalculate distances, currents and arrival times from the chosen harbors before departure. The organizer’s original dates and meal stops have changed.
 
 **How to read the times** · Select the day on a map to see the matching leg and adjust current and tide delays. Planning allowances for the loaded Dufour 470 use 5–6 kt under favorable sail or motor-sail, 4–5½ kt making progress upwind and 3–4 kt in confined water. These are assumptions to calibrate on Thu Dec 31, not measured polars. Thu Dec 31–Sun Jan 3 reflect the Dec 29 NWS snapshot below. Later dates are scenarios. Distances include rough allowances around land and for entrances. Tue Jan 5 uses the guide’s 24 NM Dewey benchmark, Thu Jan 7 its 34 NM Francis benchmark from Ensenada Honda (pp. 7–8). Local loops are optional mileage budgets. Orange connectors show sequence only.
 
@@ -77,7 +77,7 @@ Decide **before casting off**. Confirm both destination and fallback with the ba
 | Date | Plan B | Plan C |
 |---|---|---|
 | Wed Dec 30 | Delayed crew arrange a second taxi through Waypoints. | If boarding slips, ask the base for shore accommodation and secure cold storage. |
-| Thu Dec 31 | Maho full but north coast calm? Check Francis for a suitable NPS ball. | North swell affects both? Remain at Frenchtown or use a base-cleared sheltered berth. |
+| Thu Dec 31 | Completed / crew report | Overnight at Waterlemon Bay |
 | Fri Jan 1 | Completed / crew report | Overnight at Almodóvar |
 | Sat Jan 2 | Skip Flamenco if exposed. | Go directly to a verified Culebra overnight. |
 | Sun Jan 3 | Delay for a suitable approach window. | Stay in safe shelter on Culebra and revise later legs. |
@@ -95,7 +95,7 @@ For each shore dinner the [menu page](meals.md) lists a second restaurant. Use t
 
 ### Thu Dec 31 · [St. Thomas](islands/st-thomas.md) to [St. John](islands/st-john.md)
 
-Check charter inventory, safety equipment, reefing, nav equipment, watermaker, charts, and weather. Provision prior to castoff. If the briefing/boarding runs late, shorten the passage or remain in St. Thomas. Target Maho, with Francis as backup for an NPS overnight mooring subject to availability, fee and size restrictions; celebrate aboard. **Weather:** [December 29 forecast snapshot](#weather-and-astronomy).
+Our first night away from the base was at Waterlemon Bay on St. John. On Friday, Jan 1, we sailed from there to Bahía de Almodóvar on Culebra.
 
 ### Sat Jan 2 · Culebra
 

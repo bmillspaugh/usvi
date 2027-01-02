@@ -1,6 +1,6 @@
 # Decisions and open confirmations
 
-**Sat Jan 2 update** · We spent Friday night in Bahía de Almodóvar on Culebra. Today we’re heading to Bahía Flamenco for a few hours only. Tonight’s Culebra harbor is open. Sunday we plan to sail to Vieques, then St. Croix and back to St. John. Dates for Jan 4–7 are working estimates. Keep Jan 8 in reserve.
+**Sat Jan 2 update** · We spent Thursday night, Dec 31, at Waterlemon Bay on St. John and Friday night in Bahía de Almodóvar on Culebra. Today we’re heading to Bahía Flamenco for a few hours only. Tonight’s Culebra harbor is open. Sunday we plan to sail to Vieques, then St. Croix and back to St. John. Dates for Jan 4–7 are working estimates. Keep Jan 8 in reserve.
 
 ## Confirmed from crew
 

@@ -4,19 +4,13 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Frenchtown (St. Thomas) → Maho (St. John)",
+        "name": "Frenchtown (St. Thomas) → Waterlemon Bay (St. John)",
         "date": "2026-12-31",
         "ids": [
           "frenchtown",
-          "maho"
+          "leinster"
         ],
-        "low": 15,
-        "high": 18,
-        "hour": 10,
-        "slow": 4.5,
-        "fast": 5.5,
-        "extra": 30,
-        "note": "SE 10–15 kt, gusts 20, seas 3–5 ft. Allow for chop eastbound and check north swell at Maho.",
+        "note": "Dec 31 overnight confirmed by crew. Approximate area only.",
         "islands": [
           "st-thomas",
           "st-john"
@@ -25,7 +19,8 @@
         "status": "Schematic only. Never follow these lines.",
         "gate": 52,
         "cutoff": 1013,
-        "label": "Thu Dec 31"
+        "label": "Thu Dec 31",
+        "pending": true
       },
       "geometry": {
         "type": "LineString",
@@ -35,8 +30,8 @@
             18.337
           ],
           [
-            -64.745,
-            18.358
+            -64.724,
+            18.365
           ]
         ]
       }
@@ -44,10 +39,10 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "St. John → Bahía de Almodóvar, Culebra",
+        "name": "Waterlemon Bay (St. John) → Bahía de Almodóvar, Culebra",
         "date": "2027-01-01",
         "ids": [
-          "maho",
+          "leinster",
           "almodovar"
         ],
         "note": "Overnight confirmed by crew.",
@@ -66,8 +61,8 @@
         "type": "LineString",
         "coordinates": [
           [
-            -64.745,
-            18.358
+            -64.724,
+            18.365
           ],
           [
             -65.2552,

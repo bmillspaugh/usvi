@@ -2,7 +2,7 @@
 
 **Confirmed by the crew** · Five aboard, early boarding Wed Dec 30 at Frenchtown, shared taxi arranged, bulk order placed, cruising approval for St. Croix, Vieques and Culebra, and morning return Sun Jan 10. The crew confirms Waypoints approved both skippers and Sat Jan 9 away from base. The questions below cover what remains. Record answers privately if they contain access codes, passenger information or booking references.
 
-**Sat Jan 2 update** · We spent Friday night in Bahía de Almodóvar on Culebra. Today we’re heading to Bahía Flamenco for a few hours only. Tonight’s Culebra harbor is open. Sunday we plan to sail to Vieques, then St. Croix and back to St. John. Dates for Jan 4–7 are working estimates. Keep Jan 8 in reserve.
+**Sat Jan 2 update** · We spent Thursday night, Dec 31, at Waterlemon Bay on St. John and Friday night in Bahía de Almodóvar on Culebra. Today we’re heading to Bahía Flamenco for a few hours only. Tonight’s Culebra harbor is open. Sunday we plan to sail to Vieques, then St. Croix and back to St. John. Dates for Jan 4–7 are working estimates. Keep Jan 8 in reserve.
 
 ## Before flying and at check-in
 
@@ -15,7 +15,7 @@
 ## Before leaving each harbor
 
 6. **Every leg** · Both skippers plot the actual route and a diversion on current charts. Review [weather, waves, currents and tides](marine.md), daylight, fuel and latest safe decision point. Check restrictions before committing. The [daily alternatives](index.md#plan-b-and-plan-c) are candidates, not booked refuges.
-7. **Thu Dec 31 and Thu Jan 7 · [St. John](islands/st-john.md)** · Verify NPS mooring eligibility, fees, closures and north swell at Maho and Francis. First come, first served. Park desk [340-776-6201](tel:+13407766201).
+7. **Return to St. John · tentative Thu Jan 7 · [St. John](islands/st-john.md)** · Verify NPS mooring eligibility, fees, closures and north swell at Maho and Francis. First come, first served. Park desk [340-776-6201](tel:+13407766201).
 8. **Proposed Jan 5–7 · [St. Croix](islands/st-croix.md)** · **Unconfirmed. Check revised dates.** Nine moorings at $30/day. An online request needs a callback. Call [St. Croix Marine Center](https://stcroixmarine.com/slips-moorings/) at [340-773-0289](tel:+13407730289) for two nights. Give confirmed dimensions and displacement. Ask for a rated mooring or slip, holiday arrival procedure, dinghy access, diesel, water and pump-out. For Sat Jan 2 snorkeling, see [Buck Island options](islands/st-croix.md#3-buck-island-reef). Permit inquiry unanswered. No lagoon entry for Salacia.
 9. **Sun Jan 3 · [Vieques](islands/vieques.md)** · Confirm an authorized approach, legal bare sand, holding, escape plan and daylight margin with Waypoints.
 10. **Sat Jan 2 · [Culebra](islands/culebra.md)** · Choose tonight’s harbor. Verify DRNA restrictions, size, condition, permit and overnight duration at Ensenada Honda and northern Dakity. An eight-hour limit does not authorize overnight use. Confirm Culebrita refuge access and swell. Exclude southern Dakity, Malena and prohibited landings.
