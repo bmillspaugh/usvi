@@ -180,7 +180,7 @@ async function renderMaps() {
       if(overview) {
         L.geoJSON(routes,{style:{color:'#cc4c2c',dashArray:'7 7'},onEachFeature:(f,l)=>{
           const p=f.properties;
-          l.bindPopup(p.label+' · '+p.name+(p.pending?' · '+p.note:' · '+p.low+'–'+p.high+' NM')<br>Sequence only. Never follow this line.');
+          l.bindPopup(p.label+' · '+p.name+(p.pending?' · '+p.note:' · '+p.low+'–'+p.high+' NM')+'<br>Sequence only. Never follow this line.');
         }}).eachLayer(l=>routeLayer.addLayer(l));
       }
       items.forEach((feature,index) => {
