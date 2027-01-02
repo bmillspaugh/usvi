@@ -22,7 +22,7 @@ Primary overnight region; charted reef approach mandatory.
 
 **Type:** mooring · **Verification:** Pending vessel-specific and current-source checks
 
-[Current operator website](https://stcroixmarine.com/slips-moorings/) advertises nine moorings near Protestant Cay/docks at **$30/day**, with operator mooring map and reservation request. Call **+1 340-773-0289**, VHF 16/06. Diesel and gasoline dock Mon–Sat 08:00–16:00; water charged by gallon at slips; confirm short-term dinghy access, yacht rating and New Year's Day holiday hours. Request Fri Jan 1 and Sat Jan 2 now. The marina confirms online requests by phone. reserve by phone and use the assigned ball, not the map marker. Current listing verified online Dec 29; not a confirmed reservation.
+[Current operator website](https://stcroixmarine.com/slips-moorings/) advertises nine moorings near Protestant Cay/docks at **$30/day**, with operator mooring map and reservation request. Call **+1 340-773-0289**, VHF 16/06. Diesel and gasoline dock Mon–Sat 08:00–16:00; water charged by gallon at slips; confirm short-term dinghy access, yacht rating and operating hours for the revised visit. The marina confirms online requests by phone. reserve by phone and use the assigned ball, not the map marker. Current listing verified online Dec 29; not a confirmed reservation.
 
 **Website / contact / hours:** See map popup where verified; otherwise to be researched and confirmed. **Map reference (WGS84):** 17.747° N, 64.699° W — approximate place only, **not for navigation**.
 
@@ -30,7 +30,7 @@ Primary overnight region; charted reef approach mandatory.
 
 **Type:** snorkel · **Verification:** Pending vessel-specific and current-source checks
 
-**Sat Jan 2 · Snorkeling planned.** The crew tried to obtain a permit and received no response. [NPS visitor rules](https://www.nps.gov/buis/planyourvisit/know-before-you-go.htm) exclude vessels over 42 ft from the lagoon. Salacia must remain outside even with a permit. Do not anchor inside.
+**Tentative Jan 6 · Snorkeling option.** The crew tried to obtain a permit and received no response. [NPS visitor rules](https://www.nps.gov/buis/planyourvisit/know-before-you-go.htm) exclude vessels over 42 ft from the lagoon. Salacia must remain outside even with a permit. Do not anchor inside.
 
 The [park’s basic information](https://www.nps.gov/buis/planyourvisit/basicinfo.htm) gives conflicting instructions on permits for private boats at West Beach. Ask [340-773-1460](tel:+13407731460) or CHRI_Permits@nps.gov whether the bareboat may use the marked West Beach area and what paperwork is required. No reply does not grant permission.
 
@@ -57,7 +57,7 @@ The [Waypoints Spanish Virgin Islands guide](../waypoints-svi-cruising-guide-202
 
 ## Overnight, fuel and water
 
-St. Croix Marine Center is the preferred candidate for paid moorings and fuel. Reserve and confirm yacht eligibility, holiday staffing, water and pumpout. Sat Jan 2 before 16:00 is the preferred refueling opportunity if operating normally. [Green Cay Marina](https://tamarindreefstx.com/marina) is a backup for transient slip, gas/diesel and freshwater; call +1 340-718-1453, check current charted entrance and availability. No exact harbor approach is implied.
+St. Croix Marine Center is the preferred candidate for paid moorings and fuel. Reserve and confirm yacht eligibility, holiday staffing, water and pumpout. Recheck hours for the revised dates. [Green Cay Marina](https://tamarindreefstx.com/marina) is a backup for transient slip, gas/diesel and freshwater; call +1 340-718-1453, check current charted entrance and availability. No exact harbor approach is implied.
 
 ## Weather and safe sailing
 

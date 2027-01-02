@@ -59,6 +59,12 @@ window.salaciaPin=function(parts,warning){
    if(lastDate!==day){inputs.forEach(i=>i.value=0);lastDate=day}
    calc.hidden=summary.hidden=!leg||(island!=='overview'&&!leg.islands.includes(island));
    if(summary.hidden)return;
+   if(leg.pending){
+     calc.hidden=true;
+     summary.classList.toggle('time-risk',day==='2027-01-03');
+     summary.textContent=leg.label+' · '+leg.name+' · '+leg.note;
+     return;
+   }
    const [current,wait,wind]=inputs.map(i=>i.valueAsNumber),offset=current+wind;
    if(inputs.some(i=>!i.checkValidity()||!Number.isFinite(i.valueAsNumber))||leg.slow+offset<=0){summary.textContent='Check inputs. No usable progress estimate.';return}
    const elapsed=(nm,speed,round)=>round((60*nm/(speed+offset)+leg.extra+wait)/5)*5;
@@ -174,7 +180,7 @@ async function renderMaps() {
       if(overview) {
         L.geoJSON(routes,{style:{color:'#cc4c2c',dashArray:'7 7'},onEachFeature:(f,l)=>{
           const p=f.properties;
-          l.bindPopup(p.label+' · '+p.name+' · '+p.low+'–'+p.high+' NM<br>Sequence only. Never follow this line.');
+          l.bindPopup(p.label+' · '+p.name+(p.pending?' · '+p.note:' · '+p.low+'–'+p.high+' NM')<br>Sequence only. Never follow this line.');
         }}).eachLayer(l=>routeLayer.addLayer(l));
       }
       items.forEach((feature,index) => {

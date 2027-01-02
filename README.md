@@ -2,7 +2,7 @@
 
 **December 31, 2026 – January 10, 2027** · 2023 Dufour 470 · Waypoints Yacht Charters · 5 crew
 
-This public repository is the **single source of truth** for the trip plan. The planned route is **Frenchtown, St. Thomas → St. John → St. Croix → Vieques → Culebra → St. John → St. Thomas**. Passage timing, safe overnight arrangements, charter approvals and weather gates remain subject to verification.
+This public repository is the **single source of truth** for the trip plan. The planned route is **Frenchtown, St. Thomas → St. John → Culebra → Vieques → St. Croix → St. John → St. Thomas**. Passage timing, safe overnight arrangements, charter approvals and weather gates remain subject to verification.
 
 ## Trip website
 

@@ -8,7 +8,7 @@ Select street, satellite, NOAA chart imagery or coarse GEBCO depths using the la
 
 [Original Waypoints guide — Vieques section](../waypoints-svi-cruising-guide-2022.pdf#page=39) · [Guide notes and distances](../cruising-guide.md). **Eastern restricted waters and UXO: no entry to entire Ensenada Honda, Bahía Salina del Sur, Bahía Icacos or Bahía Salinas.** Confirm current Navy/FWS boundaries before any passage; hazard markers are not boundaries.
 
-## Sun Jan 3–5 crew limits
+## Sun Jan 3 arrival from Culebra · onward to St. Croix, date tentative
 
 Plan for **authorized sand anchoring only**. The organizer warns against relying on any Vieques buoy. Historical rentals below are background only. No confirmed marina fallback. Avoid the northwest coast over ordnance concerns. The exposed northeast is outside this plan. Report suspicious objects without touching them.
 

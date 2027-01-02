@@ -9,43 +9,43 @@
     "date": "2027-01-01",
     "lat": 18.358,
     "lon": -64.745,
-    "port": "Maho (St. John)"
+    "port": "St. John (reference)"
   },
   {
     "date": "2027-01-02",
-    "lat": 17.747,
-    "lon": -64.699,
-    "port": "Gallows Bay (St. Croix)"
+    "lat": 18.298,
+    "lon": -65.2552,
+    "port": "Almodóvar (reference)"
   },
   {
     "date": "2027-01-03",
-    "lat": 17.747,
-    "lon": -64.699,
-    "port": "Gallows Bay (St. Croix)"
+    "lat": 18.304,
+    "lon": -65.299,
+    "port": "Culebra (reference)"
   },
   {
     "date": "2027-01-04",
     "lat": 18.095,
     "lon": -65.471,
-    "port": "Esperanza (Vieques)"
+    "port": "Vieques (reference)"
   },
   {
     "date": "2027-01-05",
     "lat": 18.095,
     "lon": -65.471,
-    "port": "Esperanza (Vieques)"
+    "port": "Vieques (reference)"
   },
   {
     "date": "2027-01-06",
-    "lat": 18.304,
-    "lon": -65.299,
-    "port": "Dewey (Culebra)"
+    "lat": 17.746,
+    "lon": -64.7,
+    "port": "St. Croix (reference)"
   },
   {
     "date": "2027-01-07",
-    "lat": 18.287,
-    "lon": -65.282,
-    "port": "Northern Dakity (Culebra)"
+    "lat": 17.746,
+    "lon": -64.7,
+    "port": "St. Croix (reference)"
   },
   {
     "date": "2027-01-08",

@@ -8,9 +8,9 @@ Select street, satellite, NOAA chart imagery or coarse GEBCO depths using the la
 
 [Original Waypoints guide — Culebra section](../waypoints-svi-cruising-guide-2022.pdf#page=17) · [Guide notes and distances](../cruising-guide.md). Historic mooring counts and shops are leads, not confirmed. **No overnight on day-use buoys; southern Dakity and Ensenada Malena off-limits.**
 
-## Tue Jan 5–7 crew plan
+## Jan 1–3 crew plan
 
-Ensenada Honda here is the planned first stop. Do not confuse it with the off-limits bay on Vieques. Confirm the waiver, overnight permission and ground tackle before relying on any buoy. Inspect safely and avoid shoals between Culebra and Culebrita. Prefer **north Dakity only** Wed Jan 6 if suitable. [Dewey dinner menus, budgets and hours](../meals.md) · check Three Kings Day service. Thu Jan 7 proposed 7:00 AM is too early. See the [daily departure limits](../index.md#departure-and-arrival-estimates).
+**Sat Jan 2 update** · We spent Friday night in Bahía de Almodóvar on Culebra. Today we’re heading to Bahía Flamenco for a few hours only. Tonight’s Culebra harbor is open. Sunday we plan to sail to Vieques, then St. Croix and back to St. John. Dates for Jan 4–7 are working estimates. Keep Jan 8 in reserve. Check overnight permission, draft, buoy rating and weather before selecting shelter.
 
 ## December 29, 2026 review of Culebra
 

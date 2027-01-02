@@ -1,6 +1,6 @@
 # Decisions and open confirmations
 
-Updated December 29, 2026. Crew-confirmed decisions are distinct from operator/berth confirmation.
+**Sat Jan 2 update** · We spent Friday night in Bahía de Almodóvar on Culebra. Today we’re heading to Bahía Flamenco for a few hours only. Tonight’s Culebra harbor is open. Sunday we plan to sail to Vieques, then St. Croix and back to St. John. Dates for Jan 4–7 are working estimates. Keep Jan 8 in reserve.
 
 ## Confirmed from crew
 
@@ -10,14 +10,14 @@ Updated December 29, 2026. Crew-confirmed decisions are distinct from operator/b
 - Moorings preferred; lawful, suitable anchoring acceptable if rental mooring unavailable.
 - Sailing/snorkeling first; three dinners ashore planned, with onboard backups.
 - Jan 10 morning return expressly approved. Earlier return is a weather contingency.
-- Desired overnights: St. John, St. Croix, Vieques, Culebra.
+- Desired overnights: Culebra, Vieques, St. Croix, St. John.
 - Public GitHub repo is the source of truth; free GitHub Pages; selectable street, satellite, nautical charts and depths.
 - Crew can propose updates, subject to owner approval before merging.
 - Five arriving STT Dec 30 around similar times, shared taxi, early boarding confirmed. See travel page.
 
 ## Organizer update accepted Dec 29
 
-Retain Jan 9 positioning. No early departures approved. Resolve Jan 3 arrival margin and Jan 5 routing before committing. Confirm Buck Island permit immediately, Sunday fuel service, taxi timing and dietary needs privately. No shore reservations inferred.
+Retain Jan 9 positioning. No early departures approved. Resolve Culebra overnight and both offshore routes before committing. Confirm Buck Island permit immediately, Sunday fuel service, taxi timing and dietary needs privately. No shore reservations inferred.
 
 [Crew walkthrough and business numbers](../docs/confirmations.md). Buck Island snorkeling requested. Permit inquiry unanswered. Salacia exceeds the lagoon limit. Sun Jan 3 is the planned crossing with a timing warning.
 
@@ -48,7 +48,7 @@ Use current main as authoritative. Record decisions and sources. Public reposito
 
 - Confirm actual charter no-go zones and most recent Navy UXO, FWS and DRNA restrictions, including entire Vieques Ensenada Honda / Salina del Sur / Icacos / Salinas, southern Dakity / Malena, Cayo Real and Isla Chiva shallow passages and no-landings. Never assume map dots delineate prohibited areas.
 - Validate north Dakity, Almodóvar, Luis Peña and other public buoys and permitted use durations; DRNA 8-hour general rule is not overnight permission. Confirm any exception in writing and load limits for Salacia.
-- Resolve Jan 3 49–54 NM St Croix–Vieques timing versus guide 10:00–14:00 high-sun reef window. Independent route and safe overnight or revise itinerary. Guide does not provide this passage.
+- Verify Jan 3 Vieques approach and timing. Recompute Vieques–St. Croix and St. Croix–St. John independently before departure.
 - Eastbound return <5 ft seas and <15 kn winds guide reference; check actual forecasts and conservative VMG, preserve weather buffer and return sooner if needed.
 - Confirm current status/operating hours of historical stores, taxis, tour and restaurants; confirm legal dinghy landing. Guide original checked in full; see [crew guide notes](../docs/cruising-guide.md).
 
